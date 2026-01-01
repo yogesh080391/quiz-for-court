@@ -1,0 +1,708 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Bienvenido/a a tu camino hacia la concientización sobre el alcohol!</p><p>Cada día, las decisiones que tomamos impactan nuestra salud, seguridad, relaciones y bienestar general. Entre estas decisiones, las relacionadas con el consumo de alcohol pueden tener consecuencias significativas, tanto a corto como a largo plazo. Por eso, este Curso de Concientización sobre el Alcohol está aquí: para brindarte el conocimiento necesario, fortalecer tus habilidades para la toma de decisiones y ayudarte a tomar decisiones informadas y responsables sobre el alcohol.</p><p>En los siguientes módulos, profundizaremos en los datos sobre el alcohol, descubriremos cómo afecta la mente y el cuerpo, y exploraremos los riesgos que implica su consumo excesivo. Aprenderás a reconocer la presión social, establecer límites personales y responder a situaciones sociales difíciles con confianza y claridad.</p><p>Este curso no se trata de juzgar, sino de concientización, reflexión y apoyo. Al interactuar con el contenido y los cuestionarios interactivos, desarrollarás las herramientas que necesitas para proteger tu salud, tomar decisiones más seguras y llevar una vida más consciente y equilibrada.</p><p>¿Listo/a para tomar el control de tus decisiones y avanzar hacia un futuro más saludable? Comencemos.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Entendiendo el alcohol y sus efectos",
+    "description": "<p>El alcohol es una sustancia de consumo común en todo el mundo, a menudo utilizada para socializar, celebrar o relajarse. Sin embargo, es importante comprender cómo actúa el alcohol en el cuerpo y la mente. Al consumirse, el alcohol entra en el torrente sanguíneo y afecta al sistema nervioso central. Esto puede provocar una disminución en los tiempos de reacción, un juicio alterado y una menor coordinación. Con el tiempo, el consumo excesivo de alcohol puede ocasionar graves problemas de salud, como enfermedades hepáticas, problemas cardiovasculares y adicción.</p><p>Los efectos del alcohol varían según diversos factores, como la cantidad consumida, la tolerancia individual, el peso corporal y si se consume con alimentos. Ser consciente de estos factores puede ayudar a las personas a tomar decisiones más informadas sobre su consumo de alcohol.</p>",
+    "questions": [
+      {
+        "question": "¿Qué parte del cuerpo afecta principalmente el alcohol?",
+        "answers": [
+          {
+            "answer": "Sistema respiratorio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema nervioso central",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sistema digestivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema inmunitario",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta al cerebro y la médula espinal, ralentizando las funciones corporales y alterando la coordinación y el juicio."
+      },
+      {
+        "question": "¿Qué órgano se ve más afectado por el consumo excesivo de alcohol a largo plazo?",
+        "answers": [
+          {
+            "answer": "Hígado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Corazón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Riñón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pulmones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El hígado metaboliza el alcohol, y su consumo prolongado puede provocar enfermedades hepáticas, como la cirrosis."
+      },
+      {
+        "question": "¿Qué factor NO afecta la forma en que el alcohol impacta a una persona?",
+        "answers": [
+          {
+            "answer": "Peso corporal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumo de alimentos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hora del día",
+            "isCorrect": true
+          },
+          {
+            "answer": "Nivel de tolerancia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Si bien la hora del día puede influir en el contexto social, no afecta fisiológicamente los efectos del alcohol en el cuerpo."
+      },
+      {
+        "question": "¿Cuál es un efecto a corto plazo del alcohol?",
+        "answers": [
+          {
+            "answer": "Daño hepático",
+            "isCorrect": false
+          },
+          {
+            "answer": "Coordinación deficiente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cirrosis",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hipertensión arterial",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los efectos a corto plazo incluyen mareos, falta de coordinación y disminución de los reflejos."
+      },
+      {
+        "question": "¿Cuál es una razón importante para comprender los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Para disfrutar más de la bebida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para animar a otros a beber",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones informadas y responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para aprender recetas de cócteles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los efectos ayuda a las personas a tomar decisiones más seguras y saludables."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Alcohol y Toma de Decisiones",
+    "description": "<p>El alcohol afecta significativamente la capacidad de tomar decisiones. Una vez consumido, interfiere con la capacidad del cerebro para procesar información con claridad y evaluar riesgos con precisión. Las personas bajo los efectos del alcohol son más propensas a correr riesgos, interpretar erróneamente las señales sociales y actuar impulsivamente. Esto puede resultar en comportamientos peligrosos como conducir ebrio, tener relaciones sexuales sin protección o participar en altercados físicos.</p><p>Tomar decisiones responsables requiere claridad mental y buen juicio, ambos comprometidos por el alcohol. Reconocer esta conexión es crucial para evitar situaciones de alto riesgo y promover la seguridad personal.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo afecta el alcohol la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Mejora la concentración y la claridad mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Perjudica el juicio y aumenta la impulsividad",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene ningún impacto en las decisiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta el lóbulo frontal del cerebro, lo que conlleva una mala toma de decisiones y comportamientos de riesgo."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de la alteración en la toma de decisiones debido al alcohol?",
+        "answers": [
+          {
+            "answer": "Mejores relaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comportamiento arriesgado o peligroso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Decisiones más seguras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflejos mejorados",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol reduce las inhibiciones, lo que puede llevar a acciones inseguras."
+      },
+      {
+        "question": "¿Por qué es importante la claridad mental para la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Ayuda a relajarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite olvidar el estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la diversión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite una mejor evaluación de riesgos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Pensar con claridad es esencial para tomar decisiones seguras y bien pensadas."
+      },
+      {
+        "question": "¿Qué puede dificultar el reconocimiento del alcohol?",
+        "answers": [
+          {
+            "answer": "Situaciones de riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Expectativas sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oportunidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol nubla el juicio y la percepción, haciendo que los peligros sean menos evidentes."
+      },
+      {
+        "question": "¿Cuándo es más importante evitar el alcohol?",
+        "answers": [
+          {
+            "answer": "En fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mientras se ve la televisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antes de tomar decisiones importantes o conducir",
+            "isCorrect": true
+          },
+          {
+            "answer": "Al socializar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta el juicio y las habilidades motoras, por lo que es riesgoso consumirlo antes de realizar tareas críticas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Presión social y consumo de alcohol",
+    "description": "<p>La presión de grupo influye frecuentemente en el consumo de alcohol, especialmente entre los jóvenes y en entornos sociales. El deseo de encajar o evitar ser juzgado puede llevar a las personas a beber más de lo que les resulta cómodo, o incluso a no beber en absoluto, aunque no lo deseen. Reconocer la presión social y desarrollar estrategias para decir no puede proteger los límites personales y el respeto propio.</p><p>Es importante comprender que rechazar una bebida es perfectamente aceptable y puede hacerse con respeto. Desarrollar habilidades de asertividad y tener un plan en situaciones sociales puede empoderar a las personas para tomar decisiones acordes con sus valores.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Influencia de los profesores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de los amigos o grupos sociales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Motivación intrínseca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de los padres",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo surge del deseo de conformarse al comportamiento del grupo."
+      },
+      {
+        "question": "¿Por qué alguien podría beber debido a la presión social?",
+        "answers": [
+          {
+            "answer": "Disfrutan de la soledad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tienen sed",
+            "isCorrect": false
+          },
+          {
+            "answer": "Les desagradan sus amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quieren encajar con los demás",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La búsqueda de aceptación social a menudo lleva a las personas a actuar en contra de su propio juicio."
+      },
+      {
+        "question": "¿Cuál es una manera de resistir la presión social para beber?",
+        "answers": [
+          {
+            "answer": "Guardar silencio y aceptar la bebida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irse del evento inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rechazarla cortésmente y dar una razón",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuestionar a todos los que beben",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad y la comunicación respetuosa ayudan a mantener los límites."
+      },
+      {
+        "question": "¿Por qué es importante decir \"no\" al alcohol en algunas situaciones?",
+        "answers": [
+          {
+            "answer": "Demuestra rebeldía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide la integración social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a mantener la seguridad y los valores personales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evita la diversión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Decir no protege la salud física y está en consonancia con las creencias personales."
+      },
+      {
+        "question": "¿Qué es un ejemplo de asertividad en una situación social?",
+        "answers": [
+          {
+            "answer": "Expresar tu elección con firmeza y sin disculparte",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aceptar beber de todos modos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el contacto visual",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar a todos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad implica una comunicación clara y segura."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Alcohol y consecuencias legales",
+    "description": "<p>El consumo indebido de alcohol puede acarrear graves consecuencias legales, especialmente cuando se trata de consumo por menores de edad, conducir bajo los efectos del alcohol o las drogas (DUI) o causar daño a terceros en estado de ebriedad. Las leyes varían según la región, pero muchas incluyen sanciones severas como multas, suspensión de la licencia, programas educativos obligatorios e incluso penas de cárcel.</p><p>Comprender estas implicaciones legales es fundamental. No solo pueden afectar su libertad y sus finanzas, sino también sus oportunidades futuras, como el empleo o los viajes. Conocer la ley y actuar con responsabilidad ayuda a evitar daños legales y personales a largo plazo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significan las siglas DUI?",
+        "answers": [
+          {
+            "answer": "Conducir bajo los efectos del alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber hasta la intoxicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retrasar incidentes inusuales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determinado bajo investigación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "DUI se refiere a conducir un vehículo bajo los efectos del alcohol o las drogas."
+      },
+      {
+        "question": "¿Cuál es una consecuencia del consumo de alcohol por menores de edad?",
+        "answers": [
+          {
+            "answer": "Ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sanciones y multas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bebidas gratis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de alcohol por menores de edad es ilegal y puede tener graves consecuencias."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una consecuencia legal del consumo indebido de alcohol?",
+        "answers": [
+          {
+            "answer": "Cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión del permiso de conducir",
+            "isCorrect": false
+          },
+          {
+            "answer": "​​Beca",
+            "isCorrect": true
+          },
+          {
+            "answer": "Programas ordenados por el tribunal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo indebido de alcohol suele conllevar castigos, no beneficios."
+      },
+      {
+        "question": "¿Por qué es importante comprender las leyes relacionadas con el alcohol?",
+        "answers": [
+          {
+            "answer": "Para cuestionar a la autoridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para conocer tus derechos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones responsables y evitar sanciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para encontrar resquicios legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El conocimiento de la ley fomenta un comportamiento responsable y reduce los riesgos."
+      },
+      {
+        "question": "¿Qué puede ocurrir si lesionas a alguien estando ebrio?",
+        "answers": [
+          {
+            "answer": "Lo ignorarán",
+            "isCorrect": false
+          },
+          {
+            "answer": "No habrá consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recibirás elogios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podrías enfrentarte a cargos legales graves",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Causar daño bajo los efectos del alcohol o las drogas suele conllevar cargos penales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Creando Hábitos Saludables y Alternativas",
+    "description": "<p>Una parte fundamental de la concientización sobre el alcohol es aprender a desarrollar mecanismos de afrontamiento y hábitos sociales más saludables. Muchas personas recurren al alcohol para manejar el estrés, relajarse o escapar de los problemas. Sin embargo, existen muchas otras estrategias que promueven el bienestar sin riesgos. Estas incluyen el ejercicio regular, pasatiempos creativos, técnicas de atención plena o conectar con amigos que brindan apoyo.</p><p>Elegir alternativas puede mejorar la claridad mental, el equilibrio emocional y la salud física. Reemplazar el alcohol con rutinas positivas empodera a las personas para llevar una vida más plena y vibrante.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una alternativa saludable al alcohol para aliviar el estrés?",
+        "answers": [
+          {
+            "answer": "Beber más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicar la atención plena o la meditación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Gritarle a alguien",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La atención plena ayuda a manejar el estrés sin efectos secundarios dañinos."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un hábito positivo?",
+        "answers": [
+          {
+            "answer": "Beber para encajar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actividad física regular",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ver series sin parar todo el día",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El ejercicio favorece el bienestar físico y emocional."
+      },
+      {
+        "question": "¿Por qué es útil sustituir el alcohol por aficiones?",
+        "answers": [
+          {
+            "answer": "Para ahorrar dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar limpiar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para distraer a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para encontrar alegría y sentido en la vida diaria",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Dedicarse a aficiones fomenta un sentido de propósito y felicidad."
+      },
+      {
+        "question": "¿A qué conduce la creación de hábitos saludables?",
+        "answers": [
+          {
+            "answer": "Mayor estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor bienestar general",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor adicción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mala calidad del sueño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los hábitos saludables favorecen el bienestar físico y mental, así como la resiliencia."
+      },
+      {
+        "question": "¿Cuál NO es un beneficio de un estilo de vida saludable?",
+        "answers": [
+          {
+            "answer": "Mejora del estado de ánimo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor riesgo de lesiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor autoestima",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los hábitos saludables reducen el riesgo de lesiones y mejoran la calidad de vida."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El alcohol y el cerebro adolescente",
+    "description": "<p>La adolescencia es una etapa crítica para el desarrollo cerebral. Durante estos años, el cerebro aún está madurando, especialmente las áreas responsables de la toma de decisiones, el control de los impulsos, la memoria y la regulación emocional. El consumo de alcohol durante esta etapa puede tener efectos duraderos en la función cognitiva, el comportamiento y la salud cerebral en general.</p><p>Las investigaciones muestran que el alcohol puede alterar el desarrollo normal del hipocampo, fundamental para el aprendizaje y la memoria. También puede interferir con la corteza prefrontal, la parte del cerebro que interviene en el razonamiento, la planificación y el autocontrol. Dado que el cerebro adolescente es más sensible a los efectos tóxicos del alcohol, incluso el consumo ocasional puede provocar un bajo rendimiento académico, conductas de riesgo y una mayor probabilidad de desarrollar dependencia al alcohol en la edad adulta.</p><p>Comprender estos riesgos es clave para tomar decisiones responsables y evitar consecuencias a largo plazo. El conocimiento es poder, y proteger el cerebro en desarrollo puede conducir a mejores resultados en la edad adulta.</p>",
+    "questions": [
+      {
+        "question": "¿Qué parte del cerebro adolescente es la principal responsable de la toma de decisiones y el control de los impulsos?",
+        "answers": [
+          {
+            "answer": "Corteza prefrontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cerebelo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Amígdala",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tronco encefálico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La corteza prefrontal continúa desarrollándose durante la adolescencia y desempeña un papel fundamental en la toma de decisiones y el control de los impulsos."
+      },
+      {
+        "question": "¿Cuál es el efecto del alcohol en el hipocampo de los adolescentes?",
+        "answers": [
+          {
+            "answer": "Aumenta la inteligencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la retención de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Perjudica el aprendizaje y la memoria",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda con el control emocional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol altera la función del hipocampo, lo que provoca problemas de memoria y aprendizaje."
+      },
+      {
+        "question": "¿Por qué el cerebro adolescente es más vulnerable al alcohol que el cerebro adulto?",
+        "answers": [
+          {
+            "answer": "Es de menor tamaño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todavía está en desarrollo y es más sensible a las toxinas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Procesa el alcohol más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiene menos neuronas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El cerebro adolescente aún está en crecimiento, lo que lo hace más susceptible a los efectos nocivos del alcohol."
+      },
+      {
+        "question": "¿Qué riesgo a largo plazo se asocia con el consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Mejora de la función cognitiva",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor probabilidad de dependencia del alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor probabilidad de desarrollar adicción al alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora de las habilidades sociales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adolescentes que beben tienen más probabilidades de desarrollar dependencia del alcohol en la edad adulta."
+      },
+      {
+        "question": "¿Cómo puede afectar el consumo de alcohol durante la adolescencia al rendimiento académico?",
+        "answers": [
+          {
+            "answer": "Mejora la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la resolución de problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la motivación de los estudiantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Provoca problemas de memoria y bajo rendimiento",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El alcohol afecta negativamente la memoria y la función cognitiva, lo que puede resultar en un menor rendimiento académico."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este Curso de Concienciación sobre el Alcohol, queremos reconocer el paso que has dado hacia la toma de decisiones más informadas y responsables, no solo en lo que respecta al alcohol, sino también a tu bienestar general. La concienciación es el primer paso hacia el cambio, y al informarte, ya has comenzado un poderoso camino de superación personal y responsabilidad.</p><p>A lo largo de este curso, hemos explorado cómo el alcohol afecta al cuerpo y la mente, los riesgos del consumo excesivo, la importancia de establecer límites saludables y el valor de comprender las influencias sociales y emocionales. Estas lecciones no solo buscan educar, sino también inspirar decisiones más acertadas y fomentar hábitos que promuevan un estilo de vida más seguro y saludable.</p><p>Recuerda, no se trata de perfección, sino de progreso. Cada decisión consciente que tomas tiene un efecto dominó en tu vida y en la de quienes te rodean. Ya sea que elijas reducir tu consumo, mantenerte informado o apoyar a otros en su camino, tus acciones importan.</p><p>Gracias por comprometerte con esta experiencia de aprendizaje. El conocimiento y la experiencia que has adquirido son herramientas que puedes utilizar para tomar decisiones seguras, informadas y positivas hoy y en los años venideros. Mantente alerta, empoderado y confía en tu capacidad para llevar una vida guiada por la salud, la responsabilidad y el respeto propio.</p>",
+    "questions": []
+  }
+]

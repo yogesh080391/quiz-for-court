@@ -1,0 +1,708 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comencemos tu camino hacia una mejor toma de decisiones!</p><p>Cada día, nos enfrentamos a innumerables decisiones: algunas pequeñas, otras que cambian la vida. Nuestra respuesta ante estas situaciones puede moldear nuestro futuro de manera profunda. Por eso, este curso de Toma de Decisiones para Adultos está diseñado para ayudarte a comprender el proceso que implica tomar decisiones inteligentes, seguras y responsables.</p><p>En las próximas secciones, te guiaremos a través de marcos clave para la toma de decisiones, exploraremos el papel de las emociones y la lógica, y te enseñaremos a analizar opciones, sopesar las consecuencias y alinear tus acciones con tus valores. Obtendrás herramientas para gestionar la incertidumbre, manejar la presión y tomar el control de las decisiones más importantes.</p><p>Al participar activamente con el material y los cuestionarios, perfeccionarás tus habilidades para la toma de decisiones y finalizarás este curso con mayor autoconocimiento y claridad. Comencemos y avancemos hacia un futuro moldeado por decisiones mejores y más conscientes.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender el proceso de toma de decisiones",
+    "description": "<p>La toma de decisiones es un proceso de varios pasos que implica identificar un problema, recopilar información, evaluar alternativas, elegir una opción y revisar la decisión. Para los adultos, una toma de decisiones eficaz puede mejorar tanto los resultados personales como profesionales. El proceso comienza con una comprensión clara del problema o la situación. Sin una comprensión clara, es difícil avanzar de forma productiva.</p><p>Una vez identificado el problema, es esencial recopilar toda la información relevante y explorar diferentes opciones. Esto ayuda a garantizar que no se pase por alto ningún detalle crucial. A partir de ahí, analizar los posibles resultados de cada alternativa permite sopesar las ventajas y las desventajas. Tras elegir la mejor opción, es importante asumir la responsabilidad de la decisión y revisar su impacto a lo largo del tiempo. Reflexionar sobre las decisiones ayuda a perfeccionar el proceso y conduce a mejores decisiones en el futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el primer paso en el proceso de toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Elegir la mejor solución",
+            "isCorrect": false
+          },
+          {
+            "answer": "Identificar el problema",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evaluar las opciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar medidas inmediatas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Identificar claramente el problema es el primer paso crucial para tomar una decisión eficaz."
+      },
+      {
+        "question": "¿Por qué es importante recopilar información antes de tomar una decisión?",
+        "answers": [
+          {
+            "answer": "Retrasa el proceso de decisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea más confusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporciona una base sólida para evaluar las opciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Provoca decisiones emocionales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Recopilar información ayuda a evaluar exhaustivamente todas las opciones y resultados disponibles."
+      },
+      {
+        "question": "¿En qué ayuda reflexionar sobre una decisión?",
+        "answers": [
+          {
+            "answer": "Evitar decisiones futuras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejorar la toma de decisiones futuras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar decisiones más rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Revisar las decisiones pasadas ayuda a perfeccionar el proceso para la próxima vez."
+      },
+      {
+        "question": "¿Qué podría suceder si se omite la evaluación de alternativas?",
+        "answers": [
+          {
+            "answer": "Corres el riesgo de elegir una solución ineficaz.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomas una decisión más creativa.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ahorras tiempo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprendes de tu error.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Evaluar alternativas garantiza que se seleccione la mejor opción posible."
+      },
+      {
+        "question": "¿Por qué es esencial asumir la responsabilidad de tus decisiones?",
+        "answers": [
+          {
+            "answer": "Para eludir la responsabilidad si es necesario.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proyectar seguridad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para crecer y aprender de los resultados.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ignorar las consecuencias.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Asumir la responsabilidad de tus decisiones es clave para la responsabilidad personal y el crecimiento."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Las emociones y su impacto en las decisiones",
+    "description": "<p>Las emociones desempeñan un papel fundamental en la toma de decisiones. Si bien la lógica es importante, nuestros sentimientos pueden influir considerablemente en nuestras elecciones, a veces sin que nos demos cuenta. Las emociones positivas, como la felicidad y el entusiasmo, pueden llevarnos a tomar riesgos, mientras que el miedo o la ansiedad pueden provocar dudas o evasión. Reconocer los factores emocionales que impulsan nuestras decisiones es esencial para lograr un equilibrio emocional en la toma de decisiones.</p><p>Las personas con inteligencia emocional aprenden a reconocer sus sentimientos sin dejar que estos dicten sus acciones. Al identificar los desencadenantes emocionales, los adultos pueden hacer una pausa, reflexionar y responder de manera más racional. Por ejemplo, si estás enojado, es recomendable posponer las decisiones importantes hasta que te hayas calmado y puedas pensar con mayor claridad. Comprender la interacción entre las emociones y la lógica puede conducir a elecciones más reflexivas y equilibradas.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo influyen las emociones en la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Pueden influir tanto positiva como negativamente en las decisiones.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Siempre conducen a los mejores resultados.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nunca afectan las decisiones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudan a eliminar todo riesgo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las emociones pueden nublar o mejorar el juicio según el contexto y el nivel de consciencia."
+      },
+      {
+        "question": "¿Cuál es un beneficio de la consciencia emocional en la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Provoca indecisión.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite acciones impulsadas por las emociones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a controlar las respuestas emocionales.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta la acción impulsiva.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de las emociones permite a las personas detenerse a pensar lógicamente antes de actuar."
+      },
+      {
+        "question": "¿Qué debes hacer si te sientes enojado antes de tomar una decisión importante?",
+        "answers": [
+          {
+            "answer": "Tomar la decisión rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar a estar tranquilo/a para decidir",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pedirle a alguien más que decida por ti",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomar decisiones en un estado de ira puede llevar a un juicio erróneo."
+      },
+      {
+        "question": "¿Qué emoción podría llevar a alguien a evitar una decisión necesaria?",
+        "answers": [
+          {
+            "answer": "Emoción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Miedo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Alegría",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confianza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El miedo puede paralizar la toma de decisiones, lo que lleva a la procrastinación o la evasión."
+      },
+      {
+        "question": "La inteligencia emocional implica:",
+        "answers": [
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suprimir las reacciones emocionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar que las emociones guíen cada decisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocer y gestionar las emociones eficazmente",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La inteligencia emocional incluye la conciencia y la regulación reflexiva de las emociones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Evaluación de riesgos en la toma de decisiones",
+    "description": "<p>Toda decisión conlleva cierto nivel de riesgo. La evaluación de riesgos implica identificar posibles consecuencias negativas y sopesarlas frente a los posibles beneficios. Esto no significa evitar el riesgo por completo, sino tomar decisiones informadas comprendiendo lo que está en juego. Ya sea que esté considerando un cambio de trabajo, una inversión financiera o una mudanza, evaluar los riesgos ayuda a minimizar los impactos negativos.</p><p>Evaluar el riesgo requiere que se haga preguntas como: ¿Qué podría salir mal? ¿Qué tan probable es ese resultado? ¿Qué puedo hacer para reducir el riesgo? Quizás no pueda eliminar todos los riesgos, pero puede prepararse para ellos. Los adultos que practican la conciencia del riesgo tienden a tomar decisiones más mesuradas y seguras, especialmente en situaciones de alto riesgo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo de la evaluación de riesgos en la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Eliminar todo riesgo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retrasar las decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprender y gestionar las posibles desventajas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Centrarse únicamente en las recompensas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Evaluar el riesgo ayuda a prepararse para las consecuencias negativas y a minimizarlas."
+      },
+      {
+        "question": "¿Por qué no siempre es prudente evitar el riesgo?",
+        "answers": [
+          {
+            "answer": "Porque el riesgo siempre conlleva al fracaso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque agiliza la toma de decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque evita pensar demasiado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque algunos riesgos ofrecen valiosas recompensas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Gestionar los riesgos puede conducir al crecimiento personal y profesional."
+      },
+      {
+        "question": "¿Qué se debe considerar al evaluar el riesgo?",
+        "answers": [
+          {
+            "answer": "Solo el mejor escenario posible",
+            "isCorrect": false
+          },
+          {
+            "answer": "El peor escenario posible y su probabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "El estado emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "La opinión de los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender las posibles consecuencias ayuda a prepararse y planificar."
+      },
+      {
+        "question": "¿Cuál es una pregunta útil al evaluar el riesgo?",
+        "answers": [
+          {
+            "answer": "¿Quién más está tomando la misma decisión?",
+            "isCorrect": false
+          },
+          {
+            "answer": "¿Qué tan rápido puedo decidir?",
+            "isCorrect": false
+          },
+          {
+            "answer": "¿Qué pasos pueden reducir este riesgo?",
+            "isCorrect": true
+          },
+          {
+            "answer": "¿Puedo ignorar el problema?",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reducir el riesgo de forma proactiva hace que la decisión sea más segura y estratégica."
+      },
+      {
+        "question": "Una persona que evita todo riesgo podría perderse de:",
+        "answers": [
+          {
+            "answer": "Oportunidades de crecimiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Malas experiencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fatiga decisional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensamiento lógico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El riesgo suele ser necesario para alcanzar un mayor éxito y progreso."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Alinear las decisiones con los valores personales",
+    "description": "<p>Uno de los aspectos más importantes de la toma de decisiones es asegurarse de que sus elecciones reflejen sus valores y creencias personales. Cuando sus decisiones se alinean con lo que realmente le importa —como la honestidad, la familia, la salud o la ambición— se siente más realizado y seguro. Los valores actúan como una brújula interna, guiándolo a través de situaciones complejas o inciertas.</p><p>Para clarificar sus valores, pregúntese qué principios prioriza. ¿Prefiere un trabajo bien remunerado o uno más flexible que le permita pasar tiempo con la familia? ¿Valora más la independencia o la colaboración? Saber qué lo motiva ayuda a descartar las opciones que no contribuyen a su felicidad a largo plazo. Las decisiones basadas en valores suelen sentirse correctas y es más fácil defenderlas incluso cuando surgen desafíos.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante alinear las decisiones con sus valores personales?",
+        "answers": [
+          {
+            "answer": "Garantiza el éxito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asegura que las decisiones sean populares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conduce a una mayor satisfacción y coherencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Elimina todo el estrés",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones que se alinean con los valores personales se sienten más significativas y auténticas."
+      },
+      {
+        "question": "¿Cuál es una forma de identificar tus valores?",
+        "answers": [
+          {
+            "answer": "Preguntar a otros qué debería importarte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflexionar sobre lo que más te importa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Elegir lo que está de moda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Centrarse solo en objetivos a corto plazo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La autorreflexión ayuda a descubrir qué principios guían tu vida."
+      },
+      {
+        "question": "Cuando los valores no están claros, la toma de decisiones puede sentirse:",
+        "answers": [
+          {
+            "answer": "Confusa o conflictiva",
+            "isCorrect": true
+          },
+          {
+            "answer": "Segura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Directa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Divertida y espontánea",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tener valores claros ayuda a reducir el conflicto interno al tomar decisiones."
+      },
+      {
+        "question": "Una decisión que entra en conflicto con tus valores podría resultar en:",
+        "answers": [
+          {
+            "answer": "Arrepentimiento a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Satisfacción instantánea",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguna consecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor felicidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Actuar en contra de tus valores a menudo genera incomodidad o remordimiento."
+      },
+      {
+        "question": "¿Cómo ayudan los valores a tomar decisiones difíciles?",
+        "answers": [
+          {
+            "answer": "Te hacen sentir culpable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Eliminan toda incertidumbre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sirven de guía personal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confunden la situación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los valores ofrecen orientación al enfrentar decisiones difíciles."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Toma de decisiones en situaciones reales",
+    "description": "<p>Aplicar las habilidades de toma de decisiones en situaciones reales es donde la teoría se encuentra con la práctica. Ya sea para gestionar conflictos, administrar las finanzas o planificar la carrera profesional, las decisiones en la vida real suelen implicar presión de tiempo, información limitada y prioridades contrapuestas. Por eso es importante practicar la aplicación de enfoques estructurados en diversas situaciones.</p><p>Comienza por definir el problema y el resultado deseado. Luego, aplica lo aprendido: recopila información, analiza opciones, considera los riesgos, gestiona las emociones y asegúrate de que esté alineado con tus valores. Cuanto más practiques, más intuitivo se volverá el proceso. Con el tiempo, tomarás decisiones más acertadas incluso en entornos de alta presión.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué a veces las decisiones en la vida real son más difíciles?",
+        "answers": [
+          {
+            "answer": "No tienen impacto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Implican situaciones hipotéticas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Incluyen consecuencias reales y presión de tiempo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Siempre son divertidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los escenarios de la vida real requieren pensamiento rápido y conllevan resultados tangibles."
+      },
+      {
+        "question": "¿Cuál debería ser tu primer paso para resolver un problema de la vida real?",
+        "answers": [
+          {
+            "answer": "Actuar de inmediato",
+            "isCorrect": false
+          },
+          {
+            "answer": "Identificar el problema claramente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar la situación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adivinar la mejor solución",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender claramente el problema es clave para resolverlo eficazmente."
+      },
+      {
+        "question": "En las decisiones de la vida real, ¿qué habilidad es la más útil?",
+        "answers": [
+          {
+            "answer": "Narración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Memorización",
+            "isCorrect": false
+          },
+          {
+            "answer": "Habilidades en redes sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensamiento crítico",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El pensamiento crítico permite un análisis exhaustivo y decisiones más inteligentes."
+      },
+      {
+        "question": "¿Cómo puedes mejorar tu toma de decisiones con la práctica?",
+        "answers": [
+          {
+            "answer": "Imitando a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomando decisiones impulsivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aplicando métodos estructurados con regularidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitando la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La práctica repetida genera confianza y habilidad en la toma de decisiones."
+      },
+      {
+        "question": "¿Cuál es una buena estrategia cuando te sientes abrumado por las opciones?",
+        "answers": [
+          {
+            "answer": "Elegir al azar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Centrarte en lo que se alinea con tus objetivos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pedir la opinión de todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Posponerlo indefinidamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones alineadas con los objetivos brindan claridad y dirección."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo manejar la presión de grupo en la toma de decisiones",
+    "description": "<p>La presión de grupo puede influir significativamente en la forma en que los adultos toman decisiones. Si bien suele asociarse con la adolescencia, los adultos también se ven influenciados por sus círculos sociales, la dinámica laboral, las expectativas familiares y las normas comunitarias. A veces, la presión de grupo puede llevar a las personas a comprometer sus valores o tomar decisiones que no se alinean con sus objetivos a largo plazo solo para obtener aprobación, evitar conflictos o sentirse aceptadas.</p><p>Manejar la presión de grupo implica desarrollar la autoconciencia y mantenerse firme en las propias creencias y prioridades. Significa tener la seguridad de decir \"no\" cuando algo no parece correcto y comprender que el verdadero respeto proviene de la autenticidad, no de la conformidad. Desarrollar habilidades de asertividad y establecer límites saludables son herramientas esenciales para resistir la influencia negativa y tomar decisiones independientes.</p><p>Reconocer cuándo la opinión de los compañeros es constructiva y cuándo manipuladora es un aspecto clave para la toma de decisiones madura. Está bien considerar las perspectivas de los demás, pero tus decisiones siempre deben reflejar tus propios valores, necesidades y criterio.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una manera eficaz de gestionar la presión de grupo al tomar decisiones?",
+        "answers": [
+          {
+            "answer": "Evitar tomar decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estar siempre de acuerdo con el grupo para mantener la paz",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollar asertividad y establecer límites personales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Adaptar las creencias a la situación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad y los límites claros ayudan a las personas a resistir la presión y a tomar decisiones basadas en sus propios valores."
+      },
+      {
+        "question": "¿Por qué es importante reconocer la presión de grupo en la edad adulta?",
+        "answers": [
+          {
+            "answer": "Porque solo afecta a las decisiones financieras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque puede llevar a comprometer inconscientemente los valores personales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque es fácil evitarla por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque los adultos son inmunes a la influencia social",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adultos pueden tomar decisiones que van en contra de sus creencias sin darse cuenta debido a la presión social o laboral."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una forma positiva de influencia de grupo?",
+        "answers": [
+          {
+            "answer": "Ser obligado a conformarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ser incitado a actuar en contra de tu voluntad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recibir retroalimentación constructiva de un mentor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ser avergonzado por una decisión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La retroalimentación constructiva ayuda a mejorar la toma de decisiones sin comprometer la integridad personal."
+      },
+      {
+        "question": "¿Qué significa ser auténtico al tomar decisiones?",
+        "answers": [
+          {
+            "answer": "Seguir las tendencias sin importar tus opiniones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las opiniones de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar que otros decidan por ti",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones que reflejen tus verdaderas creencias y valores",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las decisiones auténticas provienen de comprender y respetar tus valores y metas personales."
+      },
+      {
+        "question": "¿Cómo puedes identificar cuándo la presión de grupo influye en tu decisión?",
+        "answers": [
+          {
+            "answer": "Cuando sientes ansiedad, incertidumbre o conflicto interno al seguir la corriente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuando estás completamente seguro de tu decisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando tu decisión se alinea con tus objetivos a largo plazo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando nadie ofrece sugerencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El malestar emocional puede ser una señal de que tu decisión está siendo influenciada más por los demás que por tu propio criterio"
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este Curso de Toma de Decisiones para Adultos, esperamos que este recorrido le haya brindado no solo conocimientos, sino también una comprensión más profunda de sí mismo y del mundo que le rodea. La capacidad de tomar decisiones reflexivas e informadas es una de las herramientas más valiosas que puede poseer, y se fortalece con la reflexión, la valentía y la práctica.</p><p>A lo largo de este curso, hemos explorado temas esenciales como la identificación de valores, la evaluación de riesgos, la gestión eficaz del tiempo y el reconocimiento del impacto a largo plazo de las decisiones cotidianas. Estos conceptos no son meramente teóricos; están diseñados para ayudarle a afrontar situaciones de la vida real con confianza y claridad.</p><p>Cada decisión que enfrenta es una oportunidad para aprender, liderar y construir su futuro de manera significativa. Recuerde que tomar decisiones acertadas no se trata de acertar siempre, sino de ser intencional, resiliente y estar abierto al crecimiento.</p><p>Gracias por invertir su tiempo y energía en convertirse en una persona más consciente y capaz de tomar decisiones. Que las habilidades que has desarrollado aquí te sirvan de base sólida para una vida llena de propósito, progreso y realización personal. Sigue aprendiendo, sigue creciendo y confía en ti mismo/a; estás más preparado/a de lo que crees.</p>",
+    "questions": []
+  }
+]

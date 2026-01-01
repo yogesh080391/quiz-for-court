@@ -1,0 +1,2796 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Demos el primer paso hacia una vida más inteligente y honesta!</p><p>Cada decisión que tomamos refleja quiénes somos, y algunas tienen consecuencias más graves que otras. Esta Clase contra el Robo te guiará para que tomes decisiones mejores y más legales que protejan no solo tu futuro, sino también la confianza de quienes te rodean.</p><p>En este curso, explorarás las causas profundas del robo, comprenderás las consecuencias personales y legales, y aprenderás a reemplazar las acciones impulsivas con un comportamiento responsable. Te ayudaremos a reconocer el impacto de tus decisiones, a desarrollar autocontrol y a crear estrategias para manejar la tentación y el estrés.</p><p>Este cuestionario es más que una prueba: es una oportunidad para reflexionar, crecer y asumir la responsabilidad de tus actos. Al participar con honestidad e intención, ya estás avanzando hacia una vida más responsable, respetuosa y empoderada.</p><p>Comencemos y comprométete con un futuro guiado por la integridad y las decisiones positivas.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender las consecuencias del robo",
+    "description": "<p>A veces, el robo puede parecer un delito menor o sin víctimas, pero sus consecuencias son graves y de gran alcance. Al robar, no solo se infringe la ley, sino que también se daña la reputación, las relaciones y las oportunidades. El sistema de justicia penal considera el robo un delito grave, y las penas pueden ir desde multas y servicio comunitario hasta prisión y antecedentes penales permanentes.</p><p>Más allá de las consecuencias legales, el robo afecta la vida personal y profesional. Los empleadores suelen realizar verificaciones de antecedentes, y una acusación por robo puede limitar las perspectivas laborales. La confianza, una vez rota, es difícil de recuperar, y esto se aplica a la familia, los amigos y la sociedad en general. Al comprender el alcance total de las consecuencias, las personas pueden ser más conscientes del verdadero costo del robo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia a largo plazo de una condena por robo?",
+        "answers": [
+          {
+            "answer": "Asesoría legal gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocimiento comunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oportunidades laborales limitadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor estatus social",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los antecedentes penales por robo pueden dificultar la obtención de empleo debido a la falta de confianza de los empleadores."
+      },
+      {
+        "question": "¿Cómo afecta el robo a las relaciones personales?",
+        "answers": [
+          {
+            "answer": "Las fortalece",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede destruir la confianza y causar tensión",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Robar rompe la confianza entre las personas y puede dañar las relaciones con amigos y familiares."
+      },
+      {
+        "question": "¿Qué tipo de sanciones legales puede acarrear un robo?",
+        "answers": [
+          {
+            "answer": "Premios y reconocimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cárcel y multas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una carta de agradecimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicios comunitarios gratuitos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo es un delito penal y puede acarrear graves sanciones, incluyendo cárcel y multas."
+      },
+      {
+        "question": "¿Por qué una acusación por robo podría afectar las oportunidades futuras?",
+        "answers": [
+          {
+            "answer": "Porque mejora tu currículum",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque demuestra un fuerte liderazgo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque crea un historial de deshonestidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque te granjea elogios de la comunidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los empleadores y otras personas pueden considerar un historial de robo como una señal de que una persona no es de fiar."
+      },
+      {
+        "question": "¿Cómo ve la sociedad generalmente el robo?",
+        "answers": [
+          {
+            "answer": "Como una solución ingeniosa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como un comportamiento aceptable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como un delito grave",
+            "isCorrect": true
+          },
+          {
+            "answer": "Como una decisión personal sin consecuencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo se considera un delito grave por la sociedad y se castiga como tal para mantener el orden y la confianza."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer los desencadenantes y las tentaciones",
+    "description": "<p>Comprender qué desencadena el impulso de robar es un paso fundamental para prevenir el robo. Los desencadenantes pueden ser emocionales (como el estrés, la ira o la tristeza), situacionales (como las dificultades económicas o la presión social) o psicológicos (como la búsqueda de emociones fuertes o los problemas de control de los impulsos). Reconocer estos factores desencadenantes permite a las personas desarrollar estrategias de afrontamiento más saludables.</p><p>La tentación puede ser abrumadora, especialmente cuando se tiene fácil acceso a los objetos o se cree que \"nadie se dará cuenta\". Sin embargo, todo acto de hurto conlleva un riesgo y una consecuencia. La clave para evitar el hurto es la autoconciencia: ser consciente de las situaciones que provocan la tentación y tener un plan para alejarse o redirigir los pensamientos. Con las estrategias y el apoyo adecuados, es posible resistir la tentación y construir una vida honesta.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un factor emocional común que desencadena el hurto?",
+        "answers": [
+          {
+            "answer": "Alegría",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Motivación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Entusiasmo por la escuela",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El estrés emocional puede llevar a las personas a tomar malas decisiones, incluido el hurto."
+      },
+      {
+        "question": "¿Cómo puede influir la presión de grupo en el hurto?",
+        "answers": [
+          {
+            "answer": "Puede prevenirlo por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la honestidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede impulsar a las personas a robar para encajar",
+            "isCorrect": true
+          },
+          {
+            "answer": "No hace ninguna diferencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo puede influir en alguien para que robe incluso cuando sabe que está mal."
+      },
+      {
+        "question": "¿Por qué es importante la autoconciencia para evitar el robo?",
+        "answers": [
+          {
+            "answer": "Aumenta la tentación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a identificar situaciones de riesgo y factores desencadenantes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta las decisiones impulsivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a ocultar la conducta de robo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser autoconsciente ayuda a las personas a reconocer cuándo están en riesgo de robar y a tomar medidas para evitarlo."
+      },
+      {
+        "question": "¿Cuál es una forma de resistir la tentación?",
+        "answers": [
+          {
+            "answer": "Evitar pensar en las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener un plan y una red de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Crear una estrategia y contar con el apoyo de otras personas puede ayudar a evitar el robo."
+      },
+      {
+        "question": "¿Qué tipo de situación podría incitar a alguien a robar?",
+        "answers": [
+          {
+            "answer": "Obtener un ascenso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recibir elogios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Unas vacaciones tranquilas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dificultades económicas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las dificultades económicas pueden generar desesperación y aumentar la probabilidad de que una persona robe."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Desarrollando el autocontrol y la responsabilidad",
+    "description": "<p>El autocontrol es la capacidad de gestionar las emociones, los pensamientos y las conductas ante las tentaciones y los impulsos. Es una habilidad que se puede desarrollar con práctica, paciencia e intención. Las personas con un fuerte autocontrol pueden detenerse, reflexionar y elegir conductas acordes con sus valores, incluso cuando resulta difícil.</p><p>La responsabilidad va de la mano del autocontrol. Ser responsable significa aceptar la responsabilidad de las propias acciones y sus consecuencias. Se trata de reconocer los errores, enmendarlos y esforzarse por mejorar. Aprender a asumir la responsabilidad ayuda a construir confianza e integridad. Juntos, el autocontrol y la responsabilidad son herramientas clave para prevenir el robo y vivir una vida más honesta.</p>",
+    "questions": [
+      {
+        "question": "¿En qué ayuda a las personas el autocontrol?",
+        "answers": [
+          {
+            "answer": "Actuar por impulso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar la responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resistir la tentación y tomar decisiones meditadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar sus valores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El autocontrol permite pensar antes de actuar, especialmente ante la tentación."
+      },
+      {
+        "question": "¿Por qué es importante la rendición de cuentas?",
+        "answers": [
+          {
+            "answer": "Ayuda a evitar las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Significa culpar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite actuar sin pensar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera confianza al asumir la responsabilidad de los actos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Asumir la responsabilidad de los actos demuestra madurez y genera confianza en los demás."
+      },
+      {
+        "question": "¿Cómo se puede fortalecer el autocontrol?",
+        "answers": [
+          {
+            "answer": "Ignorando los impulsos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicando la atención plena y planificando con anticipación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cediendo a la tentación ocasionalmente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitando las metas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La atención plena y la planificación ayudan a prepararse para los desafíos y a tomar mejores decisiones."
+      },
+      {
+        "question": "¿Cuál es una señal de responsabilidad?",
+        "answers": [
+          {
+            "answer": "Poner excusas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negar los errores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Admitir los errores y corregirlos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar conversaciones difíciles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La responsabilidad implica reconocer los errores y tomar medidas para mejorar."
+      },
+      {
+        "question": "¿Cómo se relaciona el autocontrol con la prevención del robo?",
+        "answers": [
+          {
+            "answer": "Ayuda a evitar conductas de riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta el robo moderado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Facilita el robo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la percepción",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El autocontrol nos ayuda a pensar antes de actuar, reduciendo la probabilidad de robar."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Explorando los valores y la ética",
+    "description": "<p>Nuestros valores y nuestra ética moldean las decisiones que tomamos a diario. Los valores son los principios que más nos importan, como la honestidad, el respeto, la justicia y la responsabilidad. La ética se refiere a las normas de lo correcto e incorrecto que guían nuestro comportamiento. Cuando actuamos de acuerdo con nuestros valores y convicciones éticas, nos sentimos orgullosos, respetados y dignos de confianza.</p><p>El robo viola la ética personal y social. Implica una falta de respeto hacia la propiedad ajena y una ruptura de la confianza. Comprender tus propios valores te ayuda a tomar mejores decisiones y a sentirte seguro de hacer lo correcto. En momentos difíciles, recurrir a tus valores fundamentales puede ser una guía que te aleje de conductas dañinas y te acerque a la integridad.</p>",
+    "questions": [
+      {
+        "question": "¿Qué son los valores?",
+        "answers": [
+          {
+            "answer": "Normas del gobierno",
+            "isCorrect": false
+          },
+          {
+            "answer": "Principios que guían lo que es importante para nosotros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Metas temporales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensamientos aleatorios",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los valores son creencias personales sobre lo que más importa en la vida."
+      },
+      {
+        "question": "¿Qué significa actuar éticamente?",
+        "answers": [
+          {
+            "answer": "Hacer lo que quieras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones que se alineen con el bien y el mal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Copiar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El comportamiento ético implica hacer lo que es moralmente correcto."
+      },
+      {
+        "question": "¿Cómo entra en conflicto el robo con los valores comunes?",
+        "answers": [
+          {
+            "answer": "Promueve el respeto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoya la justicia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enseña honestidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rompe la confianza y falta el respeto a los demás",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Robar va en contra de valores como el respeto, la justicia y la honestidad."
+      },
+      {
+        "question": "¿Por qué es importante conocer tus valores?",
+        "answers": [
+          {
+            "answer": "Para poder ignorarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para encajar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para guiar las decisiones y construir integridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para poner excusas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer tus valores te ayuda a tomar decisiones de las que puedes estar orgulloso."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de comportamiento ético?",
+        "answers": [
+          {
+            "answer": "Mentir para obtener ventaja",
+            "isCorrect": false
+          },
+          {
+            "answer": "Devolver una cartera perdida",
+            "isCorrect": true
+          },
+          {
+            "answer": "Atribuirse el mérito del trabajo de otra persona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Robar por enojo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El comportamiento ético implica honestidad y hacer lo correcto, incluso cuando nadie nos observa."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Creando un futuro mejor",
+    "description": "<p>El cambio siempre es posible. Elegir vivir con honestidad, asumir la responsabilidad y tomar mejores decisiones hoy puede conducir a un mañana más brillante y exitoso. Todos cometemos errores, pero el crecimiento proviene de aprender de ellos. Al reflexionar sobre las acciones pasadas y comprometerse con el cambio, las personas pueden construir nuevos hábitos que fomenten una vida libre de delitos.</p><p>Construir un futuro mejor significa establecer metas, mantener el enfoque y rodearse de personas que apoyen el cambio positivo. También significa seguir aprendiendo y creciendo, sin importar el pasado. Cada decisión honesta que tomas cuenta, moldeando tu identidad y abriendo puertas a oportunidades que antes creías inalcanzables.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una manera de construir un futuro mejor después de cometer un error?",
+        "answers": [
+          {
+            "answer": "Negarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprender de él y hacer cambios positivos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Repetir el error",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El crecimiento proviene de reconocer las acciones pasadas y aprender de ellas."
+      },
+      {
+        "question": "¿Por qué es importante establecer metas para el futuro?",
+        "answers": [
+          {
+            "answer": "Te ayuda a concentrarte y a mantenerte motivado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Crea presión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace la vida más difícil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la pereza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas dan dirección y te ayudan a trabajar para lograr una vida mejor."
+      },
+      {
+        "question": "¿Cómo ayudan las influencias positivas en el cambio?",
+        "answers": [
+          {
+            "answer": "Dificultan la mejora",
+            "isCorrect": false
+          },
+          {
+            "answer": "Juzgan los errores del pasado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecen ánimo y apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te impulsan a robar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Rodearte de personas que te apoyan te ayuda a mantenerte en el camino correcto."
+      },
+      {
+        "question": "¿Qué significa comprometerse con el cambio?",
+        "answers": [
+          {
+            "answer": "Pensarlo sin actuar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rendirse cuando es difícil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar a que otros cambien primero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar medidas consistentes y honestas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El cambio real se produce a través del esfuerzo diario y la honestidad."
+      },
+      {
+        "question": "¿Por qué nunca es demasiado tarde para cambiar?",
+        "answers": [
+          {
+            "answer": "Porque el cambio es imposible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque a nadie le importa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque todos tenemos la capacidad de crecer",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque tu pasado te define",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Sin importar tu pasado, siempre puedes elegir crecer y crear un futuro mejor."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender los diferentes tipos de robo",
+    "description": "<p>El robo no es un delito uniforme. Se presenta de muchas formas, cada una con métodos, motivos y consecuencias diferentes. Comprender los distintos tipos de robo es fundamental para reconocer no solo las diferencias legales, sino también cómo cada tipo puede afectar a las víctimas, las comunidades y su propio futuro.</p><p>El hurto menor, por ejemplo, suele consistir en robar artículos de bajo valor monetario, a menudo de tiendas o particulares. Si bien puede parecer \"insignificante\", rompe la confianza y puede generar antecedentes penales. El hurto mayor, por otro lado, implica bienes de alto valor y conlleva penas legales más severas. El robo de identidad es otro tipo grave, en el que alguien utiliza la información personal de otra persona, como números de seguridad social o datos de tarjetas de crédito, para obtener un beneficio económico. El robo con allanamiento implica la entrada ilegal a un edificio para cometer un hurto, mientras que el robo a mano armada incluye el uso de la fuerza o la intimidación durante el hurto.</p><p>Conocer las diferencias entre estos tipos de hurto ayuda a reforzar la idea de por qué todo hurto —grande o pequeño— es perjudicial, ilegal y evitable. Al comprender la gravedad de cada uno, podemos tomar decisiones más responsables e informadas que respeten la propiedad ajena y protejan nuestro propio futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la principal diferencia entre robo y allanamiento de morada?",
+        "answers": [
+          {
+            "answer": "El robo implica violencia o amenaza; el allanamiento de morada implica entrada ilegal.",
+            "isCorrect": true
+          },
+          {
+            "answer": "El allanamiento de morada siempre implica robar dinero; el robo no.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El robo es menos grave que el allanamiento de morada.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El allanamiento de morada solo ocurre de noche.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo incluye el uso o la amenaza de la fuerza, mientras que el allanamiento de morada implica entrar ilegalmente en un lugar con la intención de cometer hurto."
+      },
+      {
+        "question": "¿Cuál de los siguientes se considera hurto menor?",
+        "answers": [
+          {
+            "answer": "Robar un coche de lujo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suplantar la identidad de alguien",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hurtar un artículo de 10 dólares en una tienda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Allanar una vivienda",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El hurto menor se refiere a artículos de bajo valor, como mercancía barata de una tienda."
+      },
+      {
+        "question": "¿Qué es el robo de identidad?",
+        "answers": [
+          {
+            "answer": "Robar un coche de un aparcamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar los datos personales de otra persona para obtener un beneficio ilícito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Allanar una vivienda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Robar un bolso por la fuerza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo de identidad es el uso fraudulento de la información privada de alguien para obtener un beneficio económico o personal."
+      },
+      {
+        "question": "¿Por qué es importante comprender los tipos de robo?",
+        "answers": [
+          {
+            "answer": "Aprender a cometerlos sin ser detectado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Saber cuáles son legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprender mejor las consecuencias y tomar decisiones responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Encontrar nuevas formas de robar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los tipos de robo ayuda a las personas a tomar decisiones informadas y evitar conductas delictivas."
+      },
+      {
+        "question": "¿Qué tipo de robo tiene más probabilidades de incluir confrontación física?",
+        "answers": [
+          {
+            "answer": "Robo de identidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hurto menor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Robo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Allanamiento de morada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo implica el uso o la amenaza de la fuerza, lo que lo convierte en el tipo de robo con mayor confrontación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "La mente detrás del robo",
+    "description": "<p>Comprender por qué la gente roba va más allá del simple deseo de obtener algo que no posee. La psicología del robo revela razones complejas: emocionales, sociales e incluso biológicas. Algunas personas roban por necesidad, especialmente ante la pobreza o el hambre. Otras lo hacen por la búsqueda de emociones fuertes o una sensación de poder y control, impulsadas por el impulso o la presión social. En algunos casos, trastornos de salud mental como la cleptomanía —una condición que implica la compulsión de robar sin motivo económico— pueden ser la causa principal.</p><p>Las influencias sociales, como estar rodeado de personas que normalizan el robo o la falta de modelos a seguir positivos, también contribuyen. Además, las personas pueden racionalizar su comportamiento pensando \"todo el mundo lo hace\" o \"no es nada del otro mundo\". Comprender estas motivaciones nos ayuda a desarrollar empatía, no para justificar el comportamiento, sino para reconocer las señales de alerta, reflexionar sobre los desencadenantes personales y buscar mecanismos de afrontamiento más saludables.</p><p>Al comprender mejor estos factores psicológicos, podemos gestionar mejor nuestras decisiones personales, evitar entornos de riesgo y trabajar por un cambio positivo que fomente tanto el crecimiento personal como la responsabilidad social.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de las siguientes opciones es una razón psicológica por la que alguien podría robar?",
+        "answers": [
+          {
+            "answer": "Porque disfrutan haciendo presupuestos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para sentir una sensación de control o emoción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ahorrar dinero legalmente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque son honestos por naturaleza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunas personas roban por la descarga emocional o la sensación de poder que les proporciona."
+      },
+      {
+        "question": "¿Qué es la cleptomanía?",
+        "answers": [
+          {
+            "answer": "Un plan para robar objetos de gran valor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una estrategia para robar en tiendas sin ser detectado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un trastorno mental que causa robo compulsivo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una ley que castiga el hurto menor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La cleptomanía es una condición psicológica en la que una persona siente un fuerte impulso de robar objetos que a menudo ni siquiera necesita."
+      },
+      {
+        "question": "¿Cómo puede la presión social contribuir al robo?",
+        "answers": [
+          {
+            "answer": "Siempre impide que la gente robe.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Anima a la gente a seguir las reglas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede influir en alguien para que robe para encajar.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Lleva a la gente a denunciar delitos.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuando están rodeados de personas que roban o fomentan el robo, pueden sentir presión para hacer lo mismo y ser aceptados."
+      },
+      {
+        "question": "¿Por qué es importante comprender la psicología del robo?",
+        "answers": [
+          {
+            "answer": "Para culpar a otros por robar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para justificar la conducta delictiva.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reconocer las causas profundas y tomar mejores decisiones.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ayudar a la gente a robar con más habilidad.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender las causas psicológicas nos ayuda a reflexionar, buscar ayuda si es necesario y evitar repetir conductas dañinas."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una razón común por la que la gente roba?",
+        "answers": [
+          {
+            "answer": "Problemas de salud mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesidad de alimentos o artículos de primera necesidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de los pares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ahorrar tiempo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Ahorrar tiempo no es una razón psicológica ni emocional para robar; no está relacionada con las motivaciones que impulsan el robo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El robo en la era digital: Delitos cibernéticos, suplantación de identidad y estafas en línea",
+    "description": "<p>En el mundo actual, el robo no se limita a sustraer objetos físicos; también ocurre en línea. Los delitos cibernéticos incluyen actividades como la suplantación de identidad, el phishing, el fraude con tarjetas de crédito y la piratería informática. Estos delitos pueden causar graves daños económicos y emocionales.</p><p>Comprender cómo operan los ciberdelincuentes puede ayudarle a protegerse. Medidas sencillas como usar contraseñas seguras, ser precavido con la información personal y evitar correos electrónicos o enlaces sospechosos pueden reducir el riesgo. Mantenerse informado y alerta es la primera línea de defensa contra el robo digital.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la suplantación de identidad?",
+        "answers": [
+          {
+            "answer": "Suplantar la identidad de otra persona para obtener un beneficio ilícito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usar el nombre de otra persona en una historia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Olvidar la propia identidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ponerle a una mascota el nombre de alguien conocido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La suplantación de identidad consiste en usar la información personal de otra persona para cometer fraude o robo."
+      },
+      {
+        "question": "¿Cuál es una táctica común en las estafas en línea?",
+        "answers": [
+          {
+            "answer": "Enviar flores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecer grandes premios por correo electrónico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pedir ayuda amablemente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Regalar alimentos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los estafadores suelen usar ofertas o promociones falsas para engañar a la gente y obtener su información personal."
+      },
+      {
+        "question": "¿Cómo puedes proteger tu información personal en línea?",
+        "answers": [
+          {
+            "answer": "Compartir tus contraseñas solo con amigos cercanos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar la misma contraseña para todos los sitios web",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener cuidado al compartir información y usar contraseñas seguras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar mensajes sospechosos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La concientización sobre seguridad y el uso de contraseñas seguras pueden prevenir el acceso no autorizado a tus datos."
+      },
+      {
+        "question": "¿Qué es el phishing?",
+        "answers": [
+          {
+            "answer": "Un tipo de videojuego",
+            "isCorrect": false
+          },
+          {
+            "answer": "Compras en línea",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una forma de robo físico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un delito cibernético que utiliza correos electrónicos o sitios web falsos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El phishing engaña a las personas para que revelen información confidencial mediante comunicaciones falsas."
+      },
+      {
+        "question": "¿Por qué es peligroso el robo digital?",
+        "answers": [
+          {
+            "answer": "Cansa a la gente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es difícil de rastrear y puede afectar muchas áreas de la vida",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo ocurre una vez",
+            "isCorrect": false
+          },
+          {
+            "answer": "No afecta al dinero real",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo digital puede ser difícil de detectar y puede tener consecuencias a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Empleo y robo: Deshonestidad en el lugar de trabajo y consecuencias",
+    "description": "<p>El robo en el lugar de trabajo no se limita al robo de dinero o mercancía; también incluye el robo de tiempo, el mal uso de recursos y la falsedad en los informes. Aunque parezca algo pequeño o inofensivo, el robo en el lugar de trabajo puede provocar la pérdida del empleo, consecuencias legales y daños a la reputación.</p><p>Los empleadores confían en la responsabilidad de sus empleados. Quebrantar esa confianza afecta a todo el equipo y puede perjudicar las futuras oportunidades laborales. Optar por la honestidad y el profesionalismo genera credibilidad y éxito a largo plazo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué se considera robo en el lugar de trabajo?",
+        "answers": [
+          {
+            "answer": "Tomarse descansos para comer demasiado largos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar prestados suministros de oficina y no devolverlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Falsificar las hojas de asistencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todas las anteriores",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El robo en el lugar de trabajo incluye acciones que implican un mal uso de los recursos o el tiempo de la empresa."
+      },
+      {
+        "question": "¿Cuál es una consecuencia de robar en el trabajo?",
+        "answers": [
+          {
+            "answer": "Ascenso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bonificación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Despido",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor trabajo en equipo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo en el lugar de trabajo suele conllevar el despido o consecuencias legales."
+      },
+      {
+        "question": "¿Por qué algunas personas roban en el trabajo?",
+        "answers": [
+          {
+            "answer": "Por diversión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Creen que no se darán cuenta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se fomenta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es parte del trabajo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunas personas justifican el hurto en el lugar de trabajo creyendo que sus acciones son demasiado pequeñas para ser descubiertas."
+      },
+      {
+        "question": "¿Cómo se puede prevenir la deshonestidad en el trabajo?",
+        "answers": [
+          {
+            "answer": "Evitar denunciar el hurto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Justificar infracciones menores de las normas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguir las políticas de la empresa y ser responsable",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ocultar los errores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La responsabilidad y la integridad ayudan a prevenir el hurto y a mantener un ambiente de trabajo sano."
+      },
+      {
+        "question": "¿Qué genera la confianza en el lugar de trabajo?",
+        "answers": [
+          {
+            "answer": "Mejores relaciones y un equipo sólido",
+            "isCorrect": true
+          },
+          {
+            "answer": "Falta de comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Caos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más oportunidades para el hurto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La confianza fomenta la colaboración, el respeto y un ambiente de trabajo positivo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El camino hacia la reparación: Entendiendo la restitución y la rehabilitación",
+    "description": "<p>Cuando alguien comete un robo u otra falta, no es el fin del camino; puede ser el comienzo de un proceso para reparar el daño. La restitución implica asumir la responsabilidad, compensando o reparando el daño causado a la víctima. Esto puede incluir la devolución de los artículos robados, la oferta de una compensación económica o una disculpa sincera. Se trata de reconocer el daño y mostrar la voluntad de repararlo.</p><p>La rehabilitación, por otro lado, se centra en el cambio de comportamiento. Esto puede incluir asistir a terapia, participar en programas comunitarios o aprender nuevas habilidades que fomenten el crecimiento personal. El objetivo no es solo castigar, sino ayudar a la persona a reconstruir su vida de manera positiva.</p><p>Tanto la restitución como la rehabilitación son pasos importantes para recuperar la confianza, generar responsabilidad y evitar errores futuros. Demuestran que el cambio es posible y que las personas son mucho más que sus peores decisiones. Todos merecen una segunda oportunidad, pero comienza con reconocer el error y comprometerse a mejorar.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la restitución?",
+        "answers": [
+          {
+            "answer": "Olvidar lo sucedido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recuperar lo robado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reparar el daño causado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Eludir la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La restitución implica compensar el daño causado, ya sea económicamente o mediante otras acciones."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones describe mejor la rehabilitación?",
+        "answers": [
+          {
+            "answer": "Un castigo que termina rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un proceso de aprendizaje, sanación y cambio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una forma de evitar las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un período de descanso de las responsabilidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La rehabilitación ayuda a las personas a crecer y desarrollar hábitos más saludables para evitar repetir conductas dañinas."
+      },
+      {
+        "question": "¿Por qué es importante la restitución para las víctimas?",
+        "answers": [
+          {
+            "answer": "Les hace olvidar el delito.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra que el delincuente se preocupa por las apariencias.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a restaurar la confianza y proporciona un cierre.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los incita a buscar venganza.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuando los delincuentes reparan el daño, demuestran responsabilidad y ayudan a las víctimas a sentirse escuchadas y respetadas."
+      },
+      {
+        "question": "¿En qué podría consistir la rehabilitación?",
+        "answers": [
+          {
+            "answer": "Ignorar el pasado.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Continuar con los viejos hábitos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esconderse de la comunidad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asesoramiento, programas de apoyo o educación.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La rehabilitación incluye pasos que ayudan a las personas a crecer, reflexionar y reintegrarse a la sociedad con una nueva mentalidad."
+      },
+      {
+        "question": "¿Cuál es el primer paso tanto para la reparación como para la rehabilitación?",
+        "answers": [
+          {
+            "answer": "Negar la culpabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asumir la responsabilidad de los propios actos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar el castigo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer el daño causado es el primer paso y el más importante hacia un cambio real."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Planificación para la Prevención de Recaídas: Herramientas para Mantenerse Encaminado",
+    "description": "<p>Prevenir las recaídas es fundamental para la recuperación a largo plazo de conductas relacionadas con el robo. Esto implica identificar los desencadenantes, crear una red de apoyo y establecer metas que fomenten un estilo de vida positivo. Todos tenemos contratiempos, pero planificar con anticipación puede reducir el riesgo de volver a hábitos dañinos.</p><p>La prevención de recaídas también incluye crear rutinas saludables, utilizar estrategias de afrontamiento y buscar ayuda cuando sea necesario. Un plan sólido incluye responsabilidad, motivación y herramientas que te ayuden a mantenerte enfocado en tu crecimiento personal y tu éxito.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es una recaída en el contexto de la prevención de robos?",
+        "answers": [
+          {
+            "answer": "Un pequeño inconveniente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Volver a robar o a tener conductas deshonestas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Olvidar las llaves",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener una discusión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una recaída significa volver a conductas que se intentan dejar atrás."
+      },
+      {
+        "question": "¿Cuál es una forma de prevenir una recaída?",
+        "answers": [
+          {
+            "answer": "Aislarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crear una red de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar riesgos impulsivos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas que te apoyan te ayudan a mantenerte motivado y responsable."
+      },
+      {
+        "question": "¿Por qué es importante conocer tus desencadenantes?",
+        "answers": [
+          {
+            "answer": "Para ignorarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para planificar mejor y evitar situaciones de riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para culpar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para poner a prueba tu fuerza de voluntad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer los desencadenantes te permite tomar medidas para evitarlos o afrontarlos eficazmente."
+      },
+      {
+        "question": "¿Qué incluye un buen plan de prevención de recaídas?",
+        "answers": [
+          {
+            "answer": "Excusas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ideas vagas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Herramientas de afrontamiento y objetivos claros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar el cambio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los planes eficaces incluyen pasos prácticos y estrategias para mantener el rumbo."
+      },
+      {
+        "question": "¿Cuál es el beneficio de establecer objetivos en la prevención de recaídas?",
+        "answers": [
+          {
+            "answer": "Te paraliza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te presiona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te da dirección y motivación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te hace perder el tiempo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas te ayudan a mantenerte enfocado y a progresar positivamente."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Más fuerte que el estrés: Estrategias de afrontamiento efectivas",
+    "description": "<p>Todos enfrentamos estrés, decepción y presión, pero la clave está en cómo los afrontamos. Las estrategias de afrontamiento son técnicas saludables que utilizamos para gestionar las emociones, evitar reacciones impulsivas y mantener la calma en momentos difíciles. Si no contamos con herramientas efectivas para afrontar las dificultades, podemos caer en hábitos negativos como el robo, el consumo de sustancias o el aislamiento.</p><p>Algunas buenas estrategias de afrontamiento incluyen la respiración profunda, la actividad física, escribir un diario, hablar con alguien de confianza, practicar la atención plena y la resolución de problemas. Estas herramientas no eliminan los problemas, pero ayudan a afrontarlos con calma y racionalidad. Es como crear un kit de herramientas emocionales al que podemos recurrir cuando nos sentimos abrumados.</p><p>Aprender a afrontar las dificultades de manera saludable nos da el poder para desenvolvernos en la vida sin recurrir a conductas dañinas. Con el tiempo, fomenta la confianza, la resiliencia y el autocontrol, ayudándonos a mantenernos fieles a nuestras metas y valores sin importar los desafíos que se presenten.</p>",
+    "questions": [
+      {
+        "question": "¿Qué son las estrategias de afrontamiento?",
+        "answers": [
+          {
+            "answer": "Formas de evadir la responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atajos para el éxito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Técnicas para manejar las emociones y el estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un sustituto de la autodisciplina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las estrategias de afrontamiento son herramientas que ayudan a las personas a lidiar con emociones o situaciones difíciles de manera saludable."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una estrategia de afrontamiento positiva?",
+        "answers": [
+          {
+            "answer": "Robar para aliviar la tensión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar los problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reaccionar impulsivamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar profundamente y hablar con un amigo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los métodos de afrontamiento positivos ayudan a regular las emociones y a reducir el estrés sin causar daño."
+      },
+      {
+        "question": "¿Por qué escribir un diario es una herramienta útil para afrontar las dificultades?",
+        "answers": [
+          {
+            "answer": "Te hace olvidar tus problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita lidiar con las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a liberar pensamientos y emociones de forma segura",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te obliga a ignorar tus desencadenantes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Escribir en un diario permite la reflexión, la liberación emocional y la claridad."
+      },
+      {
+        "question": "¿Qué sucede cuando alguien utiliza estrategias de afrontamiento negativas?",
+        "answers": [
+          {
+            "answer": "Sus problemas desaparecen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se sienten mejor de inmediato",
+            "isCorrect": false
+          },
+          {
+            "answer": "A menudo conduce a más problemas o conductas dañinas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Adquieren fortaleza emocional a largo plazo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las conductas de afrontamiento poco saludables, como robar o consumir sustancias, pueden generar consecuencias adicionales."
+      },
+      {
+        "question": "¿Cuál de las siguientes afirmaciones sobre las habilidades de afrontamiento saludables es verdadera?",
+        "answers": [
+          {
+            "answer": "Previenen el estrés para siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudan a gestionar las emociones y a evitar acciones impulsivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "No requieren esfuerzo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo son útiles en situaciones extremas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las estrategias de afrontamiento saludables favorecen la regulación emocional y una mejor toma de decisiones en la vida diaria."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El efecto dominó: Cómo el robo perjudica a las víctimas y a las comunidades",
+    "description": "<p>El robo suele considerarse un \"delito sin víctimas\", especialmente cuando involucra a grandes empresas; sin embargo, en realidad, cada acto de robo genera un efecto dominó que perjudica a las personas y a las comunidades. Para las personas, ser víctima de un robo puede provocar angustia emocional, ansiedad y una sensación permanente de inseguridad. Para los propietarios de pequeños negocios, incluso un robo menor puede significar dificultades financieras, una menor confianza en los empleados y mayores costos de seguridad y seguros.</p><p>Las grandes empresas también trasladan las pérdidas a los clientes mediante precios más altos, y los empleados pueden sufrir recortes salariales o despidos. La comunidad también sufre: los recursos se destinan a la prevención en lugar del crecimiento, y las personas comienzan a sentirse inseguras.</p><p>Comprender el impacto total del robo fomenta la empatía y la responsabilidad. Cuando uno se da cuenta de que sus acciones pueden perjudicar a otros de maneras imperceptibles, resulta más fácil tomar mejores decisiones y asumir la responsabilidad de su papel en la construcción de una sociedad más segura y respetuosa. Cuestionario</p>",
+    "questions": [
+      {
+        "question": "¿Qué efecto emocional puede tener un robo en una víctima?",
+        "answers": [
+          {
+            "answer": "Felicidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad e inseguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Indiferencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo suele provocar que las víctimas se sientan inseguras y angustiadas emocionalmente."
+      },
+      {
+        "question": "¿Cómo afecta el robo a las pequeñas empresas?",
+        "answers": [
+          {
+            "answer": "Mejora la fidelización de los clientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera estrés financiero y problemas de confianza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta los salarios de los empleados",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto real",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo puede perjudicar económicamente a las pequeñas empresas y dañar las relaciones internas."
+      },
+      {
+        "question": "¿Qué sucede cuando las grandes empresas sufren robos frecuentes?",
+        "answers": [
+          {
+            "answer": "Reducen los precios de los productos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cierran definitivamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trasladan los costos a los clientes",
+            "isCorrect": true
+          },
+          {
+            "answer": "No toman ninguna medida",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las empresas suelen subir los precios para compensar las pérdidas causadas por los robos."
+      },
+      {
+        "question": "¿Cuál es el impacto comunitario más amplio de los robos frecuentes?",
+        "answers": [
+          {
+            "answer": "Mejores servicios públicos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor confianza y mayor gasto en seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor cohesión comunitaria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayores tasas de empleo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las comunidades pueden invertir en medidas de seguridad en lugar de en desarrollo cuando los robos son comunes."
+      },
+      {
+        "question": "¿Por qué es importante comprender el efecto dominó de los robos?",
+        "answers": [
+          {
+            "answer": "Para justificar las acciones delictivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para sentir más culpa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para desarrollar empatía y responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para facilitar el robo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer las consecuencias más amplias ayuda a las personas a tomar decisiones más éticas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Mejores decisiones, un futuro más prometedor: Alternativas reales al robo",
+    "description": "<p>Ante dificultades económicas, presión social o problemas emocionales, robar puede parecer la única opción, pero no lo es. Existen muchas alternativas positivas que pueden ayudarte a conseguir lo que necesitas sin perjudicar a otros ni poner en riesgo tu futuro. Estas incluyen buscar ayuda en organizaciones comunitarias locales, solicitar programas de asistencia, desarrollar habilidades laborales, administrar tu presupuesto con inteligencia o incluso hablar con un mentor o consejero de confianza.</p><p>Muchas personas recurren al robo por desesperación, sin saber que existe apoyo disponible. Al conocer alternativas legales y constructivas, las personas pueden satisfacer sus necesidades protegiendo su autoestima, su libertad y sus relaciones.</p><p>Tomar una mejor decisión no siempre es fácil, pero siempre vale la pena. La clave está en pedir ayuda, explorar opciones y creer que mereces una vida basada en la honestidad, el esfuerzo y la integridad. Nunca estás atrapado: siempre hay un mejor camino a seguir.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué algunas personas recurren al robo?",
+        "answers": [
+          {
+            "answer": "Porque quieren ayudar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Por aburrimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque se sienten desesperados o carecen de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para hacer más amigos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos recurren al robo porque desconocen alternativas más saludables o sienten que no tienen opciones."
+      },
+      {
+        "question": "¿Cuál es una alternativa positiva al robo cuando se enfrenta a dificultades económicas?",
+        "answers": [
+          {
+            "answer": "Tomar lo que se necesita a escondidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pedir ayuda a los recursos comunitarios",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros por la situación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos programas locales ofrecen asistencia, y solicitarla es un paso positivo."
+      },
+      {
+        "question": "¿Cómo puede el desarrollo de habilidades laborales ayudar a evitar el robo?",
+        "answers": [
+          {
+            "answer": "Garantiza dinero al instante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te enseña a robar mejor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea oportunidades para obtener ingresos legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce el estrés por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mejorar tus habilidades puede brindarte mejores perspectivas laborales y estabilidad financiera."
+      },
+      {
+        "question": "¿Por qué pedir ayuda es una alternativa eficaz al robo?",
+        "answers": [
+          {
+            "answer": "Es una señal de debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra que no puedes resolver problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la autoestima y te conecta con recursos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evita enfrentar tus problemas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar ayuda es una manera madura y valiente de afrontar los desafíos."
+      },
+      {
+        "question": "¿A qué conduce tomar mejores decisiones?",
+        "answers": [
+          {
+            "answer": "Riqueza garantizada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un futuro más prometedor y crecimiento personal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una vida aburrida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recompensas instantáneas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Elegir caminos legales y positivos abre la puerta al éxito y la integridad a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Mantenerse alerta: El poder de la conciencia situacional para evitar la tentación",
+    "description": "<p>La conciencia situacional es la capacidad de reconocer lo que sucede a tu alrededor y cómo puede influir en tus acciones. Muchas personas que roban no lo planean con anticipación; simplemente actúan por impulso cuando se presenta la oportunidad. Ser consciente de tu entorno, tus emociones y tus desencadenantes puede ayudarte a detenerte, pensar y tomar una mejor decisión.</p><p>Por ejemplo, si sabes que sientes la tentación cuando estás solo en una tienda o cuando tienes dificultades económicas, puedes prepararte evitando situaciones riesgosas, practicando el diálogo interno positivo o contactando a alguien de confianza. Reconocer los momentos de alto riesgo antes de que ocurran te da poder: el poder de decir \"no\" cuando más importa.</p><p>Desarrollar la conciencia situacional no se trata de tener miedo; se trata de ser inteligente, estar alerta y tener el control. Te mantiene a salvo, protege tu futuro y refuerza tu capacidad de mantenerte fiel a tus valores, incluso cuando nadie te observa.</p>",
+    "questions": [
+      {
+        "question": "¿Qué te ayuda a reconocer la conciencia situacional?",
+        "answers": [
+          {
+            "answer": "Lo que piensan los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lo que sucede a tu alrededor y cómo afecta tus decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cómo robar sin ser detectado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Qué hacer solo en caso de emergencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La conciencia situacional implica observar tu entorno y comprender cómo puede influir en tus acciones."
+      },
+      {
+        "question": "¿Por qué es importante reconocer tus desencadenantes?",
+        "answers": [
+          {
+            "answer": "Para evitar la responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para culpar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prepararte y evitar actuar impulsivamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para encontrar oportunidades para robar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer tus desencadenantes te ayuda a controlar la tentación y a tomar mejores decisiones."
+      },
+      {
+        "question": "¿Qué acción es útil cuando sientes la tentación?",
+        "answers": [
+          {
+            "answer": "Ignorar tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permanecer en la situación de riesgo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Contactar a una persona de confianza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esperar a que alguien te detenga",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hablar con alguien puede ayudarte a controlar el impulso y guiarte hacia la decisión correcta."
+      },
+      {
+        "question": "¿Cuál es el principal beneficio de desarrollar la conciencia situacional?",
+        "answers": [
+          {
+            "answer": "Te vuelves más desconfiado/a",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprendes a controlar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitas interactuar con la gente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantienes el control de tus propias decisiones",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Ser consciente te ayuda a tomar decisiones conscientes, basadas en valores."
+      },
+      {
+        "question": "¿Cómo protege la conciencia situacional tu futuro?",
+        "answers": [
+          {
+            "answer": "Evitando todos los errores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduciendo tus ingresos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Manteniéndote alejado de situaciones de riesgo y tentaciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomentando los atajos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantenerse alerta te ayuda a tomar decisiones más seguras e inteligentes que te ayudan a alcanzar tus objetivos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Medios de comunicación y mentalidad: Comprender la influencia de la sociedad en el robo",
+    "description": "<p>El mundo actual está repleto de mensajes de la televisión, el cine, las redes sociales y la publicidad, y no todos promueven valores honestos. A veces, los medios de comunicación glorifican el robo, mostrándolo como algo emocionante, divertido o una forma rápida de progresar. En realidad, el robo conlleva graves consecuencias y causa un daño real, pero los medios rara vez muestran esta faceta.</p><p>La sociedad también presiona a las personas para que tengan los últimos modelos de teléfonos, ropa o artículos de lujo. Esta cultura de la \"apariencia\" puede hacer que las personas se sientan inferiores, lo que lleva a algunas a robar solo para encajar. Pero es importante recordar: tu valía no se define por lo que posees.</p><p>Reconocer cómo los medios de comunicación y la presión social pueden influir en tus pensamientos es un paso fundamental para resistir la tentación. Tienes el poder de filtrar lo que absorbes, elegir modelos a seguir que reflejen tus valores y construir tu identidad sobre la integridad, no sobre la imagen. En un mundo lleno de ruido, elige la voz que habla con verdad y respeto propio.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo suelen representar los medios de comunicación el robo?",
+        "answers": [
+          {
+            "answer": "Siempre perjudicial",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aburrido e intrascendente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Divertido, emocionante o inofensivo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Algo que solo hacen las malas personas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los medios de comunicación a menudo glorifican el robo sin mostrar las consecuencias reales."
+      },
+      {
+        "question": "¿Qué tipo de presión puede ejercer la sociedad sobre las personas?",
+        "answers": [
+          {
+            "answer": "Para evitar las redes sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para valorar la bondad por encima de todo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para rechazar todas las formas de entretenimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aparentar éxito a través de lo material",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La sociedad a menudo promueve la idea de que la apariencia y las posesiones definen el éxito."
+      },
+      {
+        "question": "¿Cuál es una forma saludable de resistir la influencia de los medios de comunicación?",
+        "answers": [
+          {
+            "answer": "Imitar a los influencers para sentirse mejor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comparar constantemente tu vida con la de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguir tus propios valores y pensar críticamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Creer todo lo que ves en internet",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El pensamiento crítico te ayuda a filtrar los mensajes y a mantenerte fiel a tus valores."
+      },
+      {
+        "question": "¿Por qué es peligroso basar tu identidad en las posesiones?",
+        "answers": [
+          {
+            "answer": "Fomenta la creatividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalece tus valores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede llevarte a robar para ser aceptado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te ayuda a sentirte más realizado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Si la identidad está ligada a lo material, las personas pueden sentir la presión de robar para encajar."
+      },
+      {
+        "question": "¿Qué es una mejor base para tu autoestima?",
+        "answers": [
+          {
+            "answer": "Vivir con integridad y respeto propio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tener muchos seguidores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Poseer artículos de moda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer lo que otros esperan",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La verdadera confianza y la autoestima provienen de tu carácter, no de tus posesiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Dominando el Momento: Control de Impulsos y Regulación Emocional",
+    "description": "<p>¿Alguna vez has hecho algo en un arrebato y te has arrepentido después? Eso es consecuencia de un mal control de los impulsos. Cuando emociones intensas como la ira, la ansiedad o el estrés se apoderan de ti, tu cerebro puede pasar al modo de \"reacción\" en lugar del modo de \"pensamiento\". En esos momentos, robar puede parecer una solución rápida, pero conlleva graves consecuencias.</p><p>El control de los impulsos consiste en reconocer tus sentimientos antes de que te dominen. La regulación emocional te enseña a gestionar esos sentimientos de forma saludable. Ya sea respirando profundamente, haciendo una pausa para reflexionar o hablando con alguien, estas técnicas te ayudan a recuperar el control cuando te asaltan las tentaciones.</p><p>Aprender a gestionar tus emociones no significa ignorarlas, sino comprenderlas y utilizarlas como guía, no como detonante. Con la práctica, puedes sustituir las reacciones impulsivas por respuestas reflexivas y crear hábitos que te ayuden a ser una persona más fuerte y resiliente.</p>",
+    "questions": [
+      {
+        "question": "¿Qué ayuda a prevenir el control de los impulsos?",
+        "answers": [
+          {
+            "answer": "Analizar demasiado cada decisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar sin pensar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hablar de tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar responsabilidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El control de los impulsos te ayuda a detenerte y considerar las consecuencias antes de reaccionar."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una estrategia saludable de regulación emocional?",
+        "answers": [
+          {
+            "answer": "Ignorar completamente tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gritar para liberar la ira",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar profundamente y reflexionar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Actuar inmediatamente para sentirte mejor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La respiración profunda y la reflexión calman el cuerpo y ayudan a pensar con claridad."
+      },
+      {
+        "question": "¿Por qué es importante reconocer las emociones antes de actuar?",
+        "answers": [
+          {
+            "answer": "Para reprimir los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para actuar de forma más eficiente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar todas las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para comprender y gestionar mejor tus reacciones",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Reconocer las emociones te da el poder de elegir una mejor respuesta."
+      },
+      {
+        "question": "¿Cuál es una consecuencia común de actuar impulsivamente?",
+        "answers": [
+          {
+            "answer": "Recompensas a largo plazo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Arrepentimiento y consecuencias negativas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las acciones impulsivas suelen tener consecuencias no deseadas y arrepentimiento."
+      },
+      {
+        "question": "¿Qué es la regulación emocional?",
+        "answers": [
+          {
+            "answer": "Eliminar las emociones por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Controlar los sentimientos de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprender y gestionar las propias emociones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar situaciones que provocan emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La regulación emocional ayuda a mantener la calma y a actuar con sensatez en cualquier situación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Entendiendo el Sistema: Defensas Legales y Conceptos Básicos de la Sala",
+    "description": "<p>Enfrentar consecuencias legales puede ser intimidante, pero comprender cómo funciona el sistema judicial puede ayudarle a sentirse más informado y preparado. Cuando alguien es acusado de robo, el proceso legal generalmente implica una comparecencia ante el tribunal, la posible representación de un abogado y la oportunidad de presentar pruebas o una defensa.</p><p>Las defensas legales no siempre significan que alguien se libre fácilmente. Forman parte de un sistema diseñado para garantizar la equidad. A veces, circunstancias como la falta de intención, la confusión de identidad o incluso problemas de salud mental pueden afectar la forma en que se juzga un caso. El tribunal considera los hechos, las pruebas y la intención antes de tomar decisiones.</p><p>También es importante comprender que ser honesto y cooperar en el tribunal suele ser más útil que intentar evadir la responsabilidad. Reconocer sus actos, buscar una compensación o aceptar un programa de rehabilitación puede demostrarle al juez que usted se toma en serio el cambio. La justicia no se trata solo de castigo, sino también de aprendizaje y progreso.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo de una defensa legal?",
+        "answers": [
+          {
+            "answer": "Probar la culpabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Explicar o justificar las acciones dentro del marco legal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Eludir la responsabilidad por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sustituir los procesos judiciales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las defensas legales ayudan al tribunal a comprender el contexto y los hechos de manera justa."
+      },
+      {
+        "question": "¿Qué sucede cuando alguien es acusado de robo?",
+        "answers": [
+          {
+            "answer": "Es encarcelado inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se le impone una multa en el acto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se somete a un proceso legal ante un tribunal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se le prohíbe la entrada a las tiendas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El sistema judicial garantiza un proceso justo con audiencias y pruebas."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones puede constituir una defensa legal válida?",
+        "answers": [
+          {
+            "answer": "Negar todo sin razón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Admitir la culpabilidad sin explicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Error de identidad o falta de intención",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a otros con ligereza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales examinan si la persona tenía la intención de cometer el robo y si es el sospechoso correcto."
+      },
+      {
+        "question": "¿Por qué un juez podría ver la cooperación de forma positiva?",
+        "answers": [
+          {
+            "answer": "Ahorra tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra respeto y voluntad de cambio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conduce a una condena más larga",
+            "isCorrect": false
+          },
+          {
+            "answer": "Molesta al abogado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La cooperación honesta demuestra responsabilidad y puede influir positivamente en el resultado."
+      },
+      {
+        "question": "¿Cuál es el objetivo del sistema de justicia además del castigo?",
+        "answers": [
+          {
+            "answer": "Fama y publicidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar trámites burocráticos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyar el cambio y el crecimiento personal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Controlar la vida de todos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La justicia también busca la rehabilitación y ayuda a las personas a reintegrarse de manera responsable."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reputación Manchada: El Impacto a Largo Plazo de un Antecedentes Penales por Robo",
+    "description": "<p>Una condena por robo no termina con el juicio; puede perseguirte durante años. Tener antecedentes penales por robo puede afectar tu capacidad para conseguir trabajo, alquilar una vivienda, solicitar préstamos o incluso viajar al extranjero. Muchos empleadores y arrendadores realizan verificaciones de antecedentes, e incluso un solo robo puede generar dudas sobre tu confiabilidad.</p><p>También puede afectar tus relaciones personales y tu autoestima. La gente puede empezar a tratarte de forma diferente, y recuperar la confianza puede llevar tiempo. Las consecuencias pueden parecer abrumadoras, pero no son permanentes. Asumir la responsabilidad, trabajar en tu rehabilitación y mostrar un cambio constante puede ayudarte a superar estos obstáculos.</p><p>Comprender estos efectos a largo plazo puede ser una gran motivación para evitar el robo por completo. Tu futuro es demasiado valioso como para arriesgarlo por una ganancia a corto plazo. Cada buena decisión que tomes ahora contribuye a construir un futuro lleno de oportunidades, no de obstáculos.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia a largo plazo de una condena por robo?",
+        "answers": [
+          {
+            "answer": "Ascenso inmediato en el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor facilidad para viajar al extranjero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dificultad para encontrar empleo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor puntaje crediticio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos empleadores dudan en contratar a alguien con antecedentes por robo debido a la desconfianza que generan."
+      },
+      {
+        "question": "¿Cómo puede afectar un antecedente por robo a tus opciones de vivienda?",
+        "answers": [
+          {
+            "answer": "Los propietarios prefieren alquilar a personas con antecedentes penales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te ayuda a obtener descuentos en el alquiler",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede llevar a la aprobación automática",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar que los propietarios rechacen tu solicitud",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los propietarios pueden negar la vivienda si una verificación de antecedentes revela una condena por robo."
+      },
+      {
+        "question": "¿Cuál de estas opciones es una manera de seguir adelante después de una condena por robo?",
+        "answers": [
+          {
+            "answer": "Ignorar el pasado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguir robando para sobrevivir",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asumir la responsabilidad y mostrar un cambio positivo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cambiarse el nombre",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer los errores y trabajar activamente para mejorar reconstruye la confianza."
+      },
+      {
+        "question": "¿Cuál es un impacto emocional común de una condena por robo?",
+        "answers": [
+          {
+            "answer": "Mayor confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejores amistades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sensación de libertad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida de autoestima",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los antecedentes por robo pueden generar sentimientos de vergüenza o aislamiento, lo que afecta la autoestima."
+      },
+      {
+        "question": "¿Por qué es importante comprender los efectos a largo plazo del robo?",
+        "answers": [
+          {
+            "answer": "Para tomar decisiones delictivas más inteligentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para encontrar resquicios legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reconocer qué está realmente en riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para asustar a otros",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer el impacto a largo plazo ayuda a tomar mejores decisiones, orientadas al futuro."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cuando la compulsión se apodera de uno: Adicción y robo",
+    "description": "<p>La adicción no se limita a las sustancias; también puede abarcar comportamientos. Para algunos, robar se convierte en un acto compulsivo impulsado por problemas más profundos, como la ludopatía, el abuso de sustancias o incluso la adicción a las compras (cleptomanía). En estos casos, el robo no siempre se centra en el objeto en sí, sino en satisfacer un deseo o sobrellevar el dolor emocional.</p><p>La adicción puede alterar la química cerebral, dificultando el pensamiento claro y la capacidad de resistir los impulsos. Si bien no justifica la conducta ilegal, sí explica por qué algunas personas pueden tener más dificultades que otras para romper el ciclo del robo. Reconocer la adicción como un factor permite brindar un apoyo más compasivo y específico, como terapia, programas de recuperación o asesoramiento psicológico.</p><p>Abordar la causa raíz es fundamental para un cambio duradero. Si la adicción influye, la solución no se trata solo de detener el robo, sino de sanar las causas subyacentes.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo puede la adicción influir en la conducta de robo?",
+        "answers": [
+          {
+            "answer": "Elimina toda culpa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede llevar al robo compulsivo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Impide que las personas piensen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a las personas a planificar mejor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción puede crear impulsos que resultan en robos impulsivos o compulsivos."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de adicción conductual?",
+        "answers": [
+          {
+            "answer": "Diabetes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adicción al juego",
+            "isCorrect": true
+          },
+          {
+            "answer": "Quemaduras solares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción al juego es un problema conductual que puede llevar a las personas a robar para financiar su adicción."
+      },
+      {
+        "question": "¿A qué se refiere la cleptomanía?",
+        "answers": [
+          {
+            "answer": "Miedo a ir de compras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impulso de regalar cosas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Compulsión a robar artículos sin necesitarlos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Miedo al castigo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La cleptomanía es un trastorno mental reconocido que implica un impulso incontrolable de robar."
+      },
+      {
+        "question": "¿Por qué es importante abordar la adicción en la prevención del robo?",
+        "answers": [
+          {
+            "answer": "Para evitar cargos penales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para controlar los antojos y las causas subyacentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar hablar de las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para obtener más artículos gratis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender y tratar la adicción puede ayudar a romper el ciclo del robo."
+      },
+      {
+        "question": "¿Cuál es un primer paso saludable si la adicción está influyendo en tus acciones?",
+        "answers": [
+          {
+            "answer": "Aislarse de todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negar que exista un problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar ayuda profesional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ocultar mejor la conducta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar ayuda es el primer paso hacia la recuperación y el cambio a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Ponte en su lugar: El poder de la empatía para prevenir el robo",
+    "description": "<p>La empatía —la capacidad de comprender y sentir lo que otra persona está experimentando— es una herramienta poderosa para tomar decisiones éticas. Cuando las personas roban, a menudo no consideran el impacto emocional, financiero y personal que esto tiene en los demás. Ponerse en el lugar del otro puede cambiar esa perspectiva. ¿Cómo te sentirías si fueras la víctima? ¿Cómo te sentirías si te quitaran algo importante?</p><p>La empatía desarrolla la inteligencia emocional y nos ayuda a conectar con los demás de maneras más significativas. También puede servir como una brújula interna sólida cuando nos enfrentamos a decisiones difíciles. Comprender el dolor o la pérdida de otra persona puede influir en que actuemos con compasión en lugar de con interés propio.</p><p>Fortalecer tu empatía no solo ayuda a los demás, sino que también te ayuda a convertirte en una persona más reflexiva y responsable, capaz de tomar decisiones que impacten positivamente en tu comunidad y en tu propia vida.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa la empatía?",
+        "answers": [
+          {
+            "answer": "Sentir lástima por alguien",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las emociones de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprender y compartir los sentimientos de otra persona",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dar consejos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La empatía implica ponerse en el lugar emocional de otra persona."
+      },
+      {
+        "question": "¿Cómo puede la empatía ayudar a prevenir el robo?",
+        "answers": [
+          {
+            "answer": "Ayuda a salir impune",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la fuerza personal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que la gente tema las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite comprender el daño que causa el robo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Cuando se comprende verdaderamente el dolor de la víctima, es menos probable hacerle daño."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de toma de perspectiva?",
+        "answers": [
+          {
+            "answer": "Ignorar la historia de alguien",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a la víctima",
+            "isCorrect": false
+          },
+          {
+            "answer": "Imaginar cómo se siente estar en la situación de otra persona",
+            "isCorrect": true
+          },
+          {
+            "answer": "Juzgar a los demás rápidamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La empatía consiste en ponerse mentalmente en el lugar del otro."
+      },
+      {
+        "question": "¿Por qué se considera la empatía un signo de madurez emocional?",
+        "answers": [
+          {
+            "answer": "Ayuda a reaccionar con consideración y respeto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Demuestra debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite controlar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reprime las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La madurez emocional implica gestionar las propias emociones y comprender las de los demás."
+      },
+      {
+        "question": "¿Cómo se puede desarrollar la empatía?",
+        "answers": [
+          {
+            "answer": "Evitar a la gente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicar la escucha activa y conocer las historias de los demás",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pensar solo en tus problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Competir con todos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La empatía se desarrolla al conectar con las personas e intentar comprender su punto de vista."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Integridad en el trabajo: Entendiendo el robo en el lugar de trabajo",
+    "description": "<p>El robo en el lugar de trabajo es uno de los tipos de robo más comunes y se presenta de muchas formas. No se trata solo de tomar dinero o mercancía; también puede incluir robar tiempo, usar indebidamente los recursos de la empresa o falsificar las horas trabajadas. Muchas personas justifican el robo en el lugar de trabajo diciendo: «La empresa gana suficiente dinero» o «Todos lo hacen», pero estas acciones tienen consecuencias reales.</p><p>Las empresas sufren pérdidas que afectan la seguridad laboral, la cultura empresarial e incluso la confianza de los clientes. También puede dañar las relaciones entre compañeros de trabajo y dar lugar a medidas disciplinarias o cargos penales. Actuar con honestidad e integridad en el trabajo no se trata solo de cumplir las normas, sino de construir una reputación de la que puedas estar orgulloso.</p><p>El comportamiento ético en el lugar de trabajo demuestra responsabilidad, genera respeto y abre la puerta a oportunidades. Recuerda: tu integridad vale más que cualquier cosa que puedas robar.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es un ejemplo de robo en el lugar de trabajo?",
+        "answers": [
+          {
+            "answer": "Tomarse un descanso para almorzar más largo de vez en cuando",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar el tiempo personal para ayudar a un compañero de trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Falsificar las hojas de asistencia para obtener un pago extra",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pedirle un aumento de sueldo al jefe",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Alterar los registros de asistencia se considera robar tiempo y dinero a la empresa."
+      },
+      {
+        "question": "¿Por qué algunas personas justifican el robo en el lugar de trabajo?",
+        "answers": [
+          {
+            "answer": "Porque les gusta su trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Creen que la empresa no se dará cuenta o no le importará",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reciben una recompensa por robar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quieren un ascenso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunos racionalizan el robo suponiendo que no perjudicará a una gran empresa."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia del robo en el lugar de trabajo?",
+        "answers": [
+          {
+            "answer": "Una bonificación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocimiento del equipo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Despido o acciones legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Más tiempo libre",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Robar a tu empleador puede resultar en el despido o incluso en cargos."
+      },
+      {
+        "question": "¿Cuál es la mejor manera de prevenir el robo en el lugar de trabajo?",
+        "answers": [
+          {
+            "answer": "Dar ejemplo con un comportamiento ético",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar ir al trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar solo cosas pequeñas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las normas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Demostrar integridad puede influir en otros para que hagan lo mismo."
+      },
+      {
+        "question": "¿Por qué es importante ser honesto en el trabajo?",
+        "answers": [
+          {
+            "answer": "Te ayuda a ascender más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a generar confianza y protege tu reputación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te ayuda a pasar desapercibido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te permite saltarte las normas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La confiabilidad es esencial para una carrera exitosa a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cultura y Robo — Cómo las Normas, el Entorno y la Educación Moldean las Decisiones",
+    "description": "<p>Nuestros valores y comportamientos suelen estar moldeados por la cultura en la que crecemos; esto incluye nuestra percepción del bien y del mal. En algunos entornos, el robo puede normalizarse o verse como una forma de sobrevivir o ganar estatus. Los mensajes de la familia, la comunidad e incluso los medios de comunicación pueden difuminar los límites del comportamiento ético.</p><p>Comprender cómo las normas culturales y la educación influyen en las decisiones ayuda a las personas a reconocer las creencias heredadas y a decidir si estas fomentan una vida sana y respetuosa de la ley. Romper este ciclo implica cuestionar los hábitos dañinos y adoptar valores que conduzcan al respeto y la autoestima a largo plazo.</p><p>Reconocer estas influencias es un paso fundamental para tomar decisiones conscientes y responsables que reflejen nuestros verdaderos objetivos y carácter.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo puede la cultura influir en la perspectiva de una persona sobre el robo?",
+        "answers": [
+          {
+            "answer": "Siempre fomenta la honestidad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede normalizar o justificar el robo en ciertas situaciones.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Enseña los mismos valores a todos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Garantiza que la gente no robará.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las normas culturales a veces pueden hacer que el robo parezca aceptable, especialmente en entornos de alta presión."
+      },
+      {
+        "question": "¿Qué papel puede desempeñar la crianza en las decisiones de una persona sobre el robo?",
+        "answers": [
+          {
+            "answer": "Puede moldear la comprensión que tiene una persona sobre el bien y el mal.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Siempre enseña comportamientos delictivos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene influencia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asegura que alguien nunca robará.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La familia y las experiencias de la infancia influyen fuertemente en los valores y la toma de decisiones de una persona."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un ejemplo de influencia cultural en el comportamiento?",
+        "answers": [
+          {
+            "answer": "Un rencor personal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una condición genética",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una comunidad que considera el hurto en tiendas como una forma de supervivencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Leer un libro",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El entorno cultural puede influir en cómo las personas justifican o perciben el robo."
+      },
+      {
+        "question": "¿Por qué es importante evaluar las normas con las que creciste?",
+        "answers": [
+          {
+            "answer": "Para rechazar todo lo de tu pasado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aprender a manipular a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para identificar si apoyan las decisiones éticas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para olvidar tu cultura",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reflexionar sobre tus valores te ayuda a tomar decisiones que se alinean con tu crecimiento personal."
+      },
+      {
+        "question": "¿Qué puede ayudar a alguien a cambiar las influencias culturales negativas?",
+        "answers": [
+          {
+            "answer": "Ignorarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rodearlos de modelos a seguir positivos y redes de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pretender que no existen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislarse de la sociedad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las influencias positivas pueden ayudar a cambiar la forma de pensar y promover un comportamiento ético."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Educación Financiera y Prevención de Robos — Desarrollando Habilidades Financieras para Decisiones Más Inteligentes",
+    "description": "<p>La falta de conocimientos financieros puede conducir a la desesperación y a malas decisiones, incluyendo el robo. Cuando las personas no entienden cómo presupuestar, ahorrar o administrar sus deudas, pueden sentirse atrapadas o indefensas. El estrés financiero es un importante factor de riesgo que empuja a algunos hacia conductas delictivas como una salida.</p><p>Aprender sobre finanzas personales —como presupuestar, priorizar necesidades y deseos, y planificar el futuro— empodera a las personas para tomar decisiones informadas sin recurrir al robo. La educación financiera no se trata solo de dinero; se trata de libertad, confianza y responsabilidad.</p><p>Al desarrollar habilidades de administración del dinero, las personas reducen el estrés financiero y hacen que el robo sea mucho menos tentador como solución.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un beneficio de la educación financiera?",
+        "answers": [
+          {
+            "answer": "Te da confianza para administrar el dinero sin robar.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te ayuda a evitar hacer un presupuesto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Garantiza riqueza.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te enseña a engañar al sistema.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Entender las finanzas permite tomar mejores decisiones y reduce el riesgo de robo."
+      },
+      {
+        "question": "¿Por qué una mala administración del dinero puede llevar al robo?",
+        "answers": [
+          {
+            "answer": "Siempre conduce a la riqueza.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Causa aburrimiento.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede crear desesperación financiera.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta el ahorro.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas con conocimientos financieros limitados pueden recurrir al robo por frustración o necesidad."
+      },
+      {
+        "question": "¿Cuál es una habilidad financiera básica que puede prevenir el robo?",
+        "answers": [
+          {
+            "answer": "Compras impulsivas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presupuestar gastos.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar facturas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gastar sin límites.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hacer un presupuesto te ayuda a planificar tus gastos y evitar estrés financiero innecesario."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una trampa financiera común?",
+        "answers": [
+          {
+            "answer": "Ahorrar dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Entender las tasas de interés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gastar más de lo que se gana",
+            "isCorrect": true
+          },
+          {
+            "answer": "Comparar precios",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Gastar más de lo que se gana puede generar deudas y conductas riesgosas como el robo."
+      },
+      {
+        "question": "¿Cómo puede la educación financiera contribuir a una vida libre de robos?",
+        "answers": [
+          {
+            "answer": "Fomentando el gasto irresponsable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudando a tomar decisiones financieras inteligentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Enseñando cómo ocultar bienes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promoviendo atajos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los buenos hábitos financieros reducen el estrés y contribuyen al éxito a largo plazo sin recurrir a acciones ilegales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este curso contra el robo, esperamos que la experiencia haya ido más allá de la simple información: que haya fomentado la reflexión, generado conciencia y fortalecido su sentido de responsabilidad. Comprender el impacto del robo trasciende las consecuencias legales; se trata de confianza, integridad y el tipo de vida que desean construir para ustedes y quienes los rodean.</p><p>A lo largo de este curso, hemos explorado las razones por las que las personas roban, las repercusiones del robo en individuos y comunidades, y las herramientas necesarias para tomar mejores decisiones en el futuro. Estas lecciones se basan en la vida real y tienen como objetivo ayudarlos a detenerse, reflexionar críticamente y elegir un camino que los lleve al respeto y la autoestima.</p><p>Cada decisión es un punto de inflexión: una oportunidad para reescribir su historia, actuar con honestidad y ganarse la confianza de los demás y la suya propia. Cambiar de rumbo requiere fortaleza, y ustedes han demostrado esa fortaleza al estar aquí y participar en este proceso.</p><p>Gracias por ser parte de este camino. Que las enseñanzas que han adquirido los guíen hacia un futuro definido por la responsabilidad, la integridad y el cambio positivo. Tu pasado no define tu futuro; tus decisiones sí. Sigue eligiendo crecer. Sigue eligiendo mejorar. ¡Tú puedes!</p>",
+    "questions": []
+  }
+]

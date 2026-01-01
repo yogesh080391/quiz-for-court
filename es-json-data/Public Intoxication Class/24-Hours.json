@@ -1,0 +1,2796 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comencemos su camino hacia la toma de decisiones responsables y la seguridad pública!</p><p>Cada acción que realizamos en espacios públicos no solo nos afecta a nosotros mismos, sino que también impacta a la comunidad que nos rodea. La intoxicación pública puede conducir a conductas de riesgo, problemas legales y problemas de seguridad, tanto para usted como para los demás. Por eso, este curso sobre intoxicación pública está diseñado para ayudarle a comprender mejor las consecuencias de una conducta deficiente en público y cómo tomar decisiones más conscientes y respetuosas de la ley.</p><p>A lo largo de este curso, exploraremos las definiciones legales de intoxicación pública, sus efectos físicos y sociales, y las consecuencias a corto y largo plazo que pueden surgir. También aprenderá estrategias valiosas para el consumo responsable de alcohol, cómo reconocer sus límites personales y alternativas a situaciones de riesgo.</p><p>Al participar en este curso y realizar los cuestionarios, está dando un paso positivo hacia la autoconciencia y la responsabilidad. Avancemos, equipados con conocimiento, empoderados por la comprensión y comprometidos a tomar decisiones más seguras e inteligentes en espacios públicos.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Entendiendo la intoxicación pública: Qué significa realmente",
+    "description": "<p>La intoxicación pública, a menudo denominada \"conducta ebria y desordenada\", ocurre cuando una persona se presenta en un lugar público visiblemente bajo la influencia del alcohol o las drogas, hasta el punto de representar un peligro para sí misma, para los demás o perturbar la paz. Es importante comprender que las leyes sobre intoxicación pública se establecen no solo para penalizar a las personas, sino también para mantener la seguridad y el orden público.</p><p>Muchas personas subestiman la gravedad de estar intoxicado en público. Puede resultar en arresto, multas, antecedentes penales o programas educativos obligatorios. En algunas jurisdicciones, incluso si no se ha cometido un acto violento, el simple hecho de estar visiblemente ebrio en un espacio público puede acarrear consecuencias legales. Reconocer qué constituye intoxicación pública puede ayudar a las personas a tomar mejores decisiones al consumir alcohol u otras sustancias en entornos sociales.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la preocupación legal sobre la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Estar ebrio en privado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber en casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estar visiblemente ebrio en un lugar público",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tener alta tolerancia al alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de intoxicación pública se aplican a las personas que están visiblemente ebrias en espacios públicos y pueden ser disruptivas o inseguras."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Un ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una multa, arresto o acusación penal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un viaje gratis a casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una advertencia sin acción legal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las consecuencias legales de la intoxicación pública pueden incluir multas, arrestos o programas obligatorios."
+      },
+      {
+        "question": "¿Por qué se aplican las leyes de intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Para aumentar la venta de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proteger la seguridad y el orden público",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para promover la vida nocturna",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para permitir mayor libertad en espacios públicos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas leyes ayudan a mantener la paz y a reducir los riesgos asociados con el comportamiento inapropiado en público."
+      },
+      {
+        "question": "¿Qué comportamiento podría dar lugar a un cargo por intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Beber agua tranquilamente en público",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber responsablemente en casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dormir en una habitación privada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comportamiento ruidoso y agresivo en estado de ebriedad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El comportamiento disruptivo o arriesgado en público bajo la influencia de sustancias puede dar lugar a cargos."
+      },
+      {
+        "question": "¿Cuál es un concepto erróneo sobre la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Puede resultar en cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo es ilegal si conduces",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las autoridades lo toman muy en serio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es un problema de seguridad pública",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Incluso si no conduces, estar ebrio en público puede causar problemas legales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El efecto del alcohol en el juicio y la conducta",
+    "description": "<p>El alcohol afecta la capacidad del cerebro para procesar información, controlar impulsos y tomar decisiones acertadas. Incluso pequeñas cantidades de alcohol pueden afectar la coordinación, reducir la autoconciencia y provocar conductas arriesgadas o inapropiadas. A medida que aumenta la concentración de alcohol en sangre (CAS), estos efectos se acentúan, lo que a menudo provoca falta de juicio, arrebatos emocionales o agresión.</p><p>Uno de los principales peligros de la intoxicación en público es la pérdida del juicio. Las personas pueden decir o hacer cosas que normalmente no considerarían, como iniciar conflictos, dañar la propiedad o ponerse en situaciones peligrosas. Comprender cómo el alcohol altera la conducta nos ayuda a reconocer la importancia de la moderación y la planificación al beber en entornos públicos o sociales.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una de las primeras funciones cognitivas afectadas por el alcohol?",
+        "answers": [
+          {
+            "answer": "Audición",
+            "isCorrect": false
+          },
+          {
+            "answer": "Toma de decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Visión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respiración",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol primero afecta la toma de decisiones y el juicio, lo que puede llevar a decisiones arriesgadas."
+      },
+      {
+        "question": "¿Cómo afecta el aumento de la concentración de alcohol en sangre al comportamiento?",
+        "answers": [
+          {
+            "answer": "Mejora la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la coordinación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la toma de riesgos y las malas decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce la agresividad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A medida que aumenta la concentración de alcohol en sangre, disminuyen el autocontrol y la capacidad de tomar decisiones acertadas."
+      },
+      {
+        "question": "¿Cuál es un comportamiento común causado por la alteración del juicio durante la intoxicación?",
+        "answers": [
+          {
+            "answer": "Leer en silencio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Iniciar discusiones o peleas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Redactar un currículum vitae",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conducir con seguridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede reducir las inhibiciones, lo que lleva a un comportamiento agresivo o de confrontación."
+      },
+      {
+        "question": "¿Por qué es importante comprender el impacto del alcohol en el comportamiento?",
+        "answers": [
+          {
+            "answer": "Para disfrutar más de las fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para saber cuándo beber más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir acciones peligrosas o ilegales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para aumentar la tolerancia al alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer los efectos del alcohol ayuda a las personas a tomar decisiones más seguras."
+      },
+      {
+        "question": "¿Qué parte del cerebro se ve más afectada por el alcohol en cuanto al control de la conducta?",
+        "answers": [
+          {
+            "answer": "El tronco encefálico",
+            "isCorrect": false
+          },
+          {
+            "answer": "El cerebelo",
+            "isCorrect": false
+          },
+          {
+            "answer": "La corteza prefrontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "El lóbulo occipital",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La corteza prefrontal, responsable de la toma de decisiones y el control de los impulsos, se ve muy afectada por el alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias Legales e Impacto a Largo Plazo",
+    "description": "<p>La intoxicación en público no es solo un momento vergonzoso, sino que puede tener consecuencias a largo plazo. Una condena puede aparecer en sus antecedentes penales, lo que podría afectar sus perspectivas laborales, oportunidades de vivienda o metas educativas. Algunos estados también pueden exigir servicio comunitario, terapia o cursos educativos como parte de la sentencia.</p><p>La reincidencia puede conllevar penas más severas, incluyendo penas de cárcel. Además, los costos legales, como las costas judiciales, las facturas de abogados o la pérdida de ingresos por faltar al trabajo, pueden ser significativos. Muchas personas subestiman el efecto dominó que puede causar una mala decisión en un momento de intoxicación. Comprender las consecuencias legales ayuda a las personas a pensarlo dos veces antes de incurrir en conductas de riesgo bajo los efectos del alcohol.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto a largo plazo de una condena por intoxicación en público?",
+        "answers": [
+          {
+            "answer": "Transporte gratuito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor calificación crediticia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antecedentes penales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejores ofertas de trabajo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una condena por intoxicación en público puede formar parte permanente de sus antecedentes penales."
+      },
+      {
+        "question": "¿Cómo pueden afectar los antecedentes penales a tu futuro?",
+        "answers": [
+          {
+            "answer": "Facilita los viajes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Facilita la búsqueda de empleo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limita las oportunidades de empleo y vivienda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Permite el acceso a descuentos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las verificaciones de antecedentes pueden revelar condenas que disuaden a empleadores o arrendadores."
+      },
+      {
+        "question": "¿Cuál es una posible sanción legal por intoxicación en público?",
+        "answers": [
+          {
+            "answer": "Una recompensa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicio comunitario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una beca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Deducciones fiscales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las consecuencias legales pueden incluir servicio obligatorio, multas o programas educativos."
+      },
+      {
+        "question": "¿Cómo afectan las reincidencias por intoxicación en público a la sentencia?",
+        "answers": [
+          {
+            "answer": "Disminuyen las sanciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "No hay cambios en las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las sanciones se vuelven más severas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las infracciones se perdonan automáticamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales pueden imponer castigos más severos a los reincidentes."
+      },
+      {
+        "question": "¿Qué carga financiera podrían suponer los cargos por intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Asistencia jurídica gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Costos judiciales y pérdida de salario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reducción del seguro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vacaciones pagadas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los costos legales, las ausencias laborales y otros honorarios pueden suponer una carga financiera considerable."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Estrategias para socializar y beber de forma segura",
+    "description": "<p>Si bien el consumo de alcohol es una decisión personal, beber responsablemente en público es esencial. Es importante establecer límites, conocer tu tolerancia y planificar con antelación. Esto podría significar organizar una forma segura de llegar a casa, designar a un amigo sobrio o evitar entornos de alto riesgo. Comer antes de beber, mantenerse hidratado y moderar el consumo de alcohol son estrategias eficaces para mantener el control.</p><p>Otro enfoque útil es estar atento a tu entorno y a tus amigos. Los amigos de confianza pueden ayudarse mutuamente a controlarse y a reconocer cuándo es el momento de bajar el ritmo o dejar de beber. Ser proactivo, en lugar de reactivo, es una forma eficaz de disfrutar de las experiencias sociales sin enfrentar consecuencias legales o sanitarias.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un buen primer paso para beber responsablemente en público?",
+        "answers": [
+          {
+            "answer": "Beber con el estómago vacío",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar tus límites",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conocer tu tolerancia y establecer límites",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aceptar todas las bebidas que te ofrecen",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo responsable de alcohol comienza por comprender tus propios límites."
+      },
+      {
+        "question": "¿Por qué es útil tener un conductor designado?",
+        "answers": [
+          {
+            "answer": "Pagan las bebidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Garantizan un transporte seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beben más que otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitan socializar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los conductores designados ayudan a prevenir la conducción bajo los efectos del alcohol y garantizan que llegues a casa sano y salvo."
+      },
+      {
+        "question": "¿Qué significa controlar el ritmo de las bebidas?",
+        "answers": [
+          {
+            "answer": "Beber lo más rápido posible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Espaciar las bebidas alcohólicas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mezclar todo tipo de alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Controlar el ritmo le da tiempo al cuerpo para procesar el alcohol y reduce el consumo excesivo."
+      },
+      {
+        "question": "¿Por qué es importante la conciencia social al beber?",
+        "answers": [
+          {
+            "answer": "Te ayuda a ignorar a los demás.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te permite estar alerta al entorno y a los posibles riesgos.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta el consumo excesivo de alcohol.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conduce a una mayor intoxicación.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estar atento a tu entorno puede prevenir situaciones de riesgo o inseguras."
+      },
+      {
+        "question": "¿Qué pueden hacer los amigos para fomentar el consumo responsable de alcohol?",
+        "answers": [
+          {
+            "answer": "Fomentar el consumo excesivo de alcohol.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar comportamientos preocupantes.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuidarse mutuamente.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dejar a los demás en paz.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los amigos pueden desempeñar un papel clave para promover la seguridad y la toma de decisiones responsables."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer y evitar los desencadenantes",
+    "description": "<p>Cada persona tiene diferentes desencadenantes que pueden llevar al consumo excesivo de alcohol: estrés, presión social, ciertos entornos o angustia emocional. Identificar estos desencadenantes es un paso importante para prevenir conductas perjudiciales. Por ejemplo, si alguien tiende a beber en exceso en fiestas cuando se siente ansioso, puede ser útil establecer límites o asistir con amigos que lo apoyen.</p><p>Evitar no siempre es la solución; controlar los desencadenantes significa ser consciente de ellos y tener estrategias para responder. Esto puede incluir aprender técnicas de reducción del estrés, practicar habilidades de rechazo o elegir actividades alternativas. Cuanto mejor comprenda sus desencadenantes personales, mejor preparado estará para tomar decisiones que lo mantengan seguro y en control.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es un desencadenante del consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Una situación o emoción que lleva a beber",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una señal para beber más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un mecanismo de seguridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un término médico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los desencadenantes son señales internas o externas que pueden llevar a alguien a beber en exceso."
+      },
+      {
+        "question": "¿Cómo puede la identificación de los desencadenantes ayudar a un consumo responsable de alcohol?",
+        "answers": [
+          {
+            "answer": "Fomenta un mayor consumo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que beber sea más divertido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a evitar o gestionar situaciones de riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Elimina las leyes sobre el consumo de alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer qué conduce a malas decisiones ayuda a evitarlas o prepararse para ellas."
+      },
+      {
+        "question": "¿Cuál es una respuesta saludable ante un desencadenante conocido?",
+        "answers": [
+          {
+            "answer": "Ignorarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Planificar estrategias de afrontamiento con antelación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "No abordarlo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Anticipar los desencadenantes permite un mejor control y planificación."
+      },
+      {
+        "question": "¿Cuál es un desencadenante emocional común del consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Emoción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hambre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés o tristeza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confianza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las emociones negativas a menudo llevan a las personas a recurrir al alcohol como mecanismo de afrontamiento."
+      },
+      {
+        "question": "¿Cuál es una buena manera de manejar la presión social relacionada con el consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "No decir nada y seguirle la corriente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar técnicas de rechazo y establecer límites",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar a todas las personas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber más para encajar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser asertivo y establecer límites ayuda a resistir la presión y a tomar decisiones seguras."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Sanciones y Multas Legales por Intoxicación en Público",
+    "description": "<p>La intoxicación en público puede parecer una infracción menor, pero las consecuencias legales pueden ser significativas. Dependiendo de la jurisdicción, las sanciones pueden incluir citaciones, comparecencias judiciales obligatorias, servicio comunitario, cursos educativos, libertad condicional o incluso penas de prisión, especialmente para reincidentes. Las multas pueden variar considerablemente, generalmente entre $100 y $1,000 o más, y no incluyen costos adicionales como honorarios legales o pérdida de ingresos por ausencias laborales.</p><p>En algunos casos, se pueden ofrecer programas de rehabilitación en lugar de sanciones más severas, especialmente si se trata de la primera infracción. Estos programas se centran en la educación y la rehabilitación en lugar del castigo. Independientemente de la gravedad, ser acusado de intoxicación en público supone una carga legal para la persona y puede tener consecuencias a largo plazo si no se aborda adecuadamente.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia legal común por intoxicación en público?",
+        "answers": [
+          {
+            "answer": "Un certificado de felicitación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una multa o citación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una comida gratis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mayoría de los cargos por intoxicación en público conllevan una sanción económica o una citación."
+      },
+      {
+        "question": "¿Cuál es el propósito de los programas de rehabilitación?",
+        "answers": [
+          {
+            "answer": "Aumentar las multas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Brindar educación y prevenir la reincidencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Castigar con mayor severidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecer alcohol gratis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de rehabilitación buscan rehabilitar en lugar de castigar."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones no es una posible sanción por intoxicación en público?",
+        "answers": [
+          {
+            "answer": "Servicio comunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pena de cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Honorarios legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una beca",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las becas no están relacionadas con las consecuencias legales por intoxicación."
+      },
+      {
+        "question": "¿Por qué las sanciones a veces son más severas para los reincidentes?",
+        "answers": [
+          {
+            "answer": "Para mostrar indulgencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para recompensar el comportamiento pasado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para disuadir futuras faltas de conducta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ofrecer asesoramiento gratuito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los reincidentes suelen enfrentarse a sanciones más severas para desalentar la repetición de las infracciones."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones puede aumentar la carga financiera de un cargo por intoxicación en la vía pública?",
+        "answers": [
+          {
+            "answer": "Descuentos por pronto pago",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asistencia legal gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Honorarios de abogados y costas judiciales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Descuentos comunitarios",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los honorarios legales y administrativos pueden incrementar significativamente el costo total."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Diferencias en las Leyes de Intoxicación Pública por Estado",
+    "description": "<p>Las leyes de intoxicación pública varían significativamente de un estado a otro en EE. UU. Algunos estados la consideran un delito menor, mientras que otros la consideran un problema de salud pública y la gestionan mediante procesos civiles. Por ejemplo, Texas considera la intoxicación pública un delito menor de Clase C con multa, mientras que estados como Nevada no penalizan la ebriedad pública, prefiriendo la intervención médica al arresto.</p><p>Además, la definición de \"intoxicación\" puede variar. Algunos estados exigen una discapacidad visible, mientras que otros se basan en el nivel de alcohol en la sangre (CAS). Estas diferencias pueden ser confusas para quienes viajan a través de las fronteras estatales y enfatizan la importancia de conocer las leyes locales para evitar problemas legales imprevistos.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante comprender las leyes estatales sobre intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Para aumentar la venta de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque las leyes varían de un estado a otro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para poder infringir la ley en otro estado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar pagar las bebidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cada estado tiene su propio enfoque para regular la intoxicación en público."
+      },
+      {
+        "question": "¿Qué tipo de delito se considera intoxicación en público en Texas?",
+        "answers": [
+          {
+            "answer": "Infracción civil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actividad legal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Delito grave",
+            "isCorrect": false
+          },
+          {
+            "answer": "Delito menor de clase C",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Texas trata la intoxicación en público como un delito menor penal."
+      },
+      {
+        "question": "¿Cómo aborda Nevada la intoxicación en público?",
+        "answers": [
+          {
+            "answer": "Solo con pena de cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "No se considera un delito penal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sentencia obligatoria de 10 días",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión automática de la licencia de conducir",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Nevada gestiona la intoxicación en público mediante medidas sanitarias en lugar de medidas penales."
+      },
+      {
+        "question": "¿Qué significa \"discapacidad visible\" en términos legales?",
+        "answers": [
+          {
+            "answer": "Un perfume fuerte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Signos de intoxicación, como tropezar o arrastrar las palabras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usar gafas de sol de noche",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llevar alcohol en público",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "En algunos estados, se utilizan señales visibles para determinar la intoxicación."
+      },
+      {
+        "question": "¿Qué puede variar según el estado en cuanto a los cargos por intoxicación en público?",
+        "answers": [
+          {
+            "answer": "Requisitos de vestimenta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Preferencias musicales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Condiciones climáticas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Definiciones, sanciones y cumplimiento",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La definición y el castigo de la intoxicación en público varían según el estado."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo la intoxicación pública afecta el empleo y las verificaciones de antecedentes",
+    "description": "<p>Incluso un solo cargo por intoxicación pública puede tener efectos duraderos en la vida profesional de una persona. Muchos empleadores realizan verificaciones de antecedentes, y un delito menor o un arresto pueden ser una señal de alerta. Esto es especialmente cierto para empleos en educación, salud, fuerzas del orden o puestos que requieren autorización de seguridad o confianza pública.</p><p>Además, tener antecedentes penales puede afectar las licencias profesionales, el acceso a ayuda financiera o la posibilidad de viajar al extranjero. Si bien algunos empleadores están dispuestos a considerar el contexto, otros pueden rechazar a los solicitantes directamente. Ser consciente de cómo un problema legal como la intoxicación pública puede afectar su reputación y sus perspectivas profesionales es vital en el competitivo mercado laboral actual.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo podría un cargo por intoxicación pública afectar el empleo?",
+        "answers": [
+          {
+            "answer": "Puede afectar negativamente las oportunidades laborales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Garantiza un ascenso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrece bonificaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún impacto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos empleadores consideran los antecedentes penales un factor de riesgo."
+      },
+      {
+        "question": "¿Qué tipo de trabajos podrían verse más afectados por cargos por intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Solo trabajos de comida rápida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trabajos que requieren licencias o confianza pública",
+            "isCorrect": true
+          },
+          {
+            "answer": "Trabajos sin responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trabajo agrícola de temporada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los puestos en educación, derecho y atención médica suelen tener requisitos estrictos de antecedentes."
+      },
+      {
+        "question": "¿Cómo se enteran la mayoría de los empleadores de los antecedentes penales de un candidato?",
+        "answers": [
+          {
+            "answer": "Redes sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Referencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Verificación de antecedentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Entrevistas personales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los empleadores utilizan la verificación de antecedentes para revisar los antecedentes penales."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de tener un cargo por intoxicación pública en su expediente?",
+        "answers": [
+          {
+            "answer": "Descuentos en viajes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Inelegibilidad para ciertas licencias profesionales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Horario de trabajo más flexible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vacaciones adicionales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunas industrias requieren un historial limpio para obtener la licencia."
+      },
+      {
+        "question": "¿Cómo se pueden reducir los efectos negativos de una acusación anterior por intoxicación?",
+        "answers": [
+          {
+            "answer": "Ignorarla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mentir en las solicitudes de empleo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solicitar la eliminación de antecedentes penales o explicar el contexto con honestidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Nunca solicitar un empleo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser proactivo y transparente puede ayudar a mitigar el impacto de una acusación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprensión del Contenido de Alcohol en la Sangre (CAS) y sus Efectos",
+    "description": "<p>El Contenido de Alcohol en la Sangre (CAS) mide la cantidad de alcohol presente en el torrente sanguíneo de una persona. Generalmente se expresa como un porcentaje. Por ejemplo, un CAS de 0.08% significa que hay 0.08 gramos de alcohol por cada 100 mililitros de sangre. En la mayoría de los estados de EE. UU., un CAS de 0.08% es el límite legal para conducir, pero la incapacidad para conducir comienza con niveles aún más bajos.</p><p>Muchos factores afectan el CAS, incluyendo el peso corporal, el sexo, el metabolismo, la cantidad y el tipo de alcohol consumido, y la rapidez con la que se consume. Incluso un pequeño aumento del CAS puede afectar significativamente las habilidades motoras, el juicio y el tiempo de reacción. Comprender su CAS le ayuda a tomar decisiones más seguras y a reconocer cuándo está legal y físicamente incapacitado.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa un CAS de 0.08%?",
+        "answers": [
+          {
+            "answer": "0,08 gramos de alcohol por cada 100 ml de sangre",
+            "isCorrect": true
+          },
+          {
+            "answer": "8 gramos de alcohol en el cuerpo",
+            "isCorrect": false
+          },
+          {
+            "answer": "8 bebidas en una hora",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conducir legalmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El nivel de alcohol en la sangre (CAS) mide la concentración de alcohol en la sangre."
+      },
+      {
+        "question": "¿A partir de qué nivel de CAS es ilegal conducir en la mayoría de los estados de EE. UU.?",
+        "answers": [
+          {
+            "answer": "0,03 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,05 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,08 %",
+            "isCorrect": true
+          },
+          {
+            "answer": "0,10 %",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El límite legal para conducir en la mayoría de los estados es de 0,08 % de CAS."
+      },
+      {
+        "question": "¿Qué factor no afecta el nivel de CAS de una persona?",
+        "answers": [
+          {
+            "answer": "Peso corporal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tipo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tasa de consumo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Color de pelo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El color de pelo no afecta la absorción de alcohol ni la concentración de alcohol en sangre (CAS)."
+      },
+      {
+        "question": "¿Qué sucede con la coordinación a medida que aumenta la CAS?",
+        "answers": [
+          {
+            "answer": "Mejora",
+            "isCorrect": false
+          },
+          {
+            "answer": "No se ve afectada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Empeora",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta solo al 0,15 %",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niveles altos de CAS afectan la motricidad fina y la coordinación."
+      },
+      {
+        "question": "¿Por qué es importante conocer tu CAS?",
+        "answers": [
+          {
+            "answer": "Para mejorar la tolerancia al alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones más seguras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar beber demasiado poco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aumentar la confianza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer tu CAS te ayuda a evitar riesgos legales y físicos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos físicos y cognitivos de la intoxicación alcohólica",
+    "description": "<p>El alcohol tiene una amplia gama de efectos tanto en el cuerpo como en el cerebro. Físicamente, ralentiza el sistema nervioso central, afectando el equilibrio, la coordinación y las habilidades motoras. A medida que aumenta la intoxicación, las personas pueden experimentar dificultad para hablar, visión borrosa, náuseas y somnolencia. En casos extremos, puede provocar pérdida de conocimiento o coma.</p><p>Cognitivamente, el alcohol afecta el juicio, la toma de decisiones y el control de los impulsos. Puede reducir las inhibiciones, lo que lleva a las personas a tomar riesgos que normalmente no tomarían. La memoria puede verse afectada, especialmente en niveles altos de intoxicación. Estos efectos pueden comenzar incluso después de una o dos copas, dependiendo de la persona. Comprender estos síntomas es clave para identificar cuándo alguien está peligrosamente afectado.</p>",
+    "questions": [
+      {
+        "question": "¿Qué efecto físico suele causar el alcohol?",
+        "answers": [
+          {
+            "answer": "Mejora de la coordinación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Somnolencia y dificultad para hablar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reflejos más rápidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor estado de alerta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol ralentiza el sistema nervioso, lo que provoca estos síntomas."
+      },
+      {
+        "question": "¿Qué parte del cuerpo se ve más afectada por el alcohol?",
+        "answers": [
+          {
+            "answer": "Hígado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ojos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema nervioso central",
+            "isCorrect": true
+          },
+          {
+            "answer": "Oídos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol deprime principalmente el sistema nervioso central."
+      },
+      {
+        "question": "¿Cuál es un efecto cognitivo común del alcohol?",
+        "answers": [
+          {
+            "answer": "Mayor agudeza mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor toma de decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Deterioro del juicio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol reduce las inhibiciones y dificulta la toma de decisiones."
+      },
+      {
+        "question": "¿Cuántas bebidas alcohólicas pueden empezar a afectar las funciones cognitivas en algunas personas?",
+        "answers": [
+          {
+            "answer": "Diez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Uno o dos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo después de beber en exceso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Incluso pequeñas cantidades de alcohol pueden empezar a afectar la función cerebral."
+      },
+      {
+        "question": "¿Qué puede provocar una intoxicación alcohólica elevada?",
+        "answers": [
+          {
+            "answer": "Pérdida de peso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Inconsciencia o coma",
+            "isCorrect": true
+          },
+          {
+            "answer": "Memoria nítida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor energía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una intoxicación grave puede provocar pérdida del conocimiento y afecciones potencialmente mortales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Riesgos de intoxicación etílica y sobredosis",
+    "description": "<p>La intoxicación etílica es una afección grave y potencialmente mortal que se produce cuando alguien consume una cantidad tóxica de alcohol, generalmente en poco tiempo. Puede inhibir funciones vitales como la respiración, la frecuencia cardíaca y la regulación de la temperatura corporal. Las señales de advertencia incluyen vómitos, convulsiones, respiración lenta o irregular, piel pálida o azulada y pérdida del conocimiento.</p><p>A diferencia de los alimentos, el alcohol se absorbe rápidamente en el torrente sanguíneo y tarda más en metabolizarse. Beber grandes cantidades en poco tiempo puede provocar que la concentración de alcohol en la sangre (CAS) aumente a niveles peligrosos, incluso después de dejar de beber. La atención médica inmediata es fundamental: la intoxicación etílica es una emergencia médica que puede provocar daño cerebral permanente o la muerte si no se trata.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un síntoma clave de la intoxicación etílica?",
+        "answers": [
+          {
+            "answer": "Aumento de energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respiración lenta o irregular",
+            "isCorrect": true
+          },
+          {
+            "answer": "Risa fuerte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta es una señal crítica de que el sistema nervioso central está suprimido."
+      },
+      {
+        "question": "¿Qué debe hacer si sospecha que alguien tiene una intoxicación etílica?",
+        "answers": [
+          {
+            "answer": "Deje que duerma la mona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Déle más de beber",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llame a emergencias inmediatamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tome fotos para redes sociales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intoxicación etílica requiere intervención médica inmediata."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una complicación potencialmente mortal de la intoxicación etílica?",
+        "answers": [
+          {
+            "answer": "Pérdida de cabello",
+            "isCorrect": false
+          },
+          {
+            "answer": "Daño cerebral o muerte",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dolor muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dolor de garganta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intoxicación etílica puede ser mortal sin tratamiento."
+      },
+      {
+        "question": "¿Puede la concentración de alcohol en sangre (CAS) seguir aumentando después de dejar de beber?",
+        "answers": [
+          {
+            "answer": "No, disminuye inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, especialmente si se bebe rápidamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo si la persona come",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo con bebidas carbonatadas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol continúa absorbiéndose en el torrente sanguíneo después de la última copa."
+      },
+      {
+        "question": "¿Por qué es preocupante vomitar en caso de intoxicación etílica?",
+        "answers": [
+          {
+            "answer": "Es señal de hambre.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el contenido de alcohol.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar asfixia.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tiene cura.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Vomitar estando inconsciente supone un riesgo de asfixia."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos de mezclar alcohol con otras sustancias",
+    "description": "<p>Mezclar alcohol con otras sustancias, ya sean medicamentos recetados, de venta libre o drogas recreativas, puede generar interacciones peligrosas. El alcohol es un depresor y, al combinarse con otros depresores (como opioides o benzodiazepinas), puede ralentizar gravemente la respiración y la frecuencia cardíaca, lo que aumenta el riesgo de sobredosis o muerte.</p><p>Incluso mezclar alcohol con estimulantes como la cocaína o medicamentos para el TDAH puede ser perjudicial. Enmascara los efectos depresores del alcohol, lo que lleva a las personas a beber más de lo que creen. Además, mezclar alcohol con medicamentos como antidepresivos, analgésicos o medicamentos para el resfriado puede afectar el juicio, causar efectos secundarios inesperados o reducir la eficacia del tratamiento.</p>",
+    "questions": [
+      {
+        "question": "¿Qué sucede cuando se mezcla alcohol con otros depresores?",
+        "answers": [
+          {
+            "answer": "Acelera el metabolismo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminuye la respiración y la frecuencia cardíaca",
+            "isCorrect": true
+          },
+          {
+            "answer": "Anula los efectos de ambos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La combinación puede suprimir peligrosamente las funciones vitales."
+      },
+      {
+        "question": "¿Por qué es peligroso mezclar alcohol con estimulantes?",
+        "answers": [
+          {
+            "answer": "Cura la fatiga",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enmascara los efectos del alcohol, lo que lleva al consumo excesivo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te mantiene sobrio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la calidad del sueño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los estimulantes pueden hacerte creer que estás menos incapacitado de lo que estás."
+      },
+      {
+        "question": "¿Qué medicamentos comunes pueden interactuar mal con el alcohol?",
+        "answers": [
+          {
+            "answer": "Analgésicos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antidepresivos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Medicamentos para el resfriado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todas las anteriores",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Muchos medicamentos pueden tener interacciones peligrosas con el alcohol."
+      },
+      {
+        "question": "¿Cuál es un posible efecto de mezclar alcohol con medicamentos?",
+        "answers": [
+          {
+            "answer": "Mejora del sistema inmunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducción de la eficacia de los medicamentos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor estado de alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Curación más rápida",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede interferir con el efecto de los medicamentos."
+      },
+      {
+        "question": "¿Cuál es una alternativa más segura a mezclar sustancias con alcohol?",
+        "answers": [
+          {
+            "answer": "Beber más agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comer dulces",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el alcohol al consumir otras sustancias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Añadir cafeína",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mezclar sustancias puede tener consecuencias impredecibles y peligrosas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Impacto del abuso de sustancias en la toma de decisiones y el comportamiento",
+    "description": "<p>El abuso de sustancias altera significativamente la forma en que una persona piensa, siente y se comporta. El alcohol y las drogas afectan la capacidad del cerebro para procesar información, lo que provoca falta de juicio, conductas de riesgo y decisiones impulsivas. El lóbulo frontal, responsable del razonamiento, la planificación y el control de los impulsos, se ve particularmente afectado durante la intoxicación.</p><p>Las personas bajo la influencia de sustancias pueden tener dificultades para evaluar las consecuencias, seguir las normas sociales o gestionar adecuadamente las emociones. Esto a menudo lleva a acciones que normalmente no realizarían en estado de sobriedad, como involucrarse en peleas, robar o tener relaciones sexuales sin protección. El abuso repetido de sustancias puede incluso causar cambios a largo plazo en la función cerebral, convirtiendo la mala toma de decisiones en un problema crónico en lugar de un suceso puntual.</p>",
+    "questions": [
+      {
+        "question": "¿Qué parte del cerebro se ve más afectada por el abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Tronco encefálico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lóbulo frontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Lóbulo occipital",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cerebelo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El lóbulo frontal controla el juicio, la planificación y el control de los impulsos, todos ellos afectados por el consumo de sustancias."
+      },
+      {
+        "question": "¿Cuál es un efecto conductual común de la intoxicación?",
+        "answers": [
+          {
+            "answer": "Mejora del razonamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor empatía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Acciones impulsivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas intoxicadas a menudo actúan por impulso sin considerar las consecuencias."
+      },
+      {
+        "question": "El abuso de sustancias afecta la capacidad de una persona para:",
+        "answers": [
+          {
+            "answer": "Leer rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguir las normas sociales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dormir más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejorar la visión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intoxicación puede llevar a un comportamiento que no respeta la conducta social apropiada."
+      },
+      {
+        "question": "¿Cuál es un efecto a largo plazo del abuso repetido de sustancias?",
+        "answers": [
+          {
+            "answer": "Sistema inmunitario más fuerte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor control de los impulsos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alteración de la función cerebral",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor claridad mental",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo crónico de sustancias puede provocar cambios duraderos en la función cerebral."
+      },
+      {
+        "question": "¿Por qué se ve afectada la toma de decisiones durante el abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Los procesos cerebrales se ralentizan o distorsionan",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las sustancias reducen los niveles de estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "El alcohol mejora la actividad cerebral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a pensar de forma creativa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las sustancias interfieren con el pensamiento lógico y la capacidad para tomar decisiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Rol de las Fuerzas del Orden en Casos de Intoxicación Pública",
+    "description": "<p>Las fuerzas del orden desempeñan un papel crucial en la gestión de incidentes de intoxicación pública. Los agentes están capacitados para evaluar si una persona representa un peligro para sí misma o para los demás debido a la intoxicación. En muchos casos, la intoxicación pública es un delito menor, y los agentes pueden detener a las personas para prevenir daños, restablecer el orden o ponerlas en contacto con los servicios necesarios.</p><p>Sin embargo, no todas las interacciones resultan en arrestos. Dependiendo de la situación, la policía puede emitir advertencias, citaciones o trasladar a la persona a un centro médico o de desintoxicación. Los agentes también son responsables de garantizar la seguridad de la comunidad, lo que incluye responder a quejas por ruido, disturbios o comportamiento inseguro causados ​​por personas intoxicadas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una razón común por la que la policía interviene en casos de intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Para aumentar el consumo de alcohol en público",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para promover negocios locales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para garantizar la seguridad y prevenir daños",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ofrecer transporte gratuito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las fuerzas del orden intervienen para proteger tanto a las personas como al público."
+      },
+      {
+        "question": "¿Se considera siempre la intoxicación en público un delito penal?",
+        "answers": [
+          {
+            "answer": "Sí, siempre conlleva cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, varía según las circunstancias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sí, siempre es un delito grave",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, siempre se ignora",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las respuestas pueden incluir citaciones, advertencias o derivaciones médicas."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de la intoxicación en público sin arresto?",
+        "answers": [
+          {
+            "answer": "Deportación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Transporte médico o derivación a desintoxicación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reconocimiento público",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los agentes pueden derivar a las personas intoxicadas a ayuda médica en lugar de enviarlas a prisión."
+      },
+      {
+        "question": "¿Por qué se capacita a los agentes para manejar la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Para ayudar a la gente a beber más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para garantizar la seguridad de la comunidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para cerrar los bares temprano",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para disuadir a los transeúntes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los agentes son responsables de prevenir disturbios y garantizar la seguridad pública."
+      },
+      {
+        "question": "¿Qué tipo de delito se considera intoxicación pública en muchos estados?",
+        "answers": [
+          {
+            "answer": "Delito menor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Delito grave",
+            "isCorrect": false
+          },
+          {
+            "answer": "Delito capital",
+            "isCorrect": false
+          },
+          {
+            "answer": "Delito federal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intoxicación pública a menudo se considera un delito menor."
+      }
+    ]
+  },
+  {
+    "quiz_name": "La conexión entre la intoxicación pública y la alteración del orden público",
+    "description": "<p>La intoxicación pública a menudo se solapa con la alteración del orden público, especialmente cuando el alcohol afecta el comportamiento de una persona. Las leyes de alteración del orden público están diseñadas para mantener la paz y el orden público. Cuando la intoxicación provoca un comportamiento ruidoso, disruptivo, violento o inapropiado, las personas pueden enfrentar cargos adicionales.</p><p>Por ejemplo, pelear, gritar en público, obstruir el tráfico o negarse a obedecer las órdenes legales de los agentes. Si bien la intoxicación pública por sí sola no siempre justifica sanciones severas, la presencia de alteración del orden público puede agravar las consecuencias legales. Reconocer esta conexión es importante para comprender cómo ciertas acciones en estado de ebriedad pueden agravar los problemas legales.</p>",
+    "questions": [
+      {
+        "question": "¿Qué pretende prevenir la alteración del orden público?",
+        "answers": [
+          {
+            "answer": "Libertad de expresión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alteraciones del orden público",
+            "isCorrect": true
+          },
+          {
+            "answer": "Venta de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Caminar en parques",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de alteración del orden público protegen la paz y el orden público."
+      },
+      {
+        "question": "¿Cómo puede la intoxicación provocar alteración del orden público?",
+        "answers": [
+          {
+            "answer": "Mejorando las habilidades sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Haciendo que alguien duerma más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Provocando un comportamiento disruptivo o agresivo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayudando a las personas a seguir las reglas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede provocar acciones como gritar, pelear o resistirse a las órdenes."
+      },
+      {
+        "question": "¿Qué comportamiento podría resultar en cargos tanto por intoxicación pública como por alteración del orden público?",
+        "answers": [
+          {
+            "answer": "Sentarse tranquilamente en un parque",
+            "isCorrect": false
+          },
+          {
+            "answer": "Discutir ruidosamente en la calle",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dormir en casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber agua",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El comportamiento ruidoso y disruptivo en estado de ebriedad puede considerarse bajo ambos cargos."
+      },
+      {
+        "question": "¿Por qué pueden aumentar los cargos por intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Si la persona bebe agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Si la persona altera el orden público",
+            "isCorrect": true
+          },
+          {
+            "answer": "Si se va a casa en silencio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Si usa ropa de colores llamativos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La alteración del orden público conlleva consecuencias legales adicionales."
+      },
+      {
+        "question": "¿Cuál es una consecuencia común de ser acusado de ambos delitos?",
+        "answers": [
+          {
+            "answer": "Libertad anticipada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Premio comunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Penas más severas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La combinación de cargos suele conllevar consecuencias legales más severas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo la intoxicación pública contribuye a accidentes y lesiones",
+    "description": "<p>El alcohol afecta el juicio, las habilidades motoras, la coordinación y el tiempo de reacción, todos esenciales para la seguridad personal. Cuando las personas están intoxicadas en público, son más propensas a caerse, tropezar, cruzar el tráfico o verse involucradas en otros accidentes prevenibles. El alcohol es un factor importante en las lesiones relacionadas con accidentes automovilísticos, accidentes peatonales e incluso ahogamientos.</p><p>Además, las personas intoxicadas también pueden representar un riesgo para los demás, ya sea iniciando peleas o causando daños involuntarios. Los espacios públicos se vuelven más peligrosos cuando las personas con discapacidad no pueden controlar sus acciones ni responder adecuadamente a los peligros. Estos riesgos resaltan por qué el manejo de la intoxicación pública es una prioridad para la salud y la seguridad públicas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un riesgo importante de estar intoxicado en público?",
+        "answers": [
+          {
+            "answer": "Ganar un premio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cruzar el tráfico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Correr una maratón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor conciencia de seguridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La alteración del juicio y la coordinación pueden provocar accidentes peligrosos."
+      },
+      {
+        "question": "¿Por qué el alcohol aumenta el riesgo de accidentes?",
+        "answers": [
+          {
+            "answer": "Produce somnolencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la visión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta la motricidad y los reflejos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Proporciona energía adicional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol reduce la capacidad del cuerpo para reaccionar ante el peligro."
+      },
+      {
+        "question": "¿Qué tipo de lesión se relaciona comúnmente con la intoxicación en público?",
+        "answers": [
+          {
+            "answer": "Crecimiento muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Caídas y colisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora del equilibrio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguna",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas intoxicadas a menudo se caen o chocan con objetos o personas."
+      },
+      {
+        "question": "¿Cómo afecta la intoxicación a otras personas en público?",
+        "answers": [
+          {
+            "answer": "Las protege",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la seguridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede ponerlas en riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la consciencia grupal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El comportamiento bajo los efectos del alcohol puede causar daños a los transeúntes."
+      },
+      {
+        "question": "¿Por qué es importante para las comunidades controlar la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Para garantizar la seguridad y prevenir lesiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar el aburrimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aumentar la diversión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir la socialización",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reducir la intoxicación ayuda a prevenir daños tanto a las personas como al público."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos de los incidentes relacionados con el alcohol en los recursos comunitarios",
+    "description": "<p>Los incidentes relacionados con el alcohol ejercen una presión considerable sobre los recursos comunitarios, como los servicios de emergencia, los hospitales, las fuerzas del orden y los departamentos de seguridad pública. Cuando las personas se intoxican en público, a menudo se produce un aumento de las llamadas al 911, el uso de ambulancias, las visitas a urgencias y la respuesta policial. Estos servicios requieren financiación, personal y tiempo; recursos que, de otro modo, podrían destinarse a problemas más urgentes o prevenibles.</p><p>Por ejemplo, las salas de urgencias suelen atender intoxicaciones etílicas, lesiones por caídas o peleas, e incluso crisis de salud mental provocadas por la intoxicación. Estos incidentes también pueden retrasar la atención de otras personas con necesidades críticas. Gestionar eficazmente la intoxicación en público puede ayudar a reducir la carga sobre la comunidad y permitir que los servicios públicos funcionen de forma más eficiente.</p>",
+    "questions": [
+      {
+        "question": "¿Qué recurso público suele verse afectado por incidentes relacionados con el alcohol?",
+        "answers": [
+          {
+            "answer": "Servicios de emergencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Bibliotecas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicio postal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuelas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intoxicación puede provocar un aumento de llamadas al 911, visitas a urgencias e intervenciones policiales."
+      },
+      {
+        "question": "¿Cuál es una consecuencia de la escasez de recursos comunitarios?",
+        "answers": [
+          {
+            "answer": "Más eventos sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retraso en la atención a otras personas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayores oportunidades laborales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor disponibilidad de alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las emergencias relacionadas con el alcohol pueden causar retrasos para quienes necesitan atención urgente."
+      },
+      {
+        "question": "¿Por qué los hospitales se ven afectados por la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Cierran antes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promueven el consumo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atienden lesiones e intoxicaciones etílicas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Proporcionan artículos para fiestas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas intoxicadas con frecuencia necesitan atención médica."
+      },
+      {
+        "question": "¿Qué agencia suele responder a las llamadas por intoxicación?",
+        "answers": [
+          {
+            "answer": "Junta escolar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Departamento de bomberos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fuerzas del orden",
+            "isCorrect": true
+          },
+          {
+            "answer": "Comité de parques locales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los agentes de policía suelen ser los primeros en responder en casos de intoxicación pública."
+      },
+      {
+        "question": "¿Cómo ayuda a la comunidad el control de la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Fomenta la venta de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la carga de trabajo de los servicios de emergencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta el tráfico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a organizar más fiestas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Menos incidentes significan más recursos disponibles para otras emergencias."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Intoxicación en público y su vínculo con otros delitos",
+    "description": "<p>La intoxicación en público no solo representa un riesgo para la seguridad, sino que también puede ser una puerta de entrada a otras conductas delictivas. Cuando las personas se encuentran bajo los efectos del alcohol, son más propensas a cometer actos como vandalismo, robo, agresión o conducir bajo la influencia del alcohol (DUI). El alcohol afecta el juicio y reduce las inhibiciones, lo que aumenta la probabilidad de tomar decisiones erróneas o ilegales.</p><p>Las estadísticas muestran una fuerte correlación entre el consumo de alcohol y delitos como la violencia doméstica, la agresión sexual y la alteración del orden público. En muchas comunidades, controlar la intoxicación en público forma parte de una estrategia más amplia para reducir las tasas generales de delincuencia. Prevenir el consumo excesivo de alcohol en espacios públicos ayuda a proteger tanto a las personas como al público de posibles daños.</p>",
+    "questions": [
+      {
+        "question": "¿Qué efecto tiene el alcohol en la probabilidad de que una persona cometa un delito?",
+        "answers": [
+          {
+            "answer": "La reduce",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "La aumenta",
+            "isCorrect": true
+          },
+          {
+            "answer": "La previene",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta el juicio, lo que aumenta las probabilidades de conducta delictiva."
+      },
+      {
+        "question": "¿Qué delito se suele relacionar con la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Vandalismo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Plagio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evasión fiscal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Robo de identidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas intoxicadas pueden dañar la propiedad debido a un mal control de impulsos."
+      },
+      {
+        "question": "¿A qué conduce la disminución de la inhibición debido al alcohol?",
+        "answers": [
+          {
+            "answer": "Toma de decisiones cuidadosa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de la coordinación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comportamiento arriesgado e ilegal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pensamiento más rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La disminución de la inhibición puede llevar a las personas a actuar de forma agresiva o ilegal."
+      },
+      {
+        "question": "¿Qué delito cometen comúnmente las personas intoxicadas?",
+        "answers": [
+          {
+            "answer": "Conducir bajo los efectos del alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hablar en público",
+            "isCorrect": false
+          },
+          {
+            "answer": "Caminar tranquilamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Jardinería",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conducir bajo los efectos del alcohol es uno de los delitos más frecuentes relacionados con el alcohol."
+      },
+      {
+        "question": "¿Cómo pueden las comunidades reducir los delitos relacionados con el alcohol?",
+        "answers": [
+          {
+            "answer": "Promover el consumo de alcohol en público",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer cumplir las leyes sobre el alcohol y brindar educación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar incidentes menores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ampliar el horario de los bares",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La concientización y la aplicación de las leyes pueden ayudar a prevenir delitos relacionados con el alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El rol de la presión social en el consumo excesivo de alcohol",
+    "description": "<p>La presión social ejerce una poderosa influencia, especialmente en entornos sociales donde hay consumo de alcohol. Muchas personas beben en exceso no porque quieran, sino porque se sienten alentadas o presionadas por amigos, compañeros de trabajo o iguales. El miedo a ser excluido, juzgado o visto como aburrido puede impulsar a las personas a beber más de lo habitual.</p><p>Esta presión social suele ser más intensa entre los adultos jóvenes, pero puede afectar a personas de todas las edades. Comprender cómo reconocer y resistir la presión social es esencial para mantener límites personales y tomar decisiones responsables. Aprender a decir \"no\" y rodearse de compañeros que lo apoyen puede prevenir el consumo excesivo de alcohol y sus consecuencias.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la presión social?",
+        "answers": [
+          {
+            "answer": "Presión familiar para comer sano",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de amigos o compañeros para comportarse de cierta manera",
+            "isCorrect": true
+          },
+          {
+            "answer": "Regulaciones gubernamentales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Motivación interna",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión social a menudo influye en el comportamiento de consumo de alcohol en entornos sociales."
+      },
+      {
+        "question": "¿Por qué la gente suele beber más en grupos sociales?",
+        "answers": [
+          {
+            "answer": "Para ahorrar dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para impresionar a un jefe",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar ser juzgado por sus compañeros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque es una ley",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El miedo a la exclusión o al juicio lleva al consumo excesivo."
+      },
+      {
+        "question": "¿Qué grupo de edad se ve más afectado por la presión social en el consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Personas mayores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adultos de mediana edad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Niños",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adultos jóvenes",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La presión social es especialmente fuerte entre los adultos jóvenes en entornos sociales."
+      },
+      {
+        "question": "¿Qué puede ayudar a reducir los efectos de la presión social?",
+        "answers": [
+          {
+            "answer": "Guardar silencio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ceder rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprender a decir \"no\" con seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber más rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad y la confianza protegen contra la presión para beber."
+      },
+      {
+        "question": "¿Cómo se puede evitar la presión social para beber?",
+        "answers": [
+          {
+            "answer": "Solo asisten a fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se acercan a personas que respetan sus decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esconden las bebidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Siempre están de acuerdo con el grupo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los compañeros comprensivos respetan los límites y las decisiones personales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo los entornos sociales influyen en el consumo de alcohol",
+    "description": "<p>Los entornos sociales desempeñan un papel fundamental en la formación del comportamiento de consumo de alcohol. Eventos como fiestas, conciertos, eventos deportivos o celebraciones suelen promover el consumo como una forma de disfrute o pertenencia. El ambiente, la disponibilidad de alcohol y la dinámica de grupo fomentan el consumo, a veces más allá de lo que las personas pretenden.</p><p>El alcohol suele considerarse una herramienta social para la relajación, la creación de vínculos o la confianza. En entornos dinámicos o impulsados ​​por los compañeros, las personas pueden beber más simplemente para adaptarse al ambiente. Además, los juegos de beber, las horas felices y las promociones de alcohol gratuito aumentan la tentación. Reconocer cómo los entornos sociales afectan las decisiones puede ayudar a las personas a mantenerse conscientes y en control de su consumo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué papel desempeñan los entornos sociales en el consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Disuaden de beber",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influyen en la cantidad de alcohol que se bebe",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumentan el consumo de agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Previenen el consumo excesivo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El entorno y el entorno social suelen incentivar un mayor consumo de alcohol."
+      },
+      {
+        "question": "¿Qué lleva a la gente a beber más en eventos sociales?",
+        "answers": [
+          {
+            "answer": "El alto costo de las bebidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tener amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dinámicas de grupo y alcohol a raudales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Discursos largos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas suelen imitar el comportamiento de consumo de alcohol de otros en eventos."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones aumenta la tentación de beber en eventos públicos?",
+        "answers": [
+          {
+            "answer": "Estaciones de hidratación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofertas de bebidas gratis",
+            "isCorrect": true
+          },
+          {
+            "answer": "Música tranquila",
+            "isCorrect": false
+          },
+          {
+            "answer": "Letreros de prohibido el alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las promociones y ofertas fomentan un mayor consumo de alcohol."
+      },
+      {
+        "question": "¿Por qué la gente bebe más en fiestas o celebraciones?",
+        "answers": [
+          {
+            "answer": "Para sentirse incluido y seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para destacar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mantenerse hidratado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar dormir",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol se suele consumir para reducir la ansiedad social y sumarse a la energía del grupo."
+      },
+      {
+        "question": "¿Cómo se puede controlar el consumo de alcohol en entornos sociales?",
+        "answers": [
+          {
+            "answer": "Beber más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asiste solo a eventos grandes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establece límites de antemano y sé consciente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Acepta siempre las bebidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La planificación y la atención plena ayudan a prevenir el consumo excesivo en entornos sociales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Manejo del estrés y las emociones sin sustancias",
+    "description": "<p>Muchas personas recurren al alcohol para lidiar con el estrés, la ansiedad, la tristeza o incluso el aburrimiento. Si bien el alcohol puede ofrecer un alivio temporal, a menudo enmascara las emociones en lugar de abordarlas y, con el tiempo, puede generar dependencia y empeorar la salud mental. Desarrollar estrategias de afrontamiento saludables es esencial para gestionar las presiones de la vida de forma eficaz y sostenible.</p><p>Las alternativas saludables al alcohol incluyen la actividad física, escribir un diario, meditar, hablar con amigos de confianza o terapeutas y practicar pasatiempos creativos. Estos enfoques no solo reducen el estrés, sino que también desarrollan la resiliencia emocional y la autoconciencia. Aprender a afrontar los desafíos con la mente despejada conduce a la estabilidad emocional a largo plazo y a una mejor toma de decisiones.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué algunas personas recurren al alcohol cuando están estresadas?",
+        "answers": [
+          {
+            "answer": "Mejora la capacidad de resolución de problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporciona alivio emocional temporal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta una mejor comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol se suele consumir para adormecer emociones difíciles o reducir la ansiedad temporalmente."
+      },
+      {
+        "question": "¿Cuál es una alternativa más saludable al consumo de sustancias para el estrés?",
+        "answers": [
+          {
+            "answer": "Consultar con un terapeuta o escribir un diario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber con más frecuencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las vías de escape saludables ayudan a procesar las emociones y promueven el bienestar a largo plazo."
+      },
+      {
+        "question": "¿Cuál es un riesgo de consumir alcohol para gestionar las emociones?",
+        "answers": [
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la calidad del sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollo de dependencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Depender del alcohol para gestionar las emociones puede llevar al consumo habitual y a la dependencia."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un mecanismo de afrontamiento positivo?",
+        "answers": [
+          {
+            "answer": "Beber para relajarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicar la meditación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desvelarse",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La atención plena y la meditación pueden reducir el estrés de forma natural y eficaz."
+      },
+      {
+        "question": "¿Cómo te beneficia gestionar el estrés sin sustancias?",
+        "answers": [
+          {
+            "answer": "Te hace menos emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrolla resiliencia emocional a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te ayuda a evitar desafíos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta el consumo de alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Desarrollar estrategias de afrontamiento saludables conduce a una salud emocional más fuerte."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El impacto del alcohol en las relaciones personales y profesionales",
+    "description": "<p>El abuso de alcohol puede dañar gravemente las relaciones personales y profesionales. En la vida personal, el consumo excesivo puede provocar discusiones, pérdida de confianza, descuido de responsabilidades y distanciamiento emocional. En el ámbito profesional, el consumo de alcohol puede provocar incumplimiento de plazos, mala comunicación y una disminución del rendimiento o la fiabilidad laboral.</p><p>Los efectos a largo plazo pueden incluir la pérdida del empleo, problemas legales y relaciones tensas con seres queridos o compañeros. Estar intoxicado en entornos sociales o laborales puede provocar vergüenza o conflictos que dañan la reputación. Reconocer cómo el consumo de alcohol afecta a los demás puede ayudar a las personas a tomar decisiones más reflexivas y respetuosas en todos los ámbitos de la vida.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo puede el abuso de alcohol afectar las relaciones personales?",
+        "answers": [
+          {
+            "answer": "Fortalece la confianza.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a evitar conflictos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar distanciamiento emocional y discusiones.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la comunicación.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede aumentar los conflictos, reducir la confianza y tensar las relaciones."
+      },
+      {
+        "question": "¿Cuál es una consecuencia de beber alcohol en el trabajo o antes del trabajo?",
+        "answers": [
+          {
+            "answer": "Mayor salario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor trabajo en equipo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor creatividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida del empleo o bajo rendimiento",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El alcohol puede afectar la concentración, la fiabilidad y la calidad del trabajo."
+      },
+      {
+        "question": "¿Por qué el consumo excesivo de alcohol es perjudicial en las relaciones?",
+        "answers": [
+          {
+            "answer": "Promueve la honestidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la gestión del tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conduce a la negligencia y a la pérdida de confianza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta la disciplina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso de alcohol a menudo provoca que las personas actúen de maneras que dañan a sus seres queridos."
+      },
+      {
+        "question": "¿Cómo puede el alcohol afectar la comunicación en las relaciones?",
+        "answers": [
+          {
+            "answer": "Mejora la claridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar falta de comunicación y conflictos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta una mayor escucha",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tranquiliza a todos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol reduce las inhibiciones, lo que provoca una comunicación hiriente o poco clara."
+      },
+      {
+        "question": "¿Cuál es una señal de que el alcohol está afectando negativamente tus relaciones?",
+        "answers": [
+          {
+            "answer": "Mayor tiempo juntos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más actividades compartidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Discusiones frecuentes relacionadas con el alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor vínculo emocional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los conflictos constantes sobre el consumo de alcohol son una señal de alerta de que la relación está dañada."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconociendo las Señales de Dependencia del Alcohol",
+    "description": "<p>La dependencia del alcohol, o trastorno por consumo de alcohol, puede desarrollarse gradualmente y ser difícil de reconocer en sus primeras etapas. Las señales comunes incluyen mayor tolerancia, necesidad de alcohol para relajarse o sentirse normal, incapacidad para dejar de beber a pesar de las consecuencias negativas y síntomas de abstinencia como ansiedad, temblores o náuseas cuando no se bebe.</p><p>El aislamiento social, priorizar el alcohol sobre las responsabilidades y continuar bebiendo en situaciones de riesgo también son indicadores. Reconocer estas señales es clave para abordar el problema y buscar ayuda. Cuanto antes se identifique, más fácil será manejarlo, reducir el daño y comenzar el camino hacia la recuperación.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una señal temprana de dependencia del alcohol?",
+        "answers": [
+          {
+            "answer": "Menor interés en el alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber solo en días festivos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesidad de más alcohol para sentir los mismos efectos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esto indica tolerancia, un síntoma común de dependencia del alcohol."
+      },
+      {
+        "question": "¿Qué puede pasar si alguien intenta dejar de beber repentinamente?",
+        "answers": [
+          {
+            "answer": "Se siente genial al instante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrolla nuevos pasatiempos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiene más energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Experimenta síntomas de abstinencia",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La abstinencia puede causar malestar físico y emocional y requiere atención."
+      },
+      {
+        "question": "¿Qué comportamiento sugiere que el alcohol está tomando protagonismo en la vida de una persona?",
+        "answers": [
+          {
+            "answer": "Faltar a eventos sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Concentrarse en el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber a pesar de los problemas laborales o familiares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Jugar videojuegos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Seguir bebiendo a pesar de las consecuencias es una clara señal de dependencia."
+      },
+      {
+        "question": "¿Qué sugiere una creciente tolerancia al alcohol?",
+        "answers": [
+          {
+            "answer": "Mejora de la salud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podría estar desarrollándose dependencia del alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menor interés en el alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema inmunitario más fuerte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Necesitar más alcohol con el tiempo es una señal de alerta."
+      },
+      {
+        "question": "¿Qué debe hacer una persona si reconoce signos de dependencia del alcohol?",
+        "answers": [
+          {
+            "answer": "Mantenerlo en secreto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar apoyo o tratamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber más en compañía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ayuda temprana puede prevenir mayores daños y promover la recuperación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprensión de las opciones de tratamiento para el abuso de alcohol",
+    "description": "<p>Existen muchas opciones de tratamiento disponibles para las personas que luchan contra el abuso de alcohol. Estas incluyen terapia ambulatoria, grupos de apoyo como Alcohólicos Anónimos (AA), programas de rehabilitación para pacientes hospitalizados, servicios de desintoxicación y tratamientos con asistencia farmacológica. La opción adecuada depende de las necesidades de cada persona, la gravedad de la dependencia y sus circunstancias personales.</p><p>El tratamiento no es universal. Para algunos, la terapia y el apoyo mutuo son suficientes; para otros, la supervisión médica puede ser necesaria durante la desintoxicación para controlar los síntomas de abstinencia de forma segura. Lo más importante es reconocer la necesidad de ayuda y dar el primer paso hacia la recuperación. El apoyo, la compasión y el compromiso son fundamentales en el proceso de sanación.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un grupo de apoyo común para la recuperación del alcoholismo?",
+        "answers": [
+          {
+            "answer": "Club de lectura",
+            "isCorrect": false
+          },
+          {
+            "answer": "CrossFit",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alcohólicos Anónimos (AA)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Equipo de debate",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "AA es un programa de apoyo mutuo ampliamente utilizado para la recuperación del alcoholismo."
+      },
+      {
+        "question": "¿Cuál es un propósito de los programas de rehabilitación para pacientes hospitalizados?",
+        "answers": [
+          {
+            "answer": "Ofrecer capacitación laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporcionar un entorno seguro y estructurado para la recuperación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Impartir clases de cocina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumentar la tolerancia al alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas para pacientes hospitalizados ofrecen atención y apoyo las 24 horas, los 7 días de la semana, a personas con problemas graves de alcohol."
+      },
+      {
+        "question": "¿Cuándo es importante la supervisión médica durante la desintoxicación?",
+        "answers": [
+          {
+            "answer": "Cuando la persona ya está sobria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando los síntomas de abstinencia son leves",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando los síntomas de abstinencia pueden ser graves o peligrosos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuando no se necesita apoyo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La abstinencia grave del alcohol puede poner en peligro la vida y requiere atención médica."
+      },
+      {
+        "question": "¿Qué tratamiento implica tanto medicación como terapia?",
+        "answers": [
+          {
+            "answer": "Remedios caseros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo grupos de apoyo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retiros de yoga",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tratamiento con medicamentos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Este enfoque utiliza medicamentos y terapia para tratar eficazmente el trastorno por consumo de alcohol."
+      },
+      {
+        "question": "¿Cuál es el paso más importante hacia la recuperación?",
+        "answers": [
+          {
+            "answer": "Esperar a que la situación empeore",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ocultar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocer la necesidad de ayuda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Admitir que existe un problema es el primer paso, y el más importante, hacia la sanación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este curso sobre intoxicación en público, esperamos que esta experiencia no solo haya ampliado sus conocimientos, sino que también lo haya inspirado a tomar decisiones más seguras y responsables en espacios públicos. Comprender el impacto del alcohol, tanto legal como personal, es fundamental para construir un futuro más seguro y empoderado.</p><p>A lo largo de este curso, ha explorado las realidades de la intoxicación en público, sus consecuencias legales, cómo el alcohol afecta su juicio y las estrategias para beber responsablemente. También ha reflexionado sobre la importancia de la autoconciencia y cómo reconocer los desencadenantes puede ayudarle a mantener el control de sus acciones, incluso en situaciones de alta presión.</p><p>Cada decisión que toma en público, especialmente bajo la influencia del alcohol, tiene peso. Con los conocimientos adquiridos, ahora está mejor preparado para desenvolverse en entornos sociales con confianza y cuidado. Recuerde: responsabilidad no significa restricción, sino tomar decisiones inteligentes que protejan su libertad, salud y bienestar.</p><p>Gracias por su compromiso con este curso. El conocimiento y las herramientas que ha adquirido pueden ayudarle a evitar futuros problemas legales, fortalecer las relaciones personales y promover una comunidad más segura para todos. Manténgase consciente, mantenga el control y recuerde que cada paso que dé para tomar mejores decisiones es importante.</p>",
+    "questions": []
+  }
+]

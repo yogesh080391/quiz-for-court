@@ -1,0 +1,708 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comienza tu camino hacia decisiones más inteligentes y una vida más segura!</p><p>Ser adolescente o joven adulto trae consigo oportunidades emocionantes, pero también responsabilidades importantes. Una de ellas es comprender las consecuencias de la posesión y el consumo de alcohol antes de la edad legal. Precisamente por eso se creó este curso sobre posesión de alcohol por menores de edad: para ayudarte a tomar decisiones informadas y responsables que protejan tu futuro.</p><p>En las siguientes secciones, explorarás las leyes relacionadas con la posesión de alcohol por menores, cómo afecta el alcohol a tu cuerpo y juicio, y las posibles consecuencias legales, sociales y personales de las malas decisiones. También profundizaremos en estrategias para resistir la presión de grupo, manejar situaciones de riesgo y construir una vida basada en la integridad y la responsabilidad.</p><p>Al participar activamente en este curso y sus cuestionarios, adquirirás la conciencia y las herramientas para evitar errores costosos y mantenerte firme cuando más importa. Comencemos este camino hacia la responsabilidad, el respeto propio y las decisiones más inteligentes.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender las leyes sobre posesión de alcohol por menores (MIP, por sus siglas en inglés)",
+    "description": "<p>Las leyes sobre posesión de alcohol por menores (MIP, por sus siglas en inglés) existen para disuadir el consumo de alcohol en menores de edad y promover un comportamiento seguro y legal entre los jóvenes. Estas leyes prohíben que cualquier persona menor de la edad legal para beber —generalmente 21 años en los EE. UU.— posea, compre o consuma alcohol. Esto incluye situaciones en las que un menor es sorprendido con una bebida alcohólica, se le encuentra alcohol en su vehículo o incluso se le realiza una prueba de alcoholemia y se detecta alcohol en su organismo. Las sanciones por MIP pueden incluir multas, servicio comunitario, programas educativos obligatorios e incluso la suspensión de la licencia de conducir.</p><p>Comprender estas leyes es fundamental porque las consecuencias van más allá de los castigos legales. Un cargo por MIP puede afectar la admisión a la universidad, las solicitudes de empleo y las becas. Es importante que los jóvenes sepan que \"simplemente tener una bebida en la mano\" o \"estar en una fiesta\" podría tener consecuencias legales. El conocimiento de la ley permite tomar mejores decisiones y ayuda a las personas a evitar acciones que podrían perjudicar su futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significan las siglas MIP?",
+        "answers": [
+          {
+            "answer": "Menor en Penalización",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor en Posesión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor en Posesión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menor en Propiedad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "MIP significa Menor en Posesión, y se refiere a personas menores de la edad legal para beber que son encontradas con alcohol."
+      },
+      {
+        "question": "¿Cuál es una consecuencia legal común de una infracción por MIP?",
+        "answers": [
+          {
+            "answer": "Ascenso en el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Educación obligatoria sobre el alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Descuento en la matrícula universitaria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión del derecho al voto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas infracciones por MIP resultan en la asistencia obligatoria a programas de educación o intervención sobre el alcohol."
+      },
+      {
+        "question": "¿Puede un menor ser acusado de MIP por tener alcohol en su vehículo?",
+        "answers": [
+          {
+            "answer": "Sí, si está a su alcance",
+            "isCorrect": true
+          },
+          {
+            "answer": "No, solo si lo están consumiendo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo con permiso de los padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si está estacionado en casa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La posesión puede incluir el alcohol presente en un vehículo, especialmente si el menor tiene acceso a él."
+      },
+      {
+        "question": "¿Por qué se aplican las leyes de posesión de alcohol por menores?",
+        "answers": [
+          {
+            "answer": "Para restringir los derechos de los menores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para enseñarles responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proteger la seguridad pública y reducir el consumo de alcohol en menores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para reducir las solicitudes de ingreso a la universidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de posesión de alcohol por menores están diseñadas para disuadir el consumo de alcohol en menores y promover la seguridad pública."
+      },
+      {
+        "question": "¿Cómo puede afectar una acusación por posesión de alcohol por menores las oportunidades futuras?",
+        "answers": [
+          {
+            "answer": "Puede aumentar las posibilidades de obtener becas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podría afectar negativamente las solicitudes de ingreso a la universidad o de empleo.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Resultará en un salario más alto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efectos a largo plazo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un cargo por posesión de alcohol siendo menor de edad puede aparecer en las verificaciones de antecedentes e influir en las decisiones de admisión o contratación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Los efectos del alcohol en el cerebro en desarrollo",
+    "description": "<p>El cerebro adolescente continúa desarrollándose hasta bien entrada la veintena. El alcohol puede interferir significativamente en este desarrollo, particularmente en las áreas responsables de la toma de decisiones, la memoria, el control de los impulsos y la regulación emocional. Cuando los menores consumen alcohol, este puede afectar la función cognitiva, alterar los patrones de sueño y reducir la capacidad de concentración o retención de información. Estos efectos son más pronunciados en los jóvenes porque sus cerebros se encuentran en una etapa crítica de crecimiento.</p><p>Los estudios han demostrado que el consumo repetido de alcohol durante la adolescencia puede provocar daños a largo plazo, aumentando el riesgo de adicción, bajo rendimiento académico y problemas de salud mental. También se relaciona con mayores tasas de conductas de riesgo, como la conducción temeraria o las relaciones sexuales sin protección. Comprender el impacto biológico del alcohol en el cerebro les brinda a los menores una visión más clara de lo que realmente está en juego, tanto ahora como en el futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué el alcohol es más dañino para los adolescentes que para los adultos?",
+        "answers": [
+          {
+            "answer": "Los adolescentes lo disfrutan más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiene un sabor diferente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sus cerebros aún se están desarrollando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beben más que los adultos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El cerebro adolescente aún está madurando, lo que lo hace más vulnerable a los efectos del alcohol."
+      },
+      {
+        "question": "¿Qué función cognitiva se ve afectada por el alcohol en los adolescentes?",
+        "answers": [
+          {
+            "answer": "Crecimiento del cabello",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fuerza muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Habilidades de escritura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Memoria y control de impulsos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El alcohol afecta funciones cerebrales críticas, incluyendo la memoria y la regulación de impulsos."
+      },
+      {
+        "question": "¿Cuál es un riesgo a largo plazo del consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Mejor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor riesgo de adicción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor probabilidad de dependencia al alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor toma de decisiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adolescentes que beben tienen más probabilidades de desarrollar dependencia al alcohol en la edad adulta."
+      },
+      {
+        "question": "¿Cómo afecta el alcohol al rendimiento académico en los adolescentes?",
+        "answers": [
+          {
+            "answer": "Mejora la motivación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Interfiere con el aprendizaje y la memoria",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de alcohol en adolescentes puede interferir con la capacidad de aprender y recordar información."
+      },
+      {
+        "question": "¿Qué área del cerebro es responsable de la toma de decisiones y se ve afectada por el alcohol?",
+        "answers": [
+          {
+            "answer": "Tronco encefálico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cerebelo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Corteza prefrontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Lóbulo occipital",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La corteza prefrontal controla la toma de decisiones y es vulnerable a los efectos del alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Presión de grupo y consumo de alcohol",
+    "description": "<p>La presión de grupo influye significativamente en por qué los menores de edad pueden optar por consumir alcohol. Puede manifestarse de forma directa (cuando alguien te ofrece una bebida) o indirecta (cuando sientes la necesidad de encajar en una fiesta). Los adolescentes suelen desear ser aceptados por sus grupos sociales y pueden adoptar comportamientos de riesgo para evitar sentirse excluidos, incluso cuando esto contradice sus valores o su criterio.</p><p>Es fundamental comprender cómo reconocer y resistir la presión de grupo. Decir «no» con seguridad, tener una excusa preparada o evitar situaciones de alto riesgo pueden ser estrategias eficaces. También es importante rodearse de personas que respeten tus decisiones. La fortaleza reside en tomar decisiones acordes con tus valores, incluso si eso significa estar solo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Presión de los profesores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Motivación intrínseca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disciplina parental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de personas de tu edad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La presión de grupo se da cuando las personas se sienten influenciadas por sus pares para actuar de cierta manera."
+      },
+      {
+        "question": "¿Por qué los adolescentes suelen ceder ante la presión de grupo?",
+        "answers": [
+          {
+            "answer": "No entienden las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quieren ser aceptados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disfrutan de las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Le tienen miedo al alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La aceptación y el miedo al rechazo son razones clave por las que los adolescentes ceden ante la influencia de sus pares."
+      },
+      {
+        "question": "¿Cuál es una respuesta saludable ante la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Aceptar para encajar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar tus valores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Decir “no” e irse",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber poco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantenerse firme e irse es una manera segura y responsable de manejar la presión."
+      },
+      {
+        "question": "¿Qué tipo de presión de grupo implica sentirse excluido?",
+        "answers": [
+          {
+            "answer": "Presión física",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión directa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión indirecta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Presión silenciosa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo indirecta se da cuando alguien se siente excluido a menos que se adapte."
+      },
+      {
+        "question": "¿Cuál es una buena manera de evitar situaciones de presión de grupo?",
+        "answers": [
+          {
+            "answer": "Ir a más fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener una excusa preparada",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir a la multitud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esconder el teléfono",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Planificar las respuestas con anticipación puede ayudar a manejar y evitar la presión de grupo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias legales y personales del consumo de alcohol en menores",
+    "description": "<p>El consumo de alcohol en menores no se limita a una simple advertencia. Puede acarrear una amplia gama de consecuencias a corto y largo plazo, tanto legales como personales. Legalmente, los menores sorprendidos consumiendo alcohol pueden enfrentarse a cargos, multas, la pérdida del permiso de conducir o antecedentes penales. Estas consecuencias pueden perseguir a una persona durante años, apareciendo en verificaciones de antecedentes laborales, solicitudes de admisión universitaria o formularios de becas.</p><p>Además de los problemas legales, el consumo de alcohol en menores aumenta el riesgo de sufrir daños físicos, accidentes, bajo rendimiento académico y relaciones tensas. El alcohol afecta al juicio, lo que puede llevar a tomar malas decisiones como conducir bajo los efectos del alcohol o tener comportamientos peligrosos. Estas decisiones pueden cambiar vidas en un instante. Ser consciente de las verdaderas consecuencias ayuda a los menores a comprender que los riesgos superan con creces la emoción momentánea de beber.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia legal del consumo de alcohol en menores?",
+        "answers": [
+          {
+            "answer": "Obtener un diploma antes de tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión de la licencia de conducir",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ganar un premio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una posible consecuencia legal del consumo de alcohol en menores de edad es la suspensión del permiso de conducir."
+      },
+      {
+        "question": "¿Qué puede afectar un antecedente penal por consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Rendimiento deportivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Preferencias alimentarias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Predicciones meteorológicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Admisión universitaria",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las universidades pueden ver los antecedentes penales de forma negativa, lo que puede perjudicar las posibilidades de admisión."
+      },
+      {
+        "question": "¿Cómo afecta el alcohol a la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Mejora la claridad mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "La ralentiza y afecta al juicio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Acelera el tiempo de reacción",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún impacto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta a las funciones cognitivas y a la capacidad de tomar decisiones."
+      },
+      {
+        "question": "¿Por qué los efectos del consumo de alcohol en menores de edad son a largo plazo?",
+        "answers": [
+          {
+            "answer": "Los adolescentes olvidan rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los antecedentes y las consecuencias perduran más allá del incidente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Es un recuerdo divertido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se borra de tu expediente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las consecuencias legales y personales pueden perseguir a una persona durante años."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una consecuencia no legal del consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Recibir una multa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalecer las relaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bajo rendimiento académico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ganar becas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede afectar negativamente el rendimiento escolar y la concentración"
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tomar decisiones positivas y construir un futuro mejor",
+    "description": "<p>Cada decisión que tomas puede moldear tu futuro. En lo que respecta al alcohol y la presión social, aprender a decir \"no\" y mantenerte enfocado en tus metas es crucial. Tomar decisiones positivas no significa evitar la diversión, sino elegir actividades que se alineen con tus valores, tu seguridad y tus aspiraciones. Elegir no beber siendo menor de edad es una poderosa declaración de responsabilidad y respeto propio.</p><p>Puedes construir un futuro mejor rodeándote de compañeros que te apoyen, estableciendo metas y enfocándote en lo que realmente importa: ya sean los estudios, los deportes, tus pasiones creativas o tu trayectoria profesional. Las pequeñas decisiones tomadas con constancia a lo largo del tiempo tienen un gran impacto. Mantenerte comprometido con las buenas decisiones hoy sienta las bases para la vida que realmente deseas mañana.</p>",
+    "questions": [
+      {
+        "question": "¿A qué conduce tomar decisiones positivas?",
+        "answers": [
+          {
+            "answer": "Éxito y crecimiento a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aprobación social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Diversión pasajera",
+            "isCorrect": false
+          },
+          {
+            "answer": "Problemas legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones positivas sientan las bases para futuras oportunidades."
+      },
+      {
+        "question": "¿Cómo demuestra fortaleza decir “no” al consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Te hace popular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita la diversión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Refleja responsabilidad y autoestima",
+            "isCorrect": true
+          },
+          {
+            "answer": "Demuestra enojo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Decir “no” demuestra confianza y conciencia de los valores personales."
+      },
+      {
+        "question": "¿De quién deberías rodearte para tomar buenas decisiones?",
+        "answers": [
+          {
+            "answer": "Personas arriesgadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Personas fiesteras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desconocidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Compañeros que te apoyan",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Rodearte de personas que apoyan tus valores ayuda a mantener hábitos positivos."
+      },
+      {
+        "question": "¿Por qué son importantes las pequeñas decisiones diarias?",
+        "answers": [
+          {
+            "answer": "No importan mucho",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determinan tu peinado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crean hábitos y resultados a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confunden a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomar buenas decisiones de forma constante ayuda a forjar tu éxito futuro."
+      },
+      {
+        "question": "¿Cuál es una buena estrategia para mantenerse en el camino correcto?",
+        "answers": [
+          {
+            "answer": "Seguir las tendencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establecer metas personales y mantenerse enfocado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las metas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar popularidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantenerse enfocado en las metas ayuda a resistir las distracciones y a tomar mejores decisiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Sanciones y multas legales por infracciones de posesión de alcohol por menores de edad",
+    "description": "<p>Las infracciones por posesión de alcohol por menores de edad (MIP, por sus siglas en inglés) conllevan graves sanciones legales, incluso para quienes cometen la primera infracción. En muchos estados, un infractor primerizo puede enfrentarse a multas de entre 100 y 500 dólares, servicio comunitario obligatorio, inscripción en programas de educación o desvío sobre el alcohol y la posible suspensión de la licencia de conducir. Las reincidencias suelen conllevar sanciones más severas, como multas más elevadas, suspensiones de licencia más prolongadas e incluso penas de cárcel en ciertas jurisdicciones.</p><p>Si bien una sola infracción puede parecer menor, el sistema legal trata el consumo de alcohol por menores de edad con seriedad debido a su potencial para causar daño al individuo y a la comunidad. Los jueces suelen utilizar las sanciones por MIP no solo como castigo, sino también como medio de educación y disuasión. Es fundamental comprender que los antecedentes penales, especialmente los relacionados con el alcohol, pueden perseguir a una persona hasta bien entrada la edad adulta. Respetar la ley ayuda a evitar estas sanciones y el estrés que conllevan.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la multa habitual por una primera infracción de MIP?",
+        "answers": [
+          {
+            "answer": "$5",
+            "isCorrect": false
+          },
+          {
+            "answer": "$50",
+            "isCorrect": false
+          },
+          {
+            "answer": "$100–$500",
+            "isCorrect": true
+          },
+          {
+            "answer": "$1,000",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las multas por primera infracción de posesión de alcohol siendo menor de edad (MIP, por sus siglas en inglés) generalmente se encuentran dentro de este rango, dependiendo del estado."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una posible sanción por MIP?",
+        "answers": [
+          {
+            "answer": "Aumento en la devolución de impuestos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicio comunitario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Matrícula universitaria gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obtener un auto nuevo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales a menudo asignan horas de servicio comunitario como sanción por MIP."
+      },
+      {
+        "question": "¿Cómo se podría tratar una segunda infracción de MIP?",
+        "answers": [
+          {
+            "answer": "Ignorada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Multa reducida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sanciones más severas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo una advertencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las reincidencias generalmente resultan en consecuencias legales más severas."
+      },
+      {
+        "question": "¿Cuál es el propósito de las sanciones estrictas por MIP?",
+        "answers": [
+          {
+            "answer": "Para aumentar los ingresos estatales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para eliminar las fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir la delincuencia adulta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para educar y disuadir el consumo de alcohol en menores de edad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La ley busca prevenir daños futuros fomentando mejores decisiones."
+      },
+      {
+        "question": "¿Se puede suspender la licencia de conducir por posesión de alcohol por menores de edad?",
+        "answers": [
+          {
+            "answer": "No, no está relacionado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, incluso si el menor no conducía",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo si se le sorprende conduciendo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si se solicita",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos estados suspenden las licencias por posesión de alcohol por menores de edad, independientemente de si hubo un vehículo involucrado."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este curso sobre posesión de alcohol por menores de edad, esperamos que se lleven algo más que información: esperamos que adquieran conciencia, fortaleza y las herramientas para tomar decisiones más inteligentes y seguras en el futuro. Comprender los riesgos y las consecuencias del consumo de alcohol en menores es solo el comienzo. Lo que realmente importa es cómo utilizan ese conocimiento para guiar sus acciones, proteger su futuro y ser fieles a sus valores.</p><p>En este curso, hemos abordado temas clave como los efectos del alcohol en el cerebro en desarrollo, la influencia de la presión de grupo, la importancia del conocimiento legal y cómo tomar decisiones que se alineen con sus objetivos. Estas lecciones no son solo reglas, sino una guía para afrontar situaciones de la vida real con confianza e integridad.</p><p>Cada situación que enfrentan es una oportunidad para defenderse, tomar una decisión saludable y construir un futuro del que puedan sentirse orgullosos. Recuerden, evitar conductas de riesgo no es debilidad, sino sabiduría. Y cada decisión inteligente que toman fortalece su carácter.</p><p>Gracias por participar en esta experiencia de aprendizaje. Creemos en tu capacidad para avanzar con mayor perspicacia, claridad y resiliencia. Mantén la concentración, confía en tu intuición y recuerda siempre que tienes el poder de tomar decisiones que te lleven a un futuro mejor.</p>",
+    "questions": []
+  }
+]

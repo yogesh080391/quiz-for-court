@@ -1,0 +1,2332 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Bienvenido/a a tu camino hacia la concientización sobre el alcohol!</p><p>Cada día, las decisiones que tomamos impactan nuestra salud, seguridad, relaciones y bienestar general. Entre estas decisiones, las relacionadas con el consumo de alcohol pueden tener consecuencias significativas, tanto a corto como a largo plazo. Por eso, este Curso de Concientización sobre el Alcohol está aquí: para brindarte el conocimiento necesario, fortalecer tus habilidades para la toma de decisiones y ayudarte a tomar decisiones informadas y responsables sobre el alcohol.</p><p>En los siguientes módulos, profundizaremos en los datos sobre el alcohol, descubriremos cómo afecta la mente y el cuerpo, y exploraremos los riesgos que implica su consumo excesivo. Aprenderás a reconocer la presión social, establecer límites personales y responder a situaciones sociales difíciles con confianza y claridad.</p><p>Este curso no se trata de juzgar, sino de concientización, reflexión y apoyo. Al interactuar con el contenido y los cuestionarios interactivos, desarrollarás las herramientas que necesitas para proteger tu salud, tomar decisiones más seguras y llevar una vida más consciente y equilibrada.</p><p>¿Listo/a para tomar el control de tus decisiones y avanzar hacia un futuro más saludable? Comencemos.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Entendiendo el alcohol y sus efectos",
+    "description": "<p>El alcohol es una sustancia de consumo común en todo el mundo, a menudo utilizada para socializar, celebrar o relajarse. Sin embargo, es importante comprender cómo actúa el alcohol en el cuerpo y la mente. Al consumirse, el alcohol entra en el torrente sanguíneo y afecta al sistema nervioso central. Esto puede provocar una disminución en los tiempos de reacción, un juicio alterado y una menor coordinación. Con el tiempo, el consumo excesivo de alcohol puede ocasionar graves problemas de salud, como enfermedades hepáticas, problemas cardiovasculares y adicción.</p><p>Los efectos del alcohol varían según diversos factores, como la cantidad consumida, la tolerancia individual, el peso corporal y si se consume con alimentos. Ser consciente de estos factores puede ayudar a las personas a tomar decisiones más informadas sobre su consumo de alcohol.</p>",
+    "questions": [
+      {
+        "question": "¿Qué parte del cuerpo afecta principalmente el alcohol?",
+        "answers": [
+          {
+            "answer": "Sistema respiratorio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema nervioso central",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sistema digestivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema inmunitario",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta al cerebro y la médula espinal, ralentizando las funciones corporales y alterando la coordinación y el juicio."
+      },
+      {
+        "question": "¿Qué órgano se ve más afectado por el consumo excesivo de alcohol a largo plazo?",
+        "answers": [
+          {
+            "answer": "Hígado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Corazón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Riñón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pulmones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El hígado metaboliza el alcohol, y su consumo prolongado puede provocar enfermedades hepáticas, como la cirrosis."
+      },
+      {
+        "question": "¿Qué factor NO afecta la forma en que el alcohol impacta a una persona?",
+        "answers": [
+          {
+            "answer": "Peso corporal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumo de alimentos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hora del día",
+            "isCorrect": true
+          },
+          {
+            "answer": "Nivel de tolerancia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Si bien la hora del día puede influir en el contexto social, no afecta fisiológicamente los efectos del alcohol en el cuerpo."
+      },
+      {
+        "question": "¿Cuál es un efecto a corto plazo del alcohol?",
+        "answers": [
+          {
+            "answer": "Daño hepático",
+            "isCorrect": false
+          },
+          {
+            "answer": "Coordinación deficiente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cirrosis",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hipertensión arterial",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los efectos a corto plazo incluyen mareos, falta de coordinación y disminución de los reflejos."
+      },
+      {
+        "question": "¿Cuál es una razón importante para comprender los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Para disfrutar más de la bebida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para animar a otros a beber",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones informadas y responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para aprender recetas de cócteles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los efectos ayuda a las personas a tomar decisiones más seguras y saludables."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Alcohol y Toma de Decisiones",
+    "description": "<p>El alcohol afecta significativamente la capacidad de tomar decisiones. Una vez consumido, interfiere con la capacidad del cerebro para procesar información con claridad y evaluar riesgos con precisión. Las personas bajo los efectos del alcohol son más propensas a correr riesgos, interpretar erróneamente las señales sociales y actuar impulsivamente. Esto puede resultar en comportamientos peligrosos como conducir ebrio, tener relaciones sexuales sin protección o participar en altercados físicos.</p><p>Tomar decisiones responsables requiere claridad mental y buen juicio, ambos comprometidos por el alcohol. Reconocer esta conexión es crucial para evitar situaciones de alto riesgo y promover la seguridad personal.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo afecta el alcohol la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Mejora la concentración y la claridad mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Perjudica el juicio y aumenta la impulsividad",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene ningún impacto en las decisiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta el lóbulo frontal del cerebro, lo que conlleva una mala toma de decisiones y comportamientos de riesgo."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de la alteración en la toma de decisiones debido al alcohol?",
+        "answers": [
+          {
+            "answer": "Mejores relaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comportamiento arriesgado o peligroso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Decisiones más seguras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflejos mejorados",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol reduce las inhibiciones, lo que puede llevar a acciones inseguras."
+      },
+      {
+        "question": "¿Por qué es importante la claridad mental para la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Ayuda a relajarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite olvidar el estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la diversión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite una mejor evaluación de riesgos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Pensar con claridad es esencial para tomar decisiones seguras y bien pensadas."
+      },
+      {
+        "question": "¿Qué puede dificultar el reconocimiento del alcohol?",
+        "answers": [
+          {
+            "answer": "Situaciones de riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Expectativas sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oportunidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol nubla el juicio y la percepción, haciendo que los peligros sean menos evidentes."
+      },
+      {
+        "question": "¿Cuándo es más importante evitar el alcohol?",
+        "answers": [
+          {
+            "answer": "En fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mientras se ve la televisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antes de tomar decisiones importantes o conducir",
+            "isCorrect": true
+          },
+          {
+            "answer": "Al socializar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta el juicio y las habilidades motoras, por lo que es riesgoso consumirlo antes de realizar tareas críticas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Presión social y consumo de alcohol",
+    "description": "<p>La presión de grupo influye frecuentemente en el consumo de alcohol, especialmente entre los jóvenes y en entornos sociales. El deseo de encajar o evitar ser juzgado puede llevar a las personas a beber más de lo que les resulta cómodo, o incluso a no beber en absoluto, aunque no lo deseen. Reconocer la presión social y desarrollar estrategias para decir no puede proteger los límites personales y el respeto propio.</p><p>Es importante comprender que rechazar una bebida es perfectamente aceptable y puede hacerse con respeto. Desarrollar habilidades de asertividad y tener un plan en situaciones sociales puede empoderar a las personas para tomar decisiones acordes con sus valores.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Influencia de los profesores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de los amigos o grupos sociales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Motivación intrínseca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de los padres",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo surge del deseo de conformarse al comportamiento del grupo."
+      },
+      {
+        "question": "¿Por qué alguien podría beber debido a la presión social?",
+        "answers": [
+          {
+            "answer": "Disfrutan de la soledad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tienen sed",
+            "isCorrect": false
+          },
+          {
+            "answer": "Les desagradan sus amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quieren encajar con los demás",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La búsqueda de aceptación social a menudo lleva a las personas a actuar en contra de su propio juicio."
+      },
+      {
+        "question": "¿Cuál es una manera de resistir la presión social para beber?",
+        "answers": [
+          {
+            "answer": "Guardar silencio y aceptar la bebida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irse del evento inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rechazarla cortésmente y dar una razón",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuestionar a todos los que beben",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad y la comunicación respetuosa ayudan a mantener los límites."
+      },
+      {
+        "question": "¿Por qué es importante decir \"no\" al alcohol en algunas situaciones?",
+        "answers": [
+          {
+            "answer": "Demuestra rebeldía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide la integración social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a mantener la seguridad y los valores personales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evita la diversión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Decir no protege la salud física y está en consonancia con las creencias personales."
+      },
+      {
+        "question": "¿Qué es un ejemplo de asertividad en una situación social?",
+        "answers": [
+          {
+            "answer": "Expresar tu elección con firmeza y sin disculparte",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aceptar beber de todos modos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el contacto visual",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar a todos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad implica una comunicación clara y segura."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Alcohol y consecuencias legales",
+    "description": "<p>El consumo indebido de alcohol puede acarrear graves consecuencias legales, especialmente cuando se trata de consumo por menores de edad, conducir bajo los efectos del alcohol o las drogas (DUI) o causar daño a terceros en estado de ebriedad. Las leyes varían según la región, pero muchas incluyen sanciones severas como multas, suspensión de la licencia, programas educativos obligatorios e incluso penas de cárcel.</p><p>Comprender estas implicaciones legales es fundamental. No solo pueden afectar su libertad y sus finanzas, sino también sus oportunidades futuras, como el empleo o los viajes. Conocer la ley y actuar con responsabilidad ayuda a evitar daños legales y personales a largo plazo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significan las siglas DUI?",
+        "answers": [
+          {
+            "answer": "Conducir bajo los efectos del alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber hasta la intoxicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retrasar incidentes inusuales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determinado bajo investigación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "DUI se refiere a conducir un vehículo bajo los efectos del alcohol o las drogas."
+      },
+      {
+        "question": "¿Cuál es una consecuencia del consumo de alcohol por menores de edad?",
+        "answers": [
+          {
+            "answer": "Ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sanciones y multas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bebidas gratis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de alcohol por menores de edad es ilegal y puede tener graves consecuencias."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una consecuencia legal del consumo indebido de alcohol?",
+        "answers": [
+          {
+            "answer": "Cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión del permiso de conducir",
+            "isCorrect": false
+          },
+          {
+            "answer": "​​Beca",
+            "isCorrect": true
+          },
+          {
+            "answer": "Programas ordenados por el tribunal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo indebido de alcohol suele conllevar castigos, no beneficios."
+      },
+      {
+        "question": "¿Por qué es importante comprender las leyes relacionadas con el alcohol?",
+        "answers": [
+          {
+            "answer": "Para cuestionar a la autoridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para conocer tus derechos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones responsables y evitar sanciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para encontrar resquicios legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El conocimiento de la ley fomenta un comportamiento responsable y reduce los riesgos."
+      },
+      {
+        "question": "¿Qué puede ocurrir si lesionas a alguien estando ebrio?",
+        "answers": [
+          {
+            "answer": "Lo ignorarán",
+            "isCorrect": false
+          },
+          {
+            "answer": "No habrá consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recibirás elogios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podrías enfrentarte a cargos legales graves",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Causar daño bajo los efectos del alcohol o las drogas suele conllevar cargos penales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Creando Hábitos Saludables y Alternativas",
+    "description": "<p>Una parte fundamental de la concientización sobre el alcohol es aprender a desarrollar mecanismos de afrontamiento y hábitos sociales más saludables. Muchas personas recurren al alcohol para manejar el estrés, relajarse o escapar de los problemas. Sin embargo, existen muchas otras estrategias que promueven el bienestar sin riesgos. Estas incluyen el ejercicio regular, pasatiempos creativos, técnicas de atención plena o conectar con amigos que brindan apoyo.</p><p>Elegir alternativas puede mejorar la claridad mental, el equilibrio emocional y la salud física. Reemplazar el alcohol con rutinas positivas empodera a las personas para llevar una vida más plena y vibrante.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una alternativa saludable al alcohol para aliviar el estrés?",
+        "answers": [
+          {
+            "answer": "Beber más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicar la atención plena o la meditación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Gritarle a alguien",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La atención plena ayuda a manejar el estrés sin efectos secundarios dañinos."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un hábito positivo?",
+        "answers": [
+          {
+            "answer": "Beber para encajar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actividad física regular",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ver series sin parar todo el día",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El ejercicio favorece el bienestar físico y emocional."
+      },
+      {
+        "question": "¿Por qué es útil sustituir el alcohol por aficiones?",
+        "answers": [
+          {
+            "answer": "Para ahorrar dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar limpiar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para distraer a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para encontrar alegría y sentido en la vida diaria",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Dedicarse a aficiones fomenta un sentido de propósito y felicidad."
+      },
+      {
+        "question": "¿A qué conduce la creación de hábitos saludables?",
+        "answers": [
+          {
+            "answer": "Mayor estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor bienestar general",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor adicción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mala calidad del sueño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los hábitos saludables favorecen el bienestar físico y mental, así como la resiliencia."
+      },
+      {
+        "question": "¿Cuál NO es un beneficio de un estilo de vida saludable?",
+        "answers": [
+          {
+            "answer": "Mejora del estado de ánimo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor riesgo de lesiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor autoestima",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los hábitos saludables reducen el riesgo de lesiones y mejoran la calidad de vida."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El alcohol y el cerebro adolescente",
+    "description": "<p>La adolescencia es una etapa crítica para el desarrollo cerebral. Durante estos años, el cerebro aún está madurando, especialmente las áreas responsables de la toma de decisiones, el control de los impulsos, la memoria y la regulación emocional. El consumo de alcohol durante esta etapa puede tener efectos duraderos en la función cognitiva, el comportamiento y la salud cerebral en general.</p><p>Las investigaciones muestran que el alcohol puede alterar el desarrollo normal del hipocampo, fundamental para el aprendizaje y la memoria. También puede interferir con la corteza prefrontal, la parte del cerebro que interviene en el razonamiento, la planificación y el autocontrol. Dado que el cerebro adolescente es más sensible a los efectos tóxicos del alcohol, incluso el consumo ocasional puede provocar un bajo rendimiento académico, conductas de riesgo y una mayor probabilidad de desarrollar dependencia al alcohol en la edad adulta.</p><p>Comprender estos riesgos es clave para tomar decisiones responsables y evitar consecuencias a largo plazo. El conocimiento es poder, y proteger el cerebro en desarrollo puede conducir a mejores resultados en la edad adulta.</p>",
+    "questions": [
+      {
+        "question": "¿Qué parte del cerebro adolescente es la principal responsable de la toma de decisiones y el control de los impulsos?",
+        "answers": [
+          {
+            "answer": "Corteza prefrontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cerebelo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Amígdala",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tronco encefálico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La corteza prefrontal continúa desarrollándose durante la adolescencia y desempeña un papel fundamental en la toma de decisiones y el control de los impulsos."
+      },
+      {
+        "question": "¿Cuál es el efecto del alcohol en el hipocampo de los adolescentes?",
+        "answers": [
+          {
+            "answer": "Aumenta la inteligencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la retención de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Perjudica el aprendizaje y la memoria",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda con el control emocional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol altera la función del hipocampo, lo que provoca problemas de memoria y aprendizaje."
+      },
+      {
+        "question": "¿Por qué el cerebro adolescente es más vulnerable al alcohol que el cerebro adulto?",
+        "answers": [
+          {
+            "answer": "Es de menor tamaño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todavía está en desarrollo y es más sensible a las toxinas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Procesa el alcohol más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiene menos neuronas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El cerebro adolescente aún está en crecimiento, lo que lo hace más susceptible a los efectos nocivos del alcohol."
+      },
+      {
+        "question": "¿Qué riesgo a largo plazo se asocia con el consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Mejora de la función cognitiva",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor probabilidad de dependencia del alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor probabilidad de desarrollar adicción al alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora de las habilidades sociales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adolescentes que beben tienen más probabilidades de desarrollar dependencia del alcohol en la edad adulta."
+      },
+      {
+        "question": "¿Cómo puede afectar el consumo de alcohol durante la adolescencia al rendimiento académico?",
+        "answers": [
+          {
+            "answer": "Mejora la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la resolución de problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la motivación de los estudiantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Provoca problemas de memoria y bajo rendimiento",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El alcohol afecta negativamente la memoria y la función cognitiva, lo que puede resultar en un menor rendimiento académico."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Alcohol y grupos vulnerables: ¿Quiénes corren mayor riesgo?",
+    "description": "<p>El alcohol no afecta a todas las personas de la misma manera. Algunos grupos son más vulnerables a los efectos nocivos del alcohol debido a factores biológicos, psicológicos o sociales. Entre ellos se incluyen las mujeres embarazadas, los adultos mayores, las personas con problemas de salud mental y las personas con antecedentes familiares de adicción. Por ejemplo, beber durante el embarazo puede causar trastornos del espectro alcohólico fetal (TEAF), lo que conlleva problemas de desarrollo y comportamiento de por vida en los niños.</p><p>Los adultos mayores pueden ser más sensibles al alcohol debido a un metabolismo más lento y a las interacciones con medicamentos. De igual manera, las personas que sufren ansiedad o depresión pueden recurrir al alcohol como mecanismo de afrontamiento, lo que puede empeorar su salud mental a largo plazo. Reconocer estos factores de riesgo es fundamental para adaptar las estrategias de prevención y ofrecer apoyo específico a quienes más lo necesitan. La concientización es el primer paso hacia la protección y la prevención.</p>",
+    "questions": [
+      {
+        "question": "¿Qué afección puede resultar del consumo de alcohol durante el embarazo?",
+        "answers": [
+          {
+            "answer": "Trastorno del Espectro Autista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trastornos del Espectro Alcohólico Fetal (TEAF)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Trastorno por Déficit de Atención e Hiperactividad (TDAH)",
+            "isCorrect": false
+          },
+          {
+            "answer": "Depresión Posparto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los TEAF son un conjunto de afecciones que pueden presentarse en un niño cuya madre consumió alcohol durante el embarazo."
+      },
+      {
+        "question": "¿Por qué los adultos mayores se ven más afectados por el alcohol?",
+        "answers": [
+          {
+            "answer": "Beben más que los adultos jóvenes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Su metabolismo procesa el alcohol más lentamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "No toman medicamentos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son más activos socialmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Con la edad, nuestro cuerpo metaboliza el alcohol más lentamente, lo que hace que los adultos mayores sean más sensibles a sus efectos."
+      },
+      {
+        "question": "¿Qué trastornos de salud mental suelen estar relacionados con el consumo de alcohol de riesgo?",
+        "answers": [
+          {
+            "answer": "Alegría y optimismo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confianza y asertividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Entusiasmo y curiosidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad y depresión",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las personas con ansiedad y depresión pueden abusar del alcohol como forma de automedicación."
+      },
+      {
+        "question": "¿Por qué es importante identificar a los grupos vulnerables al hablar del consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Para fomentar un mayor consumo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para normalizar el consumo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para brindar el apoyo y los recursos adecuados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ignorar las necesidades individuales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Identificar a los grupos de riesgo ayuda a crear intervenciones eficaces y estrategias de prevención específicas."
+      },
+      {
+        "question": "¿Cuál de los siguientes factores aumenta la vulnerabilidad de una persona al abuso de alcohol?",
+        "answers": [
+          {
+            "answer": "Tener un trabajo estable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Contar con un fuerte apoyo familiar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer ejercicio con regularidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener antecedentes familiares de adicción",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La genética puede influir significativamente en la probabilidad de que una persona desarrolle problemas relacionados con el alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender el Trastorno por Consumo de Alcohol (TCA)",
+    "description": "<p>El Trastorno por Consumo de Alcohol (TCA) es una afección médica caracterizada por la incapacidad de dejar de consumir alcohol o controlarlo, a pesar de las consecuencias negativas a nivel social, laboral o de salud. Su gravedad varía de leve a severa y suele implicar un fuerte deseo de consumir alcohol, pérdida de control sobre la bebida y síntomas de abstinencia cuando no se bebe.</p><p>Las personas con TCA pueden intentar reducir su consumo, pero les resulta difícil. Con el tiempo, su tolerancia puede aumentar, lo que requiere más alcohol para sentir los mismos efectos. El TCA puede afectar las relaciones interpersonales, perjudicar el desempeño laboral y provocar problemas de salud física y mental, como enfermedades hepáticas, depresión y ansiedad.</p><p>Afortunadamente, el TCA es tratable. Con el apoyo adecuado, ya sea a través de terapia, medicamentos o grupos de apoyo, la recuperación es posible. Comprender los síntomas y el impacto del TCA es fundamental para reconocerlo en uno mismo o en los demás y buscar ayuda a tiempo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un síntoma clave del Trastorno por Consumo de Alcohol (TCA)?",
+        "answers": [
+          {
+            "answer": "Consumo social ocasional de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor concentración en el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Incapacidad para controlar o dejar de beber",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber solo en días festivos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El trastorno por consumo de alcohol (TCA) se caracteriza por la pérdida de control sobre el consumo de alcohol."
+      },
+      {
+        "question": "¿Qué puede ocurrir cuando una persona desarrolla tolerancia al alcohol?",
+        "answers": [
+          {
+            "answer": "Necesita menos alcohol para sentir los efectos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se abstiene completamente de beber",
+            "isCorrect": false
+          },
+          {
+            "answer": "Deja de beber automáticamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesita más alcohol para sentir los mismos efectos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La tolerancia significa que el cuerpo se vuelve menos sensible, requiriendo más alcohol para lograr la misma sensación."
+      },
+      {
+        "question": "¿Cuáles son algunas posibles consecuencias del TCA sin tratamiento?",
+        "answers": [
+          {
+            "answer": "Mejora de la memoria y la claridad mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfermedad hepática, ansiedad y pérdida del empleo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Relaciones más sólidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor rendimiento académico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El trastorno por consumo de alcohol (TCA) puede tener graves consecuencias físicas, mentales y sociales si no se trata."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un tratamiento para el TCA?",
+        "answers": [
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber con más frecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Terapia y grupos de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Autocastigo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ayuda profesional, como la terapia, la medicación y los grupos de apoyo, puede contribuir a la recuperación."
+      },
+      {
+        "question": "¿Por qué es importante reconocer y abordar el TCA a tiempo?",
+        "answers": [
+          {
+            "answer": "Para evitar el estigma social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para apoyar a las empresas de bebidas alcohólicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mejorar los resultados y prevenir daños mayores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para promover la cultura del consumo de alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intervención temprana puede conducir a mejores resultados de recuperación y reducir los daños a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Identificación de problemas y patrones de abuso de alcohol",
+    "description": "<p>El abuso de alcohol no siempre comienza de repente; a menudo sigue patrones que se desarrollan con el tiempo. Estos patrones pueden incluir el consumo excesivo de alcohol (grandes cantidades en poco tiempo), el consumo frecuente para afrontar el estrés o el consumo continuado a pesar de las consecuencias negativas, como problemas de salud, relaciones dañadas o problemas laborales. Si bien el consumo moderado de alcohol puede no parecer perjudicial, el abuso repetido puede convertirse en adicción.</p><p>Es fundamental comprender las señales de alerta del abuso de alcohol. Estas pueden incluir beber más de lo previsto, intentos fallidos de reducir el consumo, negligencia de responsabilidades y la necesidad de alcohol para relajarse o sentirse \"normal\". Reconocer estos patrones a tiempo puede ayudar a prevenir problemas más graves y permitir una intervención oportuna. La concientización y la acción temprana son pasos clave para recuperar el control y construir un futuro más saludable.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una señal común de abuso de alcohol?",
+        "answers": [
+          {
+            "answer": "Beber solo durante celebraciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar alcohol para afrontar el estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar el alcohol por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber solo con las comidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Beber para controlar las emociones es una señal de alerta de abuso de alcohol."
+      },
+      {
+        "question": "¿Qué es el consumo excesivo de alcohol?",
+        "answers": [
+          {
+            "answer": "Beber té de hierbas con frecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el alcohol por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumir grandes cantidades de alcohol en poco tiempo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber una copa de vino al día",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo excesivo de alcohol se define como beber suficiente alcohol en un corto período de tiempo como para elevar significativamente los niveles de alcohol en sangre."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones NO es un patrón de abuso de alcohol?",
+        "answers": [
+          {
+            "answer": "Necesitar alcohol para relajarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber ocasionalmente durante la cena",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber más de lo previsto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Faltar al trabajo por resaca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Beber con moderación y responsabilidad no indica abuso."
+      },
+      {
+        "question": "¿Por qué es importante reconocer los patrones de abuso de alcohol a tiempo?",
+        "answers": [
+          {
+            "answer": "Para prevenir daños a largo plazo y buscar ayuda cuanto antes.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para aumentar las ventas de alcohol.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para fomentar el consumo social de alcohol.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para desarrollar tolerancia.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La detección temprana permite una intervención más rápida y mejores resultados."
+      },
+      {
+        "question": "¿Cuál puede ser una consecuencia a largo plazo de ignorar el abuso de alcohol?",
+        "answers": [
+          {
+            "answer": "Mejora del estado de ánimo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejores relaciones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adicción y deterioro de la salud.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Éxito financiero.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso continuo de alcohol puede provocar graves problemas físicos, emocionales y sociales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender el uso, el abuso y el ciclo de la adicción a las drogas",
+    "description": "<p>Al igual que el alcohol, el uso de drogas se presenta en un espectro que va desde el uso ocasional o bajo prescripción médica hasta el abuso y la adicción. El abuso de drogas ocurre cuando una persona usa sustancias de manera perjudicial o sin supervisión médica. Esto puede significar tomar dosis mayores a las prescritas, usar drogas para evadirse de la realidad o consumir sustancias ilegales con fines recreativos.</p><p>La adicción es una enfermedad crónica que afecta la función cerebral y el comportamiento. Genera fuertes antojos, tolerancia y síntomas de abstinencia, lo que dificulta que la persona deje de consumir, incluso si lo desea. La adicción impacta no solo al individuo, sino también a sus familias, lugares de trabajo y comunidades.</p><p>Comprender cómo funciona la adicción es clave para reducir el estigma y fomentar el apoyo. No se trata solo de fuerza de voluntad, sino también de biología, psicología e influencias sociales. Con el tratamiento y el apoyo adecuados, la recuperación es posible y se puede reconstruir una vida.</p>",
+    "questions": [
+      {
+        "question": "¿Qué define el abuso de drogas?",
+        "answers": [
+          {
+            "answer": "Usar la medicación exactamente como se prescribe",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumir drogas por diversión o de forma perjudicial",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usar suplementos nutricionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber agua en exceso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso de drogas implica el uso indebido de sustancias, sean legales o ilegales, de forma que cause daño."
+      },
+      {
+        "question": "¿Cuál es una característica principal de la adicción?",
+        "answers": [
+          {
+            "answer": "Fuertes antojos e incapacidad para dejar de consumir",
+            "isCorrect": true
+          },
+          {
+            "answer": "Uso ocasional durante una enfermedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Uso controlado los fines de semana",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar vitaminas regularmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción implica el consumo compulsivo de sustancias a pesar de las consecuencias negativas."
+      },
+      {
+        "question": "¿Qué es la tolerancia a las drogas?",
+        "answers": [
+          {
+            "answer": "Desarrollar aversión a las drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesitar una mayor cantidad de la droga para sentir el mismo efecto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Negarse a consumir drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollar alergia a las sustancias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La tolerancia se produce cuando el cuerpo se adapta a una droga, requiriendo dosis más altas para sentir los mismos efectos."
+      },
+      {
+        "question": "¿Por qué se considera la adicción una enfermedad?",
+        "answers": [
+          {
+            "answer": "Solo afecta a los adolescentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es una falta de moral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cambia la función cerebral y el comportamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se puede curar de la noche a la mañana",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción afecta el funcionamiento del cerebro, alterando la toma de decisiones, el autocontrol y las emociones."
+      },
+      {
+        "question": "¿Cuál es un primer paso positivo para alguien que lucha contra la adicción?",
+        "answers": [
+          {
+            "answer": "Ocultar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mudarse a otra ciudad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Continuar consumiendo para evitar el síndrome de abstinencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar ayuda profesional o grupos de apoyo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Reconocer el problema y obtener apoyo es el primer paso fundamental hacia la recuperación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Riesgos y consecuencias del consumo de alcohol y drogas",
+    "description": "<p>El consumo de alcohol y drogas conlleva una amplia gama de riesgos, especialmente cuando excede el uso ocasional o prescrito. Los efectos pueden ser tanto inmediatos como a largo plazo. Los riesgos a corto plazo incluyen el deterioro del juicio, un mayor riesgo de accidentes o lesiones, conductas sexuales de riesgo e intoxicación etílica. Con el tiempo, el consumo de sustancias puede provocar enfermedades crónicas como daño hepático, problemas cardiovasculares, trastornos de salud mental y adicción.</p><p>Las consecuencias no son solo físicas; el abuso de sustancias suele generar problemas en las relaciones, el trabajo, los estudios y con la ley. Puede afectar la capacidad de tomar decisiones y el bienestar emocional, dificultando el desenvolverse en la vida diaria. Comprender estos riesgos puede ayudar a las personas a tomar decisiones informadas y reconocer cuándo el consumo se está volviendo perjudicial. La prevención comienza con el conocimiento y la valentía para tomar decisiones más saludables.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un riesgo inmediato del consumo de alcohol o drogas?",
+        "answers": [
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Juicio alterado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menor nivel de estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de la energía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol y las drogas afectan al cerebro, lo que conlleva una mala toma de decisiones y comportamientos de riesgo."
+      },
+      {
+        "question": "¿Qué efecto a largo plazo se asocia comúnmente con el consumo excesivo de alcohol?",
+        "answers": [
+          {
+            "answer": "Mejora de la función hepática",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de la inmunidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Daño hepático",
+            "isCorrect": true
+          },
+          {
+            "answer": "Metabolismo acelerado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo crónico de alcohol puede dañar gravemente el hígado, provocando afecciones como la cirrosis."
+      },
+      {
+        "question": "¿Cómo puede el consumo de alcohol y drogas afectar la salud emocional?",
+        "answers": [
+          {
+            "answer": "Aumenta la resiliencia emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Provoca calma y claridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar depresión y ansiedad",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene impacto emocional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de sustancias altera la química cerebral, lo que a menudo empeora la salud mental con el tiempo."
+      },
+      {
+        "question": "¿Qué tipo de consecuencias sociales puede resultar del abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Relaciones más sólidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor trabajo en equipo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Relaciones dañadas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La adicción y el abuso pueden tensar o destruir las relaciones personales y profesionales."
+      },
+      {
+        "question": "¿Por qué es importante comprender los riesgos del consumo de alcohol y drogas?",
+        "answers": [
+          {
+            "answer": "Para tomar decisiones informadas y más saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ayudar a otros a disfrutarlo más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para probar todas las sustancias de forma segura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para encontrar mejores bebidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer los riesgos ayuda a las personas a reconocer los peligros y a elegir comportamientos más saludables."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Mezcla Peligrosa: Interacciones entre Alcohol y Medicamentos",
+    "description": "<p>Muchas personas desconocen lo peligroso que puede ser mezclar alcohol con ciertos medicamentos. El alcohol puede interferir con la absorción, el metabolismo y la acción de los fármacos en el organismo. Esta interacción puede causar efectos secundarios perjudiciales, desde náuseas o somnolencia leves hasta problemas graves como hemorragias internas, daño hepático o incluso sobredosis.</p><p>Algunos medicamentos, como analgésicos, antidepresivos, sedantes y ansiolíticos, pueden volverse mucho más peligrosos al combinarse con alcohol. Incluso los medicamentos de venta libre, como el jarabe para la tos o los antihistamínicos, pueden tener reacciones adversas con el alcohol. Es importante leer siempre las etiquetas de advertencia y consultar con un profesional de la salud sobre el consumo de alcohol mientras se toma algún medicamento.</p><p>Al comprender cómo afecta el alcohol a los medicamentos, las personas pueden evitar riesgos que ponen en peligro su vida y tomar mejores decisiones para su salud.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es peligroso mezclar alcohol con medicamentos?",
+        "answers": [
+          {
+            "answer": "Hace que el alcohol tenga un sabor más fuerte.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la eficacia de los medicamentos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede causar efectos secundarios peligrosos.",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene ningún efecto real.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede interactuar con los medicamentos de forma perjudicial, haciéndolos más tóxicos o menos eficaces."
+      },
+      {
+        "question": "¿Cuál de estos tipos de medicamentos es especialmente arriesgado si se combina con alcohol?",
+        "answers": [
+          {
+            "answer": "Multivitaminas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antidepresivos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tés de hierbas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cremas tópicas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede intensificar los efectos de los antidepresivos, lo que conlleva graves riesgos para la salud."
+      },
+      {
+        "question": "¿Qué se debe hacer antes de beber alcohol mientras se toma medicación?",
+        "answers": [
+          {
+            "answer": "Beber agua primero.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar el medicamento más temprano.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consultar la etiqueta y a un médico.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Comer una comida completa.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Lea siempre la etiqueta y consulte a un médico antes de mezclar alcohol y medicamentos."
+      },
+      {
+        "question": "¿Cuál es un efecto común de mezclar alcohol con sedantes?",
+        "answers": [
+          {
+            "answer": "Somnolencia extrema o problemas respiratorios",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ningún efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor estado de alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Digestión más rápida",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los sedantes combinados con alcohol pueden deprimir gravemente el sistema nervioso central."
+      },
+      {
+        "question": "¿Pueden ser peligrosos los medicamentos de venta libre con el alcohol?",
+        "answers": [
+          {
+            "answer": "No, solo importan los medicamentos recetados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si se toman con el estómago vacío",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, algunos pueden causar reacciones graves",
+            "isCorrect": true
+          },
+          {
+            "answer": "En absoluto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los medicamentos de venta libre, como los antigripales o para la alergia, pueden tener interacciones peligrosas con el alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer los signos de intoxicación por alcohol",
+    "description": "<p>Comprender los signos de intoxicación por alcohol es esencial para identificar cuándo alguien ha bebido demasiado y puede necesitar ayuda. La intoxicación afecta tanto la mente como el cuerpo, y los síntomas pueden variar según la persona, la cantidad consumida y el entorno. Los primeros signos incluyen dificultad para hablar, falta de coordinación, lentitud en los reflejos y disminución de las inhibiciones. A medida que la intoxicación empeora, las personas pueden experimentar confusión, vómitos, desmayos, agresividad o pérdida del conocimiento.</p><p>La intoxicación grave puede provocar envenenamiento por alcohol, una afección potencialmente mortal que requiere atención médica inmediata. Reconocer estos signos no solo te ayuda a mantenerte a salvo, sino que también te permite proteger a los demás. Intervenir a tiempo —ya sea quitándole las llaves a alguien, pidiendo ayuda u ofreciéndole agua y un lugar seguro— puede prevenir consecuencias trágicas. Bebe siempre con responsabilidad y cuida de quienes te rodean.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es uno de los primeros signos de intoxicación por alcohol?",
+        "answers": [
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflejos más rápidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dificultad para hablar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La dificultad para hablar es un indicador temprano común de que una persona se está intoxicando."
+      },
+      {
+        "question": "¿Qué se debe hacer si alguien se intoxica gravemente?",
+        "answers": [
+          {
+            "answer": "Darle más alcohol para despertarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejarlo dormir sin supervisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llevarlo a dar un paseo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llamar a un médico",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La intoxicación grave puede provocar una intoxicación etílica, que es una emergencia médica."
+      },
+      {
+        "question": "¿Qué síntoma físico podría indicar niveles peligrosos de intoxicación?",
+        "answers": [
+          {
+            "answer": "Ojos secos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Equilibrio estable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida del conocimiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumento de energía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Perder el conocimiento por el consumo de alcohol puede ser señal de intoxicación etílica y requiere atención médica urgente."
+      },
+      {
+        "question": "¿Cuál es el peligro de los desmayos causados ​​por el alcohol?",
+        "answers": [
+          {
+            "answer": "Mejora la calidad del sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida de memoria temporal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor creatividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor toma de decisiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los lagunas mentales ocurren cuando el alcohol altera la formación de la memoria, lo que provoca lagunas en el recuerdo."
+      },
+      {
+        "question": "¿Cómo puede ayudar a los demás reconocer los signos de intoxicación?",
+        "answers": [
+          {
+            "answer": "Puedes animarlos a beber más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puedes aparentar tranquilidad frente a tus amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puedes intervenir antes de que la situación empeore",
+            "isCorrect": true
+          },
+          {
+            "answer": "Puedes grabarlos por diversión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer los signos a tiempo permite actuar con prontitud, lo que posiblemente prevenga accidentes o daños."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Los peligros ocultos de mezclar alcohol con bebidas energéticas",
+    "description": "<p>Combinar alcohol con bebidas energéticas se ha popularizado, sobre todo entre los jóvenes, pero conlleva graves riesgos para la salud. Las bebidas energéticas son estimulantes, mientras que el alcohol es un depresor. Al consumirlas juntas, los efectos estimulantes de la cafeína pueden enmascarar la sensación de embriaguez. Esto puede llevar a que las personas subestimen su grado de intoxicación, lo que las lleva a beber más de lo habitual.</p><p>Esta combinación aumenta el riesgo de intoxicación etílica, conductas de riesgo, deshidratación, complicaciones cardíacas y alteración del juicio. El cuerpo se confunde con las señales contradictorias: la cafeína mantiene despierto y alerta, mientras que el alcohol ralentiza el sistema nervioso central. El resultado puede ser peligroso. Que alguien se sienta \"menos ebrio\" no significa que esté menos afectado. Ser consciente de estos efectos es fundamental para tomar decisiones seguras y evitar situaciones potencialmente mortales.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es peligroso mezclar alcohol con bebidas energéticas?",
+        "answers": [
+          {
+            "answer": "Reduce los efectos del alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede enmascarar la sensación de embriaguez",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la hidratación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la salud cardiovascular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La cafeína oculta los signos de embriaguez, lo que provoca que las personas beban más de lo debido."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de mezclar alcohol y bebidas energéticas?",
+        "answers": [
+          {
+            "answer": "Mayor crecimiento muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conductas de riesgo debido a la alteración del juicio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disminución de la frecuencia cardíaca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta mezcla suele provocar malas decisiones, como conducir bajo los efectos del alcohol o la agresividad."
+      },
+      {
+        "question": "¿Qué tipo de efecto tiene la cafeína en el organismo?",
+        "answers": [
+          {
+            "answer": "Estimula el estado de alerta y la energía",
+            "isCorrect": true
+          },
+          {
+            "answer": "Actúa como depresor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ralentiza la actividad cerebral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elimina toxinas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La cafeína es un estimulante que aumenta los niveles de energía y el estado de alerta."
+      },
+      {
+        "question": "¿Cuál es una idea errónea común sobre la combinación de alcohol y bebidas energéticas?",
+        "answers": [
+          {
+            "answer": "Previenen la resaca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudan a la función hepática",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducen la sensación de embriaguez",
+            "isCorrect": true
+          },
+          {
+            "answer": "Permiten disfrutar de la fiesta durante más tiempo sin riesgos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Aunque la sensación de embriaguez puede ser menor, el grado de deterioro sigue siendo alto o incluso mayor."
+      },
+      {
+        "question": "¿Cuál puede ser un riesgo físico grave al mezclar estimulantes y depresores?",
+        "answers": [
+          {
+            "answer": "Huesos más fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Complicaciones cardíacas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Calambres musculares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento del apetito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mezclar bebidas energéticas y alcohol puede sobrecargar el corazón, provocando arritmias o problemas aún mayores."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conducción bajo los efectos del alcohol o las drogas: Cómo afectan el alcohol y las drogas a la capacidad de conducir",
+    "description": "<p>Conducir bajo los efectos del alcohol o las drogas afecta gravemente la capacidad de una persona para manejar un vehículo de forma segura. El alcohol ralentiza los reflejos, nubla la visión, altera el juicio y reduce la coordinación motora. Incluso pequeñas cantidades de alcohol pueden afectar la concentración y los reflejos, aumentando la probabilidad de accidentes. Las drogas, ya sean recetadas, de venta libre o ilegales, pueden tener efectos similares o incluso más peligrosos, como alucinaciones, somnolencia y percepción distorsionada.</p><p>Conducir requiere plena atención mental y física, y cualquier alteración de las facultades pone en riesgo al conductor, a los pasajeros y a los demás usuarios de la vía. Conducir bajo los efectos del alcohol o las drogas es un delito grave que puede acarrear consecuencias legales, como la suspensión del permiso de conducir, multas y penas de prisión. Más importante aún, conducir bajo los efectos del alcohol o las drogas puede provocar accidentes mortales y consecuencias para toda la vida. La mejor opción siempre es evitar conducir si se ha consumido alguna sustancia que afecte las facultades.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es uno de los efectos del alcohol en la capacidad para conducir?",
+        "answers": [
+          {
+            "answer": "Mejora la coordinación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminuye el tiempo de reacción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la visión nocturna",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta la capacidad del cerebro para procesar información rápidamente, lo que ralentiza el tiempo de respuesta."
+      },
+      {
+        "question": "¿Por qué es peligroso conducir bajo los efectos de las drogas?",
+        "answers": [
+          {
+            "answer": "Ayuda a concentrarse en la carretera",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la confianza del conductor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantiene el estado de alerta durante más tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Causa somnolencia y disminución del juicio",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Muchas drogas afectan la capacidad de tomar decisiones y el estado de alerta, lo que hace que conducir sea peligroso."
+      },
+      {
+        "question": "¿Cuál es la opción más segura si se ha consumido alcohol o drogas?",
+        "answers": [
+          {
+            "answer": "Conduzca despacio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tome rutas alternativas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evite conducir por completo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beba agua y conduzca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cualquier grado de alteración de las facultades aumenta el riesgo de accidentes; lo mejor es no conducir en absoluto."
+      },
+      {
+        "question": "¿Qué significan las siglas DUI?",
+        "answers": [
+          {
+            "answer": "Driving Under Instruction (Conducir bajo instrucción)",
+            "isCorrect": false
+          },
+          {
+            "answer": "Driving Under the Influence (Conducir bajo la influencia)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Driving with Non-Identified Items (Conducir con objetos no identificados)",
+            "isCorrect": false
+          },
+          {
+            "answer": "Driving Using Insurance (Conducir con seguro)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "DUI se refiere a conducir un vehículo bajo los efectos del alcohol o las drogas."
+      },
+      {
+        "question": "¿Cómo puede afectar el alcohol a la visión al conducir?",
+        "answers": [
+          {
+            "answer": "Agudiza la visión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el campo visual",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la percepción periférica",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que los colores sean más vívidos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede causar visión de túnel y visión borrosa, lo que reduce la capacidad de ver con claridad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Problemas Legales en el Futuro: Entendiendo las Infracciones por Intoxicación",
+    "description": "<p>Las infracciones por intoxicación consisten en conducir o realizar actividades bajo la influencia del alcohol o las drogas de manera que pongan en peligro la seguridad pública. Entre las infracciones comunes se incluyen la intoxicación pública, conducir bajo los efectos del alcohol o las drogas (DUI/DWI) y el consumo de alcohol por menores de edad. Estas infracciones son tomadas muy en serio por las autoridades y pueden conllevar arresto, comparecencias ante el tribunal, multas, suspensión de la licencia e incluso pena de cárcel, dependiendo de la gravedad de la situación.</p><p>Muchas jurisdicciones aplican políticas de tolerancia cero para el consumo de alcohol por menores de edad y leyes estrictas contra la conducción bajo los efectos del alcohol o las drogas (DUI/DWI) para adultos. Las infracciones reiteradas suelen resultar en sanciones más severas, incluyendo programas obligatorios de educación sobre el alcohol o la instalación de dispositivos de bloqueo de encendido. El objetivo de estas leyes no es solo el castigo, sino la prevención: reducir los daños, proteger vidas y fomentar un comportamiento responsable. Ser consciente de estas consecuencias legales es una gran motivación para tomar decisiones inteligentes y sobrias.</p>",
+    "questions": [
+      {
+        "question": "¿Qué se considera una infracción común por intoxicación?",
+        "answers": [
+          {
+            "answer": "Caminar solo de noche",
+            "isCorrect": false
+          },
+          {
+            "answer": "Intoxicación pública",
+            "isCorrect": true
+          },
+          {
+            "answer": "Comprar alimentos tarde",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber agua en la vía pública",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intoxicación pública ocurre cuando una persona está visiblemente ebria en público y representa un riesgo para la seguridad."
+      },
+      {
+        "question": "¿Qué consecuencias legales puede tener conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Un descuento en el seguro del auto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un premio por conducción segura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión de la licencia o pena de cárcel",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un cupón para la escuela de manejo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conducir bajo los efectos del alcohol puede tener graves consecuencias legales, incluyendo pena de cárcel."
+      },
+      {
+        "question": "¿Cuál es el propósito de las leyes sobre intoxicación?",
+        "answers": [
+          {
+            "answer": "Premiar el consumo responsable de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar el consumo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recaudar ingresos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proteger la seguridad pública",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Estas leyes buscan reducir los daños y garantizar la seguridad de las personas y las comunidades."
+      },
+      {
+        "question": "¿Qué sucede si alguien viola repetidamente las leyes sobre conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Las sanciones se endurecen",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las sanciones permanecen iguales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las sanciones se atenúan",
+            "isCorrect": false
+          },
+          {
+            "answer": "No hay consecuencias legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los reincidentes se enfrentan a castigos más severos para disuadir la continuación de conductas peligrosas."
+      },
+      {
+        "question": "¿Qué función cumple un dispositivo de bloqueo de encendido?",
+        "answers": [
+          {
+            "answer": "Arranca el coche automáticamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mide la presión de los neumáticos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide que el coche arranque si se detecta alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Controla el uso del cinturón de seguridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Este dispositivo exige que el conductor pase una prueba de alcoholemia antes de arrancar el coche."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El marco legal: Responsabilidades legales y éticas en torno al alcohol",
+    "description": "<p>Comprender las consideraciones legales y éticas del consumo de alcohol es fundamental tanto para las personas como para las empresas. Las leyes sobre el alcohol varían según la jurisdicción, pero generalmente regulan la edad legal para beber, la posesión, la distribución y el consumo. En muchas zonas, es ilegal proporcionar alcohol a menores, conducir bajo los efectos del alcohol o estar en estado de embriaguez pública. Estas leyes existen para proteger a las personas y a la comunidad.</p><p>Éticamente, se espera que las personas consuman alcohol de manera que no se pongan en peligro a sí mismas ni a los demás. Para los propietarios de negocios, como bares o restaurantes, las prácticas éticas incluyen negar el servicio a clientes en estado de ebriedad y asegurarse de que no se sirva alcohol a menores de edad. El incumplimiento de estas normas puede resultar en multas, acciones legales o la revocación de la licencia comercial. Ser consciente de las responsabilidades legales y éticas fomenta entornos más seguros y ayuda a prevenir tragedias relacionadas con el alcohol.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es ilegal servir alcohol a menores?",
+        "answers": [
+          {
+            "answer": "Es menos probable que lo disfruten.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta su sueño.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Representa riesgos para la salud y la seguridad.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Es una norma cultural.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Existen leyes para proteger a los menores de los efectos nocivos del alcohol en el desarrollo de sus cuerpos y mentes."
+      },
+      {
+        "question": "¿Cuál es una obligación ética para los establecimientos que sirven alcohol?",
+        "answers": [
+          {
+            "answer": "Ofrecer bebidas gratis.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negarse a servir a personas en estado de ebriedad.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar a los clientes ebrios.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Anunciar bebidas más fuertes.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un servicio ético implica priorizar la seguridad, lo que incluye dejar de servir a clientes visiblemente ebrios."
+      },
+      {
+        "question": "¿Qué puede suceder si se infringen las leyes sobre el alcohol?",
+        "answers": [
+          {
+            "answer": "Impuestos más bajos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sanciones legales o cierre del negocio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Recompensas para los clientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayores ventas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los negocios que infringen las leyes sobre el alcohol pueden enfrentar graves consecuencias, como multas o la revocación de licencias."
+      },
+      {
+        "question": "¿A qué se refiere generalmente la intoxicación pública?",
+        "answers": [
+          {
+            "answer": "Beber solo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprar alcohol legalmente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vender alcohol en tiendas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estar visiblemente ebrio en público",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La intoxicación pública se refiere a estar en un lugar público con un grado de alteración de las facultades que pueda causar disturbios o representar un riesgo."
+      },
+      {
+        "question": "¿Por qué son importantes las consideraciones éticas en las decisiones relacionadas con el alcohol?",
+        "answers": [
+          {
+            "answer": "Generan confianza y promueven la seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejoran el sabor del alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumentan las ganancias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducen las leyes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ética contribuye a crear comunidades más seguras al promover un comportamiento responsable con el alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Servir con cuidado: Principios del servicio responsable de alcohol",
+    "description": "<p>Las prácticas de servicio responsable son esenciales para cualquier persona involucrada en la venta o distribución de alcohol. Esto incluye a camareros, meseros y organizadores de eventos. El objetivo es garantizar que el alcohol se sirva de manera que se minimicen los daños y se promueva la seguridad. Los camareros responsables deben estar atentos a los clientes para detectar signos de intoxicación, verificar la identificación para prevenir el consumo de alcohol por menores de edad e intervenir cuando alguien ha bebido en exceso.</p><p>Las técnicas incluyen negarse a seguir sirviendo, ofrecer agua o comida, o ayudar a coordinar un transporte seguro para los clientes intoxicados. El servicio responsable no es solo una recomendación, sino que a menudo es un requisito legal. Programas de capacitación como TIPS (Capacitación en Procedimientos de Intervención) enseñan a los empleados cómo manejar situaciones difíciles, reconocer la intoxicación y cumplir con las leyes estatales. En última instancia, el servicio responsable protege al negocio, a la comunidad y al individuo de las consecuencias negativas del consumo indebido de alcohol.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es uno de los objetivos del servicio responsable de alcohol?",
+        "answers": [
+          {
+            "answer": "Aumentar las ventas de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servir alcohol a todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promover la seguridad y reducir los daños",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los signos de intoxicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El servicio responsable se centra en prevenir el consumo excesivo y garantizar la seguridad pública."
+      },
+      {
+        "question": "¿Por qué los camareros deben pedir identificación antes de servir alcohol?",
+        "answers": [
+          {
+            "answer": "Para registrar las preferencias de los clientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para verificar la edad y la legalidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para aprenderse los nombres de los clientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aumentar las propinas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Pedir identificación ayuda a prevenir que se sirva alcohol a menores, lo cual es ilegal e inseguro."
+      },
+      {
+        "question": "¿Cuál es un signo común de intoxicación?",
+        "answers": [
+          {
+            "answer": "Hablar con claridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Postura alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar arrastrando las palabras y falta de coordinación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber agua",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos son signos clave de que alguien puede estar intoxicado y no debería seguir bebiendo."
+      },
+      {
+        "question": "¿Qué debe hacer un camarero si un cliente parece estar demasiado ebrio?",
+        "answers": [
+          {
+            "answer": "Ofrecerle otra bebida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negarse a servirle y ofrecerle ayuda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar que conduzca a casa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Es responsabilidad del camarero prevenir daños mayores interrumpiendo el servicio y velando por su seguridad."
+      },
+      {
+        "question": "¿En qué ayudan programas como TIPS?",
+        "answers": [
+          {
+            "answer": "Capacitar al personal en prácticas de servicio seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Maximizar el consumo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crear menús de bebidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Anunciar promociones de bebidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos programas brindan al personal el conocimiento y las habilidades para servir alcohol de manera responsable y legal."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Abstinencia y recuperación del alcoholismo",
+    "description": "<p>La abstinencia del alcohol se produce cuando una persona que ha bebido en exceso durante un período prolongado deja de hacerlo o reduce significativamente su consumo. El cuerpo, adaptado a la presencia constante del alcohol, puede reaccionar con síntomas físicos y psicológicos que van desde ansiedad leve y temblores hasta convulsiones graves y delirium tremens (DT).</p><p>La abstinencia es solo el comienzo del proceso de recuperación. La recuperación implica más que simplemente abstenerse del alcohol: incluye la sanación física, mental y emocional. Una recuperación exitosa suele incluir sistemas de apoyo como terapia, grupos de apoyo, intervención médica y cambios en el estilo de vida. Comprender el proceso de abstinencia ayuda a las personas a prepararse y comprometerse con una recuperación a largo plazo con expectativas realistas.</p>",
+    "questions": [
+      {
+        "question": "¿Qué causa los síntomas de la abstinencia del alcohol?",
+        "answers": [
+          {
+            "answer": "Beber demasiada agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducción o interrupción repentina del consumo de alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Comer en exceso durante la recuperación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mezclar alcohol con cafeína",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuando se interrumpe el consumo de alcohol de forma repentina, el cuerpo tiene dificultades para reequilibrarse tras haber dependido de él durante tanto tiempo."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un síntoma grave de abstinencia alcohólica?",
+        "answers": [
+          {
+            "answer": "Ansiedad leve",
+            "isCorrect": false
+          },
+          {
+            "answer": "Náuseas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Delirium tremens (DT)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cansancio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El DT es un síntoma de abstinencia grave y potencialmente mortal que puede requerir atención médica."
+      },
+      {
+        "question": "¿Cuál es el objetivo de la recuperación del alcoholismo?",
+        "answers": [
+          {
+            "answer": "Castigar al individuo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislarse de la sociedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promover la salud física, mental y emocional a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar todo contacto humano",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La recuperación se trata de sanación integral, no solo de dejar el alcohol."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones puede apoyar la recuperación del alcoholismo a largo plazo?",
+        "answers": [
+          {
+            "answer": "Ignorar los desencadenantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Autoaislamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistemas de apoyo médico y emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber ocasionalmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los grupos de apoyo, la terapia y la atención médica ayudan a las personas a mantener la recuperación."
+      },
+      {
+        "question": "¿Por qué es importante comprender el proceso de abstinencia?",
+        "answers": [
+          {
+            "answer": "Para evitarlo por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prepararse para los desafíos de la recuperación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para hacerlo más difícil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir todos los antojos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender la abstinencia ayuda a gestionar las expectativas y a planificar una recuperación más segura."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tomando medidas: Estrategias para la prevención e intervención",
+    "description": "<p>Prevenir el abuso de sustancias e intervenir tempranamente son pasos cruciales para reducir su impacto en las personas y las comunidades. La prevención implica educación, comunicación abierta, establecer expectativas claras y crear entornos de apoyo, especialmente para los jóvenes. Informar sobre los riesgos del consumo de alcohol y drogas ayuda a las personas a tomar decisiones informadas.</p><p>La intervención, por otro lado, es el proceso de identificar un problema y tomar medidas para guiar a alguien hacia la ayuda. Esto podría incluir conversaciones privadas, buscar asesoramiento o incluso organizar una intervención formal con profesionales. El momento oportuno, la empatía y el apoyo son clave. Es importante acercarse a la persona con preocupación, no con juicio. Los programas comunitarios, las líneas telefónicas de ayuda y los centros de tratamiento desempeñan un papel vital en la prevención y la recuperación. Juntas, la prevención y la intervención ofrecen esperanza y caminos hacia la sanación.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un componente clave de la prevención del abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Ignorar la conducta de riesgo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comunicación abierta y honesta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar hablar de drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Castigar la curiosidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comunicación abierta ayuda a generar confianza y conciencia, lo que puede prevenir conductas de riesgo."
+      },
+      {
+        "question": "¿Cuándo se debe intervenir normalmente?",
+        "answers": [
+          {
+            "answer": "Solo cuando una persona toca fondo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando la persona pide ayuda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Después de que ocurran consecuencias legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tan pronto como aparezcan los primeros signos de abuso",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La intervención temprana aumenta la probabilidad de recuperación y minimiza el daño a largo plazo."
+      },
+      {
+        "question": "¿Qué papel desempeñan los programas comunitarios en la prevención?",
+        "answers": [
+          {
+            "answer": "Promueven el consumo de drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sensibilizan y ofrecen recursos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Imponen reglas estrictas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignoran los problemas de abuso de sustancias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas comunitarios ayudan a educar y apoyar a las personas en la prevención del abuso de sustancias."
+      },
+      {
+        "question": "¿Por qué es importante la empatía durante una intervención?",
+        "answers": [
+          {
+            "answer": "Facilita la conversación para la persona.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Garantiza un cambio inmediato.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita cualquier discusión.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oculta el problema.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mostrar empatía genera confianza y aumenta la probabilidad de que la persona escuche y acepte ayuda."
+      },
+      {
+        "question": "¿Cuál es un beneficio de la educación preventiva temprana?",
+        "answers": [
+          {
+            "answer": "Retrasa el tratamiento.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Incrementa la experimentación.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a las personas a tomar decisiones informadas.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Promueve la presión de grupo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La educación empodera a las personas con conocimiento, lo que reduce la probabilidad de que adopten conductas perjudiciales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este Curso de Concienciación sobre el Alcohol, queremos reconocer el paso que has dado hacia la toma de decisiones más informadas y responsables, no solo en lo que respecta al alcohol, sino también a tu bienestar general. La concienciación es el primer paso hacia el cambio, y al informarte, ya has comenzado un poderoso camino de superación personal y responsabilidad.</p><p>A lo largo de este curso, hemos explorado cómo el alcohol afecta al cuerpo y la mente, los riesgos del consumo excesivo, la importancia de establecer límites saludables y el valor de comprender las influencias sociales y emocionales. Estas lecciones no solo buscan educar, sino también inspirar decisiones más acertadas y fomentar hábitos que promuevan un estilo de vida más seguro y saludable.</p><p>Recuerda, no se trata de perfección, sino de progreso. Cada decisión consciente que tomas tiene un efecto dominó en tu vida y en la de quienes te rodean. Ya sea que elijas reducir tu consumo, mantenerte informado o apoyar a otros en su camino, tus acciones importan.</p><p>Gracias por comprometerte con esta experiencia de aprendizaje. El conocimiento y la experiencia que has adquirido son herramientas que puedes utilizar para tomar decisiones seguras, informadas y positivas hoy y en los años venideros. Mantente alerta, empoderado y confía en tu capacidad para llevar una vida guiada por la salud, la responsabilidad y el respeto propio.</p>",
+    "questions": []
+  }
+]

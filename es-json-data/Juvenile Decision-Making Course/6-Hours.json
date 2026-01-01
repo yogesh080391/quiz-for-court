@@ -1,0 +1,708 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comienza a tomar decisiones más inteligentes para un futuro brillante!</p><p>Como joven, las decisiones que tomes hoy pueden tener un gran impacto en tu futuro. Ya sea elegir a los amigos adecuados, manejar la presión de grupo, cumplir con tus responsabilidades escolares o afrontar desafíos, aprender a tomar decisiones inteligentes y reflexivas es una habilidad que te servirá para toda la vida.</p><p>Este curso de toma de decisiones para jóvenes está diseñado para guiarte a través de los fundamentos para tomar mejores decisiones. Aprenderás a pensar antes de actuar, a reconocer las consecuencias de tus acciones y a mantenerte fiel a tus valores, incluso cuando sea difícil.</p><p>A lo largo de este curso, exploraremos situaciones de la vida real, te enseñaremos estrategias comprobadas para manejar la presión y te ayudaremos a comprender cómo tus emociones, pensamientos y entorno pueden influir en tus decisiones. Mediante cuestionarios y reflexiones, desarrollarás la confianza y la claridad necesarias para tomar el control de tu vida, una decisión a la vez.</p><p>¿Estás listo para dar el primer paso para convertirte en una persona que toma decisiones de manera más responsable y con mayor autonomía? ¡Comencemos!</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Presión de grupo y pensamiento independiente",
+    "description": "<p>La presión de grupo es una fuerza poderosa, especialmente durante la adolescencia. Puede influir en las decisiones sobre amistades, estudios, comportamiento e incluso acciones riesgosas como el consumo de drogas o el vandalismo. Aprender a pensar de forma independiente y decir \"no\" con seguridad a las influencias negativas es clave para desarrollar sólidas habilidades de toma de decisiones.</p><p>Pensar de forma independiente no significa ignorar a los demás; significa ser capaz de escuchar, evaluar y tomar decisiones basadas en tus propios valores y razonamiento. Cuando reconoces la diferencia entre consejos constructivos y presión malsana, es más probable que te mantengas enfocado en tus metas y evites decisiones que puedan perjudicar tu futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Qué implica pensar de forma independiente?",
+        "answers": [
+          {
+            "answer": "Ignorar la opinión de todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones basadas en tus propios valores y razonamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Estar siempre de acuerdo con los amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negarse a escuchar a nadie",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Pensar de forma independiente significa considerar las opiniones, pero en última instancia, tomar decisiones basadas en los valores personales y una reflexión cuidadosa."
+      },
+      {
+        "question": "¿Cuál es uno de los riesgos de ceder a la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Ganar popularidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alcanzar metas personales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones que van en contra de tus valores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Construir relaciones sólidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo puede llevar a tomar decisiones que entran en conflicto con lo que realmente crees o deseas."
+      },
+      {
+        "question": "¿Cómo se puede resistir la presión negativa de grupo?",
+        "answers": [
+          {
+            "answer": "Siguiendo la corriente del grupo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardando silencio y esperando que desaparezca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislándose de todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicando cómo decir \"no\" y manteniendo la confianza",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Preparar y practicar respuestas ayuda a tener la confianza necesaria para decir \"no\" cuando sea necesario."
+      },
+      {
+        "question": "¿Por qué es importante reconocer la diferencia entre consejo y presión?",
+        "answers": [
+          {
+            "answer": "Para evitar pedir consejos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para seguir a la multitud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones que reflejen tus valores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para complacer a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer la diferencia ayuda a asegurar que tus decisiones se alineen con lo que te importa."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una señal de influencia positiva de los compañeros?",
+        "answers": [
+          {
+            "answer": "Que te reten a hacer algo peligroso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyo para probar nuevas actividades saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Incitación a hacer trampa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión para faltar a clase",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los compañeros positivos fomentan el crecimiento personal y la toma de buenas decisiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias y Responsabilidad",
+    "description": "<p>Cada decisión que tomamos tiene consecuencias. Algunas son inmediatas, mientras que otras se manifiestan más adelante. Comprender la relación entre las acciones y sus resultados es fundamental para tomar decisiones responsables. Ya sea meterse en problemas en la escuela, dañar relaciones o perder oportunidades futuras, las malas decisiones pueden tener efectos duraderos.</p><p>Asumir la responsabilidad significa hacerse cargo de las propias decisiones, tanto buenas como malas. Significa no culpar a los demás cuando las cosas salen mal y aprender de los errores para crecer como persona. Cuando te tomas el tiempo para reflexionar sobre las consecuencias antes de actuar, es más probable que tomes decisiones que te lleven a resultados positivos y a tu crecimiento personal.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa asumir la responsabilidad de tus acciones?",
+        "answers": [
+          {
+            "answer": "Culpar a los demás cuando las cosas salen mal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar los resultados de tus decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacerse cargo de las decisiones y aprender de los errores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar decisiones difíciles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La responsabilidad implica aceptar las consecuencias de tus acciones y aprender de ellas."
+      },
+      {
+        "question": "¿Por qué es importante considerar las consecuencias antes de tomar una decisión?",
+        "answers": [
+          {
+            "answer": "Para impresionar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para actuar con rapidez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar pensar demasiado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir resultados negativos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Pensar con anticipación ayuda a evitar arrepentimientos y facilita la toma de mejores decisiones."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de consecuencia inmediata?",
+        "answers": [
+          {
+            "answer": "Perder la confianza de tus padres con el tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspender un examen justo después de copiar",
+            "isCorrect": true
+          },
+          {
+            "answer": "No ingresar a la universidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Arruinar las perspectivas laborales futuras",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunas consecuencias ocurren de inmediato, como suspender un examen después de tomar una mala decisión."
+      },
+      {
+        "question": "¿Cuál es una consecuencia a largo plazo de las malas decisiones repetidas?",
+        "answers": [
+          {
+            "answer": "Más tiempo libre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Amistades más fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oportunidades limitadas en la vida",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor independencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las malas decisiones repetidas pueden cerrar las puertas al éxito y a las oportunidades futuras."
+      },
+      {
+        "question": "¿Cómo mejora la toma de decisiones el pensar en las consecuencias?",
+        "answers": [
+          {
+            "answer": "Te ralentiza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace la vida aburrida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a tomar decisiones más inteligentes y seguras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce la libertad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de las consecuencias ayuda a tomar decisiones mejores y más meditadas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Emociones y autocontrol en la toma de decisiones",
+    "description": "<p>Las emociones juegan un papel fundamental en cómo tomamos decisiones. La ira, la euforia, la tristeza o el miedo pueden nublar el juicio y provocar acciones impulsivas. Aprender a hacer una pausa y regular las emociones nos da el poder de tomar decisiones más claras e inteligentes. El autocontrol implica ser capaz de detenerse, pensar y actuar de acuerdo con nuestros valores, incluso cuando las emociones son intensas.</p><p>Al reconocer los desencadenantes emocionales y aprender técnicas de relajación —como la respiración profunda, hablar con alguien o alejarse del conflicto— podemos evitar tomar decisiones de las que nos arrepentiremos. La conciencia emocional es el primer paso hacia un mayor autocontrol y mejores resultados.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué las emociones intensas pueden llevar a malas decisiones?",
+        "answers": [
+          {
+            "answer": "Ayudan a actuar con rapidez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentan el pensamiento lógico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nublan el juicio y provocan acciones impulsivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejoran la concentración",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las emociones pueden anular el pensamiento lógico y dar lugar a malas decisiones."
+      },
+      {
+        "question": "¿Qué es el autocontrol?",
+        "answers": [
+          {
+            "answer": "Hacer lo que te apetece en el momento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Controlar el comportamiento de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar completamente tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Detenerse a pensar y actuar con responsabilidad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El autocontrol implica gestionar los impulsos para tomar mejores decisiones."
+      },
+      {
+        "question": "¿Cómo puedes gestionar las emociones intensas antes de tomar una decisión?",
+        "answers": [
+          {
+            "answer": "Gritar para liberar energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar una decisión rápida y seguir adelante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer una pausa y usar técnicas de relajación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardártelo todo para ti",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomarse un tiempo para calmarse ayuda a mejorar la toma de decisiones."
+      },
+      {
+        "question": "¿Cuál de estas es una estrategia de afrontamiento saludable?",
+        "answers": [
+          {
+            "answer": "Iniciar una discusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el problema por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar por impulso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar con una persona de confianza",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Compartir los sentimientos ayuda a pensar con mayor claridad y a tomar mejores decisiones."
+      },
+      {
+        "question": "¿Cuál es el primer paso para desarrollar la conciencia emocional?",
+        "answers": [
+          {
+            "answer": "Ignorar cómo te sientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros por tus emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocer lo que sientes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ocultar tus emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Identificar tus emociones es el primer paso para gestionarlas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Establecer metas y tomar decisiones positivas",
+    "description": "<p>Tener metas claras te ayuda a tomar decisiones a diario. Cuando sabes hacia dónde te diriges —ya sea tener un buen rendimiento escolar, desarrollar una habilidad o mantenerte alejado de los problemas—, resulta más fácil tomar decisiones que apoyen esas metas.</p><p>Tomar decisiones positivas significa considerar cómo tus acciones de hoy afectan tu futuro. Se trata de mantener la concentración, planificar y mantener el compromiso, incluso ante distracciones u obstáculos. Al practicar el establecimiento de metas, obtienes motivación y un sentido de dirección que te ayuda a mantenerte en un camino positivo.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo influyen las metas en tus decisiones diarias?",
+        "answers": [
+          {
+            "answer": "Te confunden",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te dan dirección y propósito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te complican la vida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limitan la libertad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas te ayudan a tomar decisiones y a mantenerte concentrado."
+      },
+      {
+        "question": "¿Cuál es un beneficio de establecer metas personales?",
+        "answers": [
+          {
+            "answer": "Más distracciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor presión social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Motivación para tomar mejores decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menos tiempo para uno mismo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas proporcionan una razón para mantenerse comprometido y enfocado."
+      },
+      {
+        "question": "¿Cuál de estas opciones es un ejemplo de una decisión positiva?",
+        "answers": [
+          {
+            "answer": "Faltar a clase",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estudiar para un examen",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mentirle a un amigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las responsabilidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones positivas apoyan tus metas y tu éxito."
+      },
+      {
+        "question": "¿Qué puede ayudarte a mantenerte enfocado en tus metas?",
+        "answers": [
+          {
+            "answer": "Rendirse cuando las cosas se ponen difíciles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar planificar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer un plan y revisar el progreso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confiar en la suerte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Planificar y revisar el progreso te ayuda a alcanzar tus metas."
+      },
+      {
+        "question": "¿Por qué es importante mantenerse enfocado en tus metas?",
+        "answers": [
+          {
+            "answer": "Para impresionar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar asumir responsabilidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones inteligentes que conduzcan al éxito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para seguir la corriente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener la concentración te ayuda a tomar decisiones que favorezcan tu futuro."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Resolución de Problemas y Solicitud de Ayuda",
+    "description": "<p>La vida nos presenta desafíos a todos. Tomar buenas decisiones implica la capacidad de resolver problemas y saber cuándo pedir ayuda. Resolver problemas significa dividir un desafío en pasos más pequeños, analizar las opciones y elegir la mejor solución. También significa estar abierto a aprender de los errores.</p><p>A veces, resolver un problema significa hablar con un adulto de confianza, un mentor o un consejero. Pedir ayuda es una fortaleza, no una debilidad. Demuestra madurez y responsabilidad. Saber a quién acudir y estar dispuesto a aceptar apoyo puede marcar una gran diferencia en la eficacia con la que afrontamos situaciones difíciles.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el primer paso para resolver un problema?",
+        "answers": [
+          {
+            "answer": "Reaccionar sin pensar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Identificar el problema claramente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a otra persona",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender el problema es el primer paso para resolverlo."
+      },
+      {
+        "question": "¿Por qué es importante pedir ayuda?",
+        "answers": [
+          {
+            "answer": "Demuestra debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te impide aprender",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra madurez y responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Retrasa el progreso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar apoyo te ayuda a crecer y a resolver problemas con mayor eficacia."
+      },
+      {
+        "question": "¿A quién puedes acudir para que te ayude con una decisión difícil?",
+        "answers": [
+          {
+            "answer": "Un desconocido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un adulto de confianza o un mentor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Alguien que te presiona",
+            "isCorrect": false
+          },
+          {
+            "answer": "A nadie",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adultos de confianza brindan orientación y apoyo."
+      },
+      {
+        "question": "¿Cuál es una buena manera de resolver un gran problema?",
+        "answers": [
+          {
+            "answer": "Ignorarlo hasta que desaparezca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dividirlo en pasos más pequeños y manejables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Entrar en pánico y actuar rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfadarse y culpar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Abordarlo paso a paso facilita su resolución."
+      },
+      {
+        "question": "¿A qué suele conducir la resolución eficaz de problemas?",
+        "answers": [
+          {
+            "answer": "Mejores resultados y aprendizaje",
+            "isCorrect": true
+          },
+          {
+            "answer": "Más problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Resolver problemas genera confianza y conduce a decisiones más acertadas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Leyes Juveniles: Derechos y Responsabilidades",
+    "description": "<p>Comprender tus derechos y responsabilidades legales como menor de edad es fundamental para tomar decisiones informadas. Las leyes juveniles están diseñadas para proteger a los jóvenes y, al mismo tiempo, responsabilizarlos por sus actos. Estas leyes abarcan aspectos como la privacidad durante los interrogatorios, el acceso a asesoría legal y la protección contra registros ilegales. Asimismo, se espera que los menores de edad cumplan las normas en la escuela, en casa y en la comunidad; y cuando se infringen, pueden existir consecuencias legales.</p><p>Conocer tus derechos no significa que tengas libertad para hacer lo que quieras; significa que comprendes los límites y las protecciones que existen para mantenerte a salvo y ayudarte a desarrollarte. Aprender sobre las leyes juveniles te ayuda a estar informado, a tomar mejores decisiones y a evitar problemas legales innecesarios.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un derecho legal que tienen los menores de edad al ser interrogados por la policía?",
+        "answers": [
+          {
+            "answer": "Deben responder todas las preguntas inmediatamente.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden exigir una recompensa.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tienen derecho a guardar silencio.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pueden irse cuando quieran.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los menores, al igual que los adultos, tienen derecho a guardar silencio para evitar la autoincriminación."
+      },
+      {
+        "question": "¿Por qué es importante que los menores comprendan sus responsabilidades legales?",
+        "answers": [
+          {
+            "answer": "Para que puedan infringir las normas con astucia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que puedan culpar a otros.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que puedan evitar las consecuencias fingiendo desconocimiento.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que puedan actuar con responsabilidad y evitar problemas legales.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Comprender sus responsabilidades ayuda a los menores a mantenerse dentro de los límites legales."
+      },
+      {
+        "question": "¿A qué tiene derecho un menor al ser detenido?",
+        "answers": [
+          {
+            "answer": "Una fiesta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un abogado o asesor legal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una llamada telefónica, solo si son educados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nada: son menores de edad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los menores tienen derecho a representación legal cuando son detenidos."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una responsabilidad de un menor?",
+        "answers": [
+          {
+            "answer": "Seguir las normas escolares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respetar la propiedad ajena",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obedecer la ley",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pagar impuestos de adulto",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los menores no suelen estar sujetos a las responsabilidades fiscales de los adultos, pero deben cumplir las leyes y normas."
+      },
+      {
+        "question": "¿Qué te ayuda a hacer comprender los derechos y responsabilidades de un menor?",
+        "answers": [
+          {
+            "answer": "Faltar a la escuela",
+            "isCorrect": false
+          },
+          {
+            "answer": "Salirse con la suya",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones informadas y responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desobedecer a la autoridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El conocimiento permite tomar mejores decisiones y asumir responsabilidades."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este Curso de Toma de Decisiones para Jóvenes, tómate un momento para reflexionar sobre tu progreso. Las decisiones que tomas hoy te ayudan a convertirte en la persona que serás mañana, y aprender a tomar decisiones reflexivas y responsables es una habilidad valiosa que te beneficiará a lo largo de tu vida.</p><p>En este curso, has explorado el impacto de la presión de grupo, la importancia de asumir responsabilidades, el papel de las emociones, el valor de establecer metas y el poder de la resolución de problemas. Estas herramientas no son solo para la escuela, sino para la vida. Ya sea que estés cultivando amistades, manejando el estrés o planificando tu futuro, las estrategias que has aprendido te guiarán hacia mejores resultados.</p><p>Recuerda: ser una persona que toma buenas decisiones no significa que nunca cometas errores, sino que aprendas de ellos, crezcas y sigas adelante. Confía en tu capacidad de pensamiento crítico, mantente fiel a tus valores y pide ayuda cuando la necesites.</p><p>Gracias por invertir en ti mismo y en tu futuro. Sigue practicando lo que has aprendido y ten presente que cada decisión positiva te acerca a convertirte en la mejor versión de ti mismo.</p>",
+    "questions": []
+  }
+]

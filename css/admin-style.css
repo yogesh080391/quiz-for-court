@@ -1,0 +1,184 @@
+.action-column{
+	/*padding: 0px 0px 0px 20px!important;*/
+}
+.questions-list tr td a{
+	margin-right: 5px;
+}
+.success{
+	color: #155724;margin: 0px;padding: 10px 0px;font-size: 13px;
+}
+.error{
+	color:#721c24;margin: 0px;padding: 10px 0px;font-size: 13px;
+}
+.question-form table{
+	width: 100%;
+	max-width: 764px;
+}
+.question-form table tr td input[type="text"]{
+	padding: 5px;width: 100%;
+}
+.question-form table tr td select{
+	padding: 5px;
+}
+ul.pagination{
+	display: flex!important;
+}
+ul.pagination li a{
+	text-decoration: none;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border: 1px solid #ccc;
+}
+.questions-list.widefat td,.questions-list.widefat th {
+    color: #50575e;
+    padding: 27px 15px;
+    font-size: 17px;
+}
+table.questions-list .action-column{min-width: 65px;}
+.questions-list .manage-column input[type="checkbox"]{margin: 0px!important;}
+.delete-all{margin-top: 10px!important;}
+.manage-column-checkbox{width: 25px;}
+/*.questions-list th.manage-column{text-align:center;}*/
+.pop-outer {background-color: rgba(0, 0, 0, 0.5);position: fixed;top: 0;left: 0;width: 100%;height: 100%;display: none;}
+.pop-inner {background-color: #fff;width: 500px;height: 300px;padding: 25px;margin: 5% auto;}
+.pop-inner .pop-title{display: flex;position: relative;}
+.pop-title .close {position: absolute;right: 0;top: 50%;transform: translateY(-50%);background-color: transparent;border: 0;cursor: pointer;}
+.disabled{cursor: not-allowed;}
+#adminmenu a[href="admin.php?page=add-question"],#adminmenu a[href="admin.php?page=questions"]{ display:none;}
+.ck-editor__editable:not(.ck-editor__nested-editable) { 
+    min-height: 200px;
+}
+form.study-material table.study-material-data {
+    width: 70%;
+}
+form.study-material table.study-material-data input[type="text"], 
+form.study-material table.study-material-data input[type="url"] {
+    width: 100%;
+    min-height: 40px;
+}
+form.study-material table.study-material-data td {
+    padding-right: 10px;
+    padding-bottom: 7px;
+}
+form.study-material table.study-material-data input[type="button"],
+form.study-material input[type="submit"] {
+    min-width: 80px;
+    font-size: 16px;
+    cursor: pointer;
+}
+form.study-material select {
+    min-height: 40px;
+    margin-bottom: 20px;
+}
+.action-icons a {
+    display: inline-block;
+    width: 24px; 
+    height: 24px; 
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    margin-right: 10px; 
+    cursor: pointer; 
+}
+.copy-icon{
+    background-image: url('../images/copy.png');
+}
+.edit-icon {
+    background-image: url('../images/edit.png'); 
+}
+.delete-icon {
+    background-image: url('../images/delete.png'); 
+}
+.cert_btn_main{
+    border: 1px solid #c3c4c7;
+    float: left;
+    width: 75%;
+    padding: 0px 0px 20px 20px;
+}
+#followup-email-modal,#change-county-modal{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    z-index:10000;
+    background:#fff;
+    border:1px solid #ccc;
+    max-width:600px;
+    width:90%;
+    max-height:90%;
+    overflow:auto;
+    padding:30px;
+    box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+#close-followup-email,#close-change-county{
+    position:absolute;top:10px;right:10px;border:none;padding:5px 10px;cursor:pointer;
+}
+#modal-overlay{
+    display:none;position:fixed;top:0;left:0;width:100%;height:100%;z-index:9999;background:rgba(0,0,0,0.5);
+}
+/* Label styling */
+#change-county-content label {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #333;
+    width: fit-content;
+    display: inline;
+}
+
+/* Select styling */
+#change-county-content select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#change-county-content select:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 3px rgba(0,115,170,0.5);
+    outline: none;
+}
+/* Single button */
+#change-county-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #0073aa;
+    transition: background 0.2s;
+    margin-top: 10px;
+}
+#change-county-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.checkbox-wrapper {
+    margin-top: 10px;
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+
+
+#change-county-btn:hover {
+    background-color: #005f8d;
+}
+#followup-email-content pre,#change-county-content pre{
+    background: #f8f8f8; padding: 10px; border: 1px solid #ddd;
+}
+.button.add_btn {
+    vertical-align: middle;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+

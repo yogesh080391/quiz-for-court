@@ -1,0 +1,592 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Demos el primer paso hacia una vida más inteligente y honesta!</p><p>Cada decisión que tomamos refleja quiénes somos, y algunas tienen consecuencias más graves que otras. Esta Clase contra el Robo te guiará para que tomes decisiones mejores y más legales que protejan no solo tu futuro, sino también la confianza de quienes te rodean.</p><p>En este curso, explorarás las causas profundas del robo, comprenderás las consecuencias personales y legales, y aprenderás a reemplazar las acciones impulsivas con un comportamiento responsable. Te ayudaremos a reconocer el impacto de tus decisiones, a desarrollar autocontrol y a crear estrategias para manejar la tentación y el estrés.</p><p>Este cuestionario es más que una prueba: es una oportunidad para reflexionar, crecer y asumir la responsabilidad de tus actos. Al participar con honestidad e intención, ya estás avanzando hacia una vida más responsable, respetuosa y empoderada.</p><p>Comencemos y comprométete con un futuro guiado por la integridad y las decisiones positivas.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender las consecuencias del robo",
+    "description": "<p>A veces, el robo puede parecer un delito menor o sin víctimas, pero sus consecuencias son graves y de gran alcance. Al robar, no solo se infringe la ley, sino que también se daña la reputación, las relaciones y las oportunidades. El sistema de justicia penal considera el robo un delito grave, y las penas pueden ir desde multas y servicio comunitario hasta prisión y antecedentes penales permanentes.</p><p>Más allá de las consecuencias legales, el robo afecta la vida personal y profesional. Los empleadores suelen realizar verificaciones de antecedentes, y una acusación por robo puede limitar las perspectivas laborales. La confianza, una vez rota, es difícil de recuperar, y esto se aplica a la familia, los amigos y la sociedad en general. Al comprender el alcance total de las consecuencias, las personas pueden ser más conscientes del verdadero costo del robo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia a largo plazo de una condena por robo?",
+        "answers": [
+          {
+            "answer": "Asesoría legal gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocimiento comunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oportunidades laborales limitadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor estatus social",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los antecedentes penales por robo pueden dificultar la obtención de empleo debido a la falta de confianza de los empleadores."
+      },
+      {
+        "question": "¿Cómo afecta el robo a las relaciones personales?",
+        "answers": [
+          {
+            "answer": "Las fortalece",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede destruir la confianza y causar tensión",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Robar rompe la confianza entre las personas y puede dañar las relaciones con amigos y familiares."
+      },
+      {
+        "question": "¿Qué tipo de sanciones legales puede acarrear un robo?",
+        "answers": [
+          {
+            "answer": "Premios y reconocimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cárcel y multas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una carta de agradecimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicios comunitarios gratuitos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo es un delito penal y puede acarrear graves sanciones, incluyendo cárcel y multas."
+      },
+      {
+        "question": "¿Por qué una acusación por robo podría afectar las oportunidades futuras?",
+        "answers": [
+          {
+            "answer": "Porque mejora tu currículum",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque demuestra un fuerte liderazgo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque crea un historial de deshonestidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque te granjea elogios de la comunidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los empleadores y otras personas pueden considerar un historial de robo como una señal de que una persona no es de fiar."
+      },
+      {
+        "question": "¿Cómo ve la sociedad generalmente el robo?",
+        "answers": [
+          {
+            "answer": "Como una solución ingeniosa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como un comportamiento aceptable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como un delito grave",
+            "isCorrect": true
+          },
+          {
+            "answer": "Como una decisión personal sin consecuencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El robo se considera un delito grave por la sociedad y se castiga como tal para mantener el orden y la confianza."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer los desencadenantes y las tentaciones",
+    "description": "<p>Comprender qué desencadena el impulso de robar es un paso fundamental para prevenir el robo. Los desencadenantes pueden ser emocionales (como el estrés, la ira o la tristeza), situacionales (como las dificultades económicas o la presión social) o psicológicos (como la búsqueda de emociones fuertes o los problemas de control de los impulsos). Reconocer estos factores desencadenantes permite a las personas desarrollar estrategias de afrontamiento más saludables.</p><p>La tentación puede ser abrumadora, especialmente cuando se tiene fácil acceso a los objetos o se cree que \"nadie se dará cuenta\". Sin embargo, todo acto de hurto conlleva un riesgo y una consecuencia. La clave para evitar el hurto es la autoconciencia: ser consciente de las situaciones que provocan la tentación y tener un plan para alejarse o redirigir los pensamientos. Con las estrategias y el apoyo adecuados, es posible resistir la tentación y construir una vida honesta.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un factor emocional común que desencadena el hurto?",
+        "answers": [
+          {
+            "answer": "Alegría",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Motivación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Entusiasmo por la escuela",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El estrés emocional puede llevar a las personas a tomar malas decisiones, incluido el hurto."
+      },
+      {
+        "question": "¿Cómo puede influir la presión de grupo en el hurto?",
+        "answers": [
+          {
+            "answer": "Puede prevenirlo por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la honestidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede impulsar a las personas a robar para encajar",
+            "isCorrect": true
+          },
+          {
+            "answer": "No hace ninguna diferencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo puede influir en alguien para que robe incluso cuando sabe que está mal."
+      },
+      {
+        "question": "¿Por qué es importante la autoconciencia para evitar el robo?",
+        "answers": [
+          {
+            "answer": "Aumenta la tentación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a identificar situaciones de riesgo y factores desencadenantes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta las decisiones impulsivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a ocultar la conducta de robo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser autoconsciente ayuda a las personas a reconocer cuándo están en riesgo de robar y a tomar medidas para evitarlo."
+      },
+      {
+        "question": "¿Cuál es una forma de resistir la tentación?",
+        "answers": [
+          {
+            "answer": "Evitar pensar en las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener un plan y una red de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Crear una estrategia y contar con el apoyo de otras personas puede ayudar a evitar el robo."
+      },
+      {
+        "question": "¿Qué tipo de situación podría incitar a alguien a robar?",
+        "answers": [
+          {
+            "answer": "Obtener un ascenso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recibir elogios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Unas vacaciones tranquilas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dificultades económicas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las dificultades económicas pueden generar desesperación y aumentar la probabilidad de que una persona robe."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Desarrollando el autocontrol y la responsabilidad",
+    "description": "<p>El autocontrol es la capacidad de gestionar las emociones, los pensamientos y las conductas ante las tentaciones y los impulsos. Es una habilidad que se puede desarrollar con práctica, paciencia e intención. Las personas con un fuerte autocontrol pueden detenerse, reflexionar y elegir conductas acordes con sus valores, incluso cuando resulta difícil.</p><p>La responsabilidad va de la mano del autocontrol. Ser responsable significa aceptar la responsabilidad de las propias acciones y sus consecuencias. Se trata de reconocer los errores, enmendarlos y esforzarse por mejorar. Aprender a asumir la responsabilidad ayuda a construir confianza e integridad. Juntos, el autocontrol y la responsabilidad son herramientas clave para prevenir el robo y vivir una vida más honesta.</p>",
+    "questions": [
+      {
+        "question": "¿En qué ayuda a las personas el autocontrol?",
+        "answers": [
+          {
+            "answer": "Actuar por impulso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar la responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resistir la tentación y tomar decisiones meditadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar sus valores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El autocontrol permite pensar antes de actuar, especialmente ante la tentación."
+      },
+      {
+        "question": "¿Por qué es importante la rendición de cuentas?",
+        "answers": [
+          {
+            "answer": "Ayuda a evitar las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Significa culpar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite actuar sin pensar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera confianza al asumir la responsabilidad de los actos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Asumir la responsabilidad de los actos demuestra madurez y genera confianza en los demás."
+      },
+      {
+        "question": "¿Cómo se puede fortalecer el autocontrol?",
+        "answers": [
+          {
+            "answer": "Ignorando los impulsos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicando la atención plena y planificando con anticipación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cediendo a la tentación ocasionalmente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitando las metas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La atención plena y la planificación ayudan a prepararse para los desafíos y a tomar mejores decisiones."
+      },
+      {
+        "question": "¿Cuál es una señal de responsabilidad?",
+        "answers": [
+          {
+            "answer": "Poner excusas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negar los errores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Admitir los errores y corregirlos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar conversaciones difíciles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La responsabilidad implica reconocer los errores y tomar medidas para mejorar."
+      },
+      {
+        "question": "¿Cómo se relaciona el autocontrol con la prevención del robo?",
+        "answers": [
+          {
+            "answer": "Ayuda a evitar conductas de riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta el robo moderado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Facilita el robo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la percepción",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El autocontrol nos ayuda a pensar antes de actuar, reduciendo la probabilidad de robar."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Explorando los valores y la ética",
+    "description": "<p>Nuestros valores y nuestra ética moldean las decisiones que tomamos a diario. Los valores son los principios que más nos importan, como la honestidad, el respeto, la justicia y la responsabilidad. La ética se refiere a las normas de lo correcto e incorrecto que guían nuestro comportamiento. Cuando actuamos de acuerdo con nuestros valores y convicciones éticas, nos sentimos orgullosos, respetados y dignos de confianza.</p><p>El robo viola la ética personal y social. Implica una falta de respeto hacia la propiedad ajena y una ruptura de la confianza. Comprender tus propios valores te ayuda a tomar mejores decisiones y a sentirte seguro de hacer lo correcto. En momentos difíciles, recurrir a tus valores fundamentales puede ser una guía que te aleje de conductas dañinas y te acerque a la integridad.</p>",
+    "questions": [
+      {
+        "question": "¿Qué son los valores?",
+        "answers": [
+          {
+            "answer": "Normas del gobierno",
+            "isCorrect": false
+          },
+          {
+            "answer": "Principios que guían lo que es importante para nosotros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Metas temporales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensamientos aleatorios",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los valores son creencias personales sobre lo que más importa en la vida."
+      },
+      {
+        "question": "¿Qué significa actuar éticamente?",
+        "answers": [
+          {
+            "answer": "Hacer lo que quieras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones que se alineen con el bien y el mal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Copiar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El comportamiento ético implica hacer lo que es moralmente correcto."
+      },
+      {
+        "question": "¿Cómo entra en conflicto el robo con los valores comunes?",
+        "answers": [
+          {
+            "answer": "Promueve el respeto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoya la justicia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enseña honestidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rompe la confianza y falta el respeto a los demás",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Robar va en contra de valores como el respeto, la justicia y la honestidad."
+      },
+      {
+        "question": "¿Por qué es importante conocer tus valores?",
+        "answers": [
+          {
+            "answer": "Para poder ignorarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para encajar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para guiar las decisiones y construir integridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para poner excusas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer tus valores te ayuda a tomar decisiones de las que puedes estar orgulloso."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de comportamiento ético?",
+        "answers": [
+          {
+            "answer": "Mentir para obtener ventaja",
+            "isCorrect": false
+          },
+          {
+            "answer": "Devolver una cartera perdida",
+            "isCorrect": true
+          },
+          {
+            "answer": "Atribuirse el mérito del trabajo de otra persona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Robar por enojo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El comportamiento ético implica honestidad y hacer lo correcto, incluso cuando nadie nos observa."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Creando un futuro mejor",
+    "description": "<p>El cambio siempre es posible. Elegir vivir con honestidad, asumir la responsabilidad y tomar mejores decisiones hoy puede conducir a un mañana más brillante y exitoso. Todos cometemos errores, pero el crecimiento proviene de aprender de ellos. Al reflexionar sobre las acciones pasadas y comprometerse con el cambio, las personas pueden construir nuevos hábitos que fomenten una vida libre de delitos.</p><p>Construir un futuro mejor significa establecer metas, mantener el enfoque y rodearse de personas que apoyen el cambio positivo. También significa seguir aprendiendo y creciendo, sin importar el pasado. Cada decisión honesta que tomas cuenta, moldeando tu identidad y abriendo puertas a oportunidades que antes creías inalcanzables.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una manera de construir un futuro mejor después de cometer un error?",
+        "answers": [
+          {
+            "answer": "Negarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprender de él y hacer cambios positivos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Repetir el error",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El crecimiento proviene de reconocer las acciones pasadas y aprender de ellas."
+      },
+      {
+        "question": "¿Por qué es importante establecer metas para el futuro?",
+        "answers": [
+          {
+            "answer": "Te ayuda a concentrarte y a mantenerte motivado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Crea presión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace la vida más difícil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la pereza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas dan dirección y te ayudan a trabajar para lograr una vida mejor."
+      },
+      {
+        "question": "¿Cómo ayudan las influencias positivas en el cambio?",
+        "answers": [
+          {
+            "answer": "Dificultan la mejora",
+            "isCorrect": false
+          },
+          {
+            "answer": "Juzgan los errores del pasado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecen ánimo y apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te impulsan a robar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Rodearte de personas que te apoyan te ayuda a mantenerte en el camino correcto."
+      },
+      {
+        "question": "¿Qué significa comprometerse con el cambio?",
+        "answers": [
+          {
+            "answer": "Pensarlo sin actuar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rendirse cuando es difícil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar a que otros cambien primero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar medidas consistentes y honestas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El cambio real se produce a través del esfuerzo diario y la honestidad."
+      },
+      {
+        "question": "¿Por qué nunca es demasiado tarde para cambiar?",
+        "answers": [
+          {
+            "answer": "Porque el cambio es imposible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque a nadie le importa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque todos tenemos la capacidad de crecer",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque tu pasado te define",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Sin importar tu pasado, siempre puedes elegir crecer y crear un futuro mejor."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este curso contra el robo, esperamos que la experiencia haya ido más allá de la simple información: que haya fomentado la reflexión, generado conciencia y fortalecido su sentido de responsabilidad. Comprender el impacto del robo trasciende las consecuencias legales; se trata de confianza, integridad y el tipo de vida que desean construir para ustedes y quienes los rodean.</p><p>A lo largo de este curso, hemos explorado las razones por las que las personas roban, las repercusiones del robo en individuos y comunidades, y las herramientas necesarias para tomar mejores decisiones en el futuro. Estas lecciones se basan en la vida real y tienen como objetivo ayudarlos a detenerse, reflexionar críticamente y elegir un camino que los lleve al respeto y la autoestima.</p><p>Cada decisión es un punto de inflexión: una oportunidad para reescribir su historia, actuar con honestidad y ganarse la confianza de los demás y la suya propia. Cambiar de rumbo requiere fortaleza, y ustedes han demostrado esa fortaleza al estar aquí y participar en este proceso.</p><p>Gracias por ser parte de este camino. Que las enseñanzas que han adquirido los guíen hacia un futuro definido por la responsabilidad, la integridad y el cambio positivo. Tu pasado no define tu futuro; tus decisiones sí. Sigue eligiendo crecer. Sigue eligiendo mejorar. ¡Tú puedes!</p>",
+    "questions": []
+  }
+]

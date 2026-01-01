@@ -1,0 +1,940 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Bienvenido/a al cuestionario del Programa de Concientización sobre la Marihuana y el THC! Tu camino hacia decisiones informadas comienza aquí.</p><p>En el mundo actual, donde los productos de cannabis son cada vez más accesibles, comprender la información sobre la marihuana y el THC es más importante que nunca. Este programa de concientización está diseñado para brindarte el conocimiento necesario para que puedas tomar decisiones seguras, inteligentes y saludables en lo que respecta al consumo de sustancias.</p><p>A través de este cuestionario, exploraremos los efectos del THC en el cerebro y el cuerpo, aclararemos mitos comunes y destacaremos las implicaciones legales, emocionales y sociales del consumo de marihuana. También te guiaremos a través de situaciones de la vida real para ayudarte a pensar críticamente, reconocer riesgos y fortalecer tus habilidades para la toma de decisiones.</p><p>Ya sea que estés aquí para tu crecimiento personal, para apoyar a alguien más o para comprender mejor el impacto de la marihuana, tu participación marca la diferencia. Participa activamente, reflexiona con honestidad y da tu primer paso hacia un estilo de vida más saludable e informado.</p><p>¡Comencemos! Tu camino hacia la concientización empieza ahora.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Entendiendo el THC y sus efectos en el cerebro y el cuerpo",
+    "description": "<p>El tetrahidrocannabinol (THC) es el principal compuesto psicoactivo de la marihuana, responsable de la sensación de euforia. Una vez consumido, el THC interactúa con el sistema endocannabinoide del cuerpo, afectando particularmente las áreas del cerebro relacionadas con la memoria, la concentración, la coordinación y el placer. Si bien muchas personas usan marihuana con fines recreativos o medicinales, es importante comprender que el THC puede alterar la función cerebral, especialmente en adolescentes y adultos jóvenes cuyos cerebros aún se están desarrollando.</p><p>Los efectos a corto plazo del THC incluyen deterioro de la memoria a corto plazo, alteración del juicio, disminución del tiempo de reacción y percepción distorsionada. El uso prolongado o frecuente puede provocar cambios en la estructura cerebral, disminución de la capacidad cognitiva y dependencia psicológica. El THC también puede aumentar el riesgo de problemas de salud mental como ansiedad, depresión o psicosis en personas vulnerables. Si bien no todas las personas experimentan efectos graves, estar informado permite un uso responsable o la abstinencia. La educación y la concientización son cruciales para tomar decisiones seguras y saludables.</p>",
+    "questions": [
+      {
+        "question": "¿Con qué sistema del cuerpo interactúa principalmente el THC?",
+        "answers": [
+          {
+            "answer": "Sistema endocannabinoide",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sistema endocrino",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema respiratorio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema inmunitario",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El THC afecta al sistema endocannabinoide del cuerpo, que regula el estado de ánimo, la memoria, el apetito y el dolor."
+      },
+      {
+        "question": "¿Cuál es un efecto común a corto plazo del consumo de THC?",
+        "answers": [
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor coordinación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Juicio alterado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor motivación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El THC puede afectar la toma de decisiones y el juicio, dificultando la evaluación clara de las situaciones."
+      },
+      {
+        "question": "¿Qué grupo de edad es más vulnerable a los efectos cognitivos a largo plazo del THC?",
+        "answers": [
+          {
+            "answer": "Adultos mayores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Niños pequeños",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adultos de mediana edad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adolescentes y adultos jóvenes",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Dado que sus cerebros aún se están desarrollando, los adolescentes y adultos jóvenes son más susceptibles a los efectos a largo plazo del THC."
+      },
+      {
+        "question": "¿A qué problemas de salud mental puede contribuir el consumo prolongado de THC en personas vulnerables?",
+        "answers": [
+          {
+            "answer": "Resfriado común",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad y depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Diabetes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El THC se ha relacionado con un mayor riesgo de ansiedad, depresión e incluso psicosis en algunos consumidores."
+      },
+      {
+        "question": "¿Por qué es importante la educación sobre el THC para las personas?",
+        "answers": [
+          {
+            "answer": "Anima a todos a probarlo de forma segura.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite evitar todas las sustancias.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a tomar decisiones informadas y responsables.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Promueve la supresión emocional.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los riesgos y efectos del THC permite decidir de forma responsable sobre su consumo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Implicaciones legales y sociales del consumo de marihuana",
+    "description": "<p>Si bien las leyes sobre la marihuana están cambiando en muchas partes del mundo, su estatus legal aún puede variar significativamente entre regiones, estados y países. En algunas zonas, el uso recreativo es completamente legal; en otras, sigue estando estrictamente prohibido. Incluso en lugares donde es legal, a menudo existen restricciones de edad, límites de posesión y uso en público. Desconocer estas leyes puede acarrear graves consecuencias legales, como multas, arresto o antecedentes penales.</p><p>Más allá de la legalidad, el consumo de marihuana también puede tener consecuencias sociales. El consumo frecuente o irresponsable puede afectar las relaciones, el rendimiento académico o las oportunidades laborales. Algunos empleadores tienen políticas estrictas de tolerancia cero ante las drogas, y un resultado positivo en una prueba de drogas —incluso si la marihuana es legal en su estado— puede conllevar el despido. Además, el estigma social que rodea el consumo de marihuana puede afectar la percepción que los demás tienen de usted, incluidos amigos, familiares o posibles empleadores. Comprender las implicaciones más amplias es fundamental para tomar decisiones informadas y responsables.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una razón por la que alguien podría enfrentar consecuencias legales por el consumo de marihuana, incluso si es legal en su estado?",
+        "answers": [
+          {
+            "answer": "Es mayor de edad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consume marihuana solo en casa.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desconoce las restricciones específicas.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Habla sobre marihuana en línea.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Incluso en zonas donde es legal, existen leyes sobre edad, lugar y cantidad; infringirlas puede tener consecuencias legales."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una consecuencia social común del consumo de marihuana?",
+        "answers": [
+          {
+            "answer": "Recibir una multa por exceso de velocidad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Perder el acceso al transporte público.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que se le niegue el derecho al voto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Relaciones personales tensas.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El consumo de marihuana puede afectar la percepción que se tiene de las personas y causar tensión en las relaciones con familiares, amigos o compañeros de trabajo."
+      },
+      {
+        "question": "¿Por qué el consumo de marihuana puede afectar el empleo incluso en estados donde es legal?",
+        "answers": [
+          {
+            "answer": "Porque los empleadores no pueden rastrear el consumo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque algunos lugares de trabajo aplican políticas de tolerancia cero con las drogas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque la marihuana aumenta la productividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque todas las empresas promueven el consumo de marihuana",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los empleadores pueden tener políticas de tolerancia cero, y el consumo legal de marihuana aún puede resultar en pruebas de drogas positivas y la pérdida del empleo."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones describe mejor la situación legal actual con respecto a la marihuana en muchos lugares?",
+        "answers": [
+          {
+            "answer": "Es completamente legal en todo el mundo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es completamente ilegal en todas partes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las leyes varían según la región y conllevan restricciones específicas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo es legal para menores bajo supervisión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes sobre la marihuana no son universales y difieren entre países, estados e incluso ciudades."
+      },
+      {
+        "question": "¿A qué se refiere el “estigma social” en torno al consumo de marihuana?",
+        "answers": [
+          {
+            "answer": "Una advertencia gubernamental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un efecto científico en la salud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prejuicios o prejuicios sociales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beneficios legales del consumo de marihuana",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El estigma social se refiere a las actitudes o estereotipos negativos que pueden influir en cómo se trata o se percibe a los consumidores de marihuana."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Riesgos de Adicción y Dependencia de la Marihuana",
+    "description": "<p>Muchas personas creen que la marihuana no es adictiva, pero las investigaciones demuestran lo contrario. Si bien la marihuana puede no causar síntomas de abstinencia física tan intensos como otras sustancias, puede generar dependencia psicológica y un trastorno conocido como Trastorno por Consumo de Cannabis (TCC). Este trastorno afecta la capacidad de una persona para dejar de consumir marihuana, incluso cuando comienza a interferir con su vida diaria, sus responsabilidades o su salud mental.</p><p>El riesgo de adicción aumenta con el consumo frecuente y prolongado, y con una edad temprana de inicio. Las personas pueden desarrollar tolerancia, necesitando mayores cantidades para lograr los mismos efectos. También pueden experimentar síntomas de abstinencia como irritabilidad, insomnio, antojos o ansiedad al intentar dejar de consumir. Con el tiempo, la dependencia de la marihuana puede provocar falta de motivación, deterioro cognitivo y dificultades en el trabajo, los estudios o las relaciones. Reconocer las señales de dependencia y buscar apoyo a tiempo es fundamental para la recuperación y el bienestar general.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es el Trastorno por Consumo de Cannabis (TCC)?",
+        "answers": [
+          {
+            "answer": "Una regulación gubernamental sobre los productos de cannabis",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una reacción alérgica leve a la marihuana",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una condición en la que una persona desarrolla dependencia al consumo de marihuana",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una enfermedad rara que afecta solo a las personas mayores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El trastorno por consumo de cannabis (TCC) es una condición médica en la que el consumo de marihuana se vuelve compulsivo y comienza a afectar negativamente la vida diaria."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un síntoma psicológico de abstinencia de la dependencia a la marihuana?",
+        "answers": [
+          {
+            "answer": "Estornudos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irritabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sarpullido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Náuseas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los síntomas psicológicos comunes de la abstinencia incluyen irritabilidad, inquietud y ansiedad."
+      },
+      {
+        "question": "¿Qué factor aumenta el riesgo de adicción a la marihuana?",
+        "answers": [
+          {
+            "answer": "Consumir ocasionalmente alimentos con infusión de marihuana",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comenzar a consumirla a una edad temprana",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usarla una vez con fines médicos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar de marihuana con amigos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comenzar a consumir marihuana a una edad temprana puede aumentar la probabilidad de desarrollar dependencia más adelante."
+      },
+      {
+        "question": "¿Qué significa desarrollar tolerancia a la marihuana?",
+        "answers": [
+          {
+            "answer": "Tener una fuerte reacción alérgica",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollar inmunidad a los efectos secundarios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesitar más marihuana para sentir los mismos efectos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar la marihuana por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La tolerancia se produce cuando el cuerpo se adapta a la sustancia, requiriendo dosis mayores para obtener el mismo efecto."
+      },
+      {
+        "question": "¿Por qué es importante reconocer los signos de dependencia a la marihuana a tiempo?",
+        "answers": [
+          {
+            "answer": "Para encontrar nuevas formas de consumir marihuana",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aumentar la aceptación social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aprender a cultivar cannabis en casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para buscar ayuda y prevenir daños mayores",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El reconocimiento temprano permite a las personas buscar apoyo y evitar consecuencias negativas a largo plazo para su salud y su vida."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Estrategias de afrontamiento y construcción de un estilo de vida libre de drogas",
+    "description": "<p>Elegir un estilo de vida libre de drogas, especialmente en un mundo donde la presión social, el estrés y los medios de comunicación pueden normalizar el consumo de sustancias, requiere tanto intención como resiliencia. Uno de los factores clave para mantener la sobriedad o evitar el consumo de marihuana es desarrollar estrategias de afrontamiento saludables para manejar los desafíos, las emociones y los factores desencadenantes de la vida sin depender de las sustancias.</p><p>Las estrategias de afrontamiento efectivas pueden incluir actividad física regular, pasatiempos creativos, técnicas de respiración profunda, escribir un diario, establecer metas, administrar el tiempo y hablar con un amigo o mentor de confianza. Desarrollar redes de apoyo social sólidas y rutinas positivas puede reducir considerablemente el deseo o la \"necesidad\" de usar marihuana como vía de escape. Las personas que se enfocan en el desarrollo personal, las metas personales y los hábitos saludables suelen reportar un mayor sentido de propósito y equilibrio emocional.</p><p>Mantenerse libre de drogas no significa evitar la diversión o las relaciones sociales; significa encontrar maneras significativas y sostenibles de prosperar sin dependencias dañinas. Con las herramientas y la mentalidad adecuadas, cualquiera puede construir una vida basada en la confianza, el autocuidado y la toma de decisiones lúcida.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una razón clave por la que las personas recurren a la marihuana u otras sustancias?",
+        "answers": [
+          {
+            "answer": "Para mejorar la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para afrontar el estrés o las emociones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para fortalecer el sistema inmunológico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aumentar la inteligencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas personas usan marihuana para lidiar con sentimientos difíciles o desafíos de la vida, por lo que contar con estrategias de afrontamiento saludables es esencial."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones se considera una estrategia de afrontamiento saludable?",
+        "answers": [
+          {
+            "answer": "Aislarse de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escribir un diario y reflexionar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Saltarse comidas para distraerse",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Escribir un diario ayuda a procesar las emociones y es una herramienta positiva para el autoconocimiento y el manejo del estrés."
+      },
+      {
+        "question": "¿Qué puede ayudar a reducir el deseo de usar marihuana como una forma de evasión?",
+        "answers": [
+          {
+            "answer": "Pasar mucho tiempo frente a la pantalla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crear redes de apoyo y rutinas sólidas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compararse con los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar todas las responsabilidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un entorno de apoyo y una estructura saludable ayudan a las personas a sentirse más en control y menos propensas a depender de sustancias."
+      },
+      {
+        "question": "¿Por qué establecer metas es una herramienta eficaz en un estilo de vida libre de drogas?",
+        "answers": [
+          {
+            "answer": "Aumenta la ansiedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera expectativas poco realistas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Distrae de las responsabilidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporciona motivación y propósito",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Tener metas claras fomenta la concentración y la autodisciplina, lo que favorece una toma de decisiones más saludable."
+      },
+      {
+        "question": "¿Qué significa vivir un estilo de vida libre de drogas?",
+        "answers": [
+          {
+            "answer": "Vivir en aislamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Encontrar diversión y plenitud a través de hábitos saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "No salir nunca con amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar toda actividad social",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un estilo de vida libre de drogas incluye alegría, equilibrio y experiencias significativas sin depender de sustancias."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comunicación efectiva para la recuperación y la resolución de conflictos",
+    "description": "<p>Una buena comunicación es fundamental para quienes se encuentran en proceso de recuperación o intentan mantenerse libres de drogas en entornos difíciles. Ya sea que hables con amigos, familiares o compañeros, poder expresar tus ideas, establecer límites y resolver conflictos con respeto puede ayudarte a evitar recaídas y a reforzar decisiones saludables.</p><p>La comunicación efectiva implica escuchar activamente, mantener la calma, usar frases con \"yo\" (como \"Me siento...\" en lugar de \"Siempre...\") y mostrar empatía. Estas habilidades ayudan a reducir malentendidos, disminuir la tensión y fomentar conversaciones constructivas. Para las personas en recuperación, es especialmente importante comunicarse abiertamente con terapeutas, grupos de apoyo y seres queridos para expresar sus necesidades, buscar ayuda y ser responsables de su proceso.</p><p>El conflicto es parte natural de la vida, pero la forma en que se maneja puede dañar o fortalecer las relaciones. Quienes cuentan con estrategias de comunicación sólidas están mejor preparados para manejar la presión, defender sus derechos y mantenerse enfocados en sus metas personales sin recurrir a sustancias como la marihuana como mecanismo de afrontamiento.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante la comunicación efectiva en la recuperación?",
+        "answers": [
+          {
+            "answer": "Ayuda a evitar las conversaciones por completo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promueve el silencio en lugar del diálogo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la culpabilización y la confrontación.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite que las personas busquen ayuda y expresen sus necesidades.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La comunicación abierta y respetuosa favorece el bienestar emocional y ayuda a las personas a mantenerse enfocadas en su recuperación."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de una técnica de comunicación efectiva?",
+        "answers": [
+          {
+            "answer": "Interrumpir para dejar clara tu postura.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar frases con \"yo\" para expresar sentimientos.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Alzar la voz para enfatizar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el contacto visual para mostrar desinterés.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las frases con \"yo\" ayudan a expresar sentimientos personales sin culpar a los demás, reducen la actitud defensiva y fomentan la comprensión."
+      },
+      {
+        "question": "¿Qué es la escucha activa?",
+        "answers": [
+          {
+            "answer": "Preparar el siguiente argumento mientras la otra persona habla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuchar mientras se realizan otras tareas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prestar total atención, mostrar empatía y responder con reflexión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Estar de acuerdo con todo lo que se dice",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La escucha activa fomenta la confianza y la comunicación clara, lo cual es fundamental para la recuperación y la resolución de conflictos."
+      },
+      {
+        "question": "¿Cómo puede la comunicación efectiva ayudar a resolver conflictos sin recurrir a sustancias?",
+        "answers": [
+          {
+            "answer": "Promoviendo la comprensión y la claridad emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumentando la tensión en las relaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitando la situación por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suprimiendo las opiniones personales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comunicación permite a las personas expresar y procesar las emociones de manera saludable, reduciendo la necesidad de mecanismos de afrontamiento poco saludables."
+      },
+      {
+        "question": "¿Qué se debe hacer si una conversación comienza a convertirse en una discusión?",
+        "answers": [
+          {
+            "answer": "Culpar a la otra persona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irse sin decir nada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener la calma, tomar un descanso y regresar cuando esté listo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Alzar la voz para ganar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hacer una pausa puede prevenir que la situación empeore y darles a ambas partes tiempo para tranquilizarse y reflexionar antes de continuar la conversación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Composición química del THC",
+    "description": "<p>El tetrahidrocannabinol, o THC, es el principal compuesto psicoactivo de la planta de cannabis. Es responsable del efecto psicoactivo que se experimenta al consumir marihuana. El THC actúa imitando sustancias químicas naturales del cerebro, en particular la anandamida, un neurotransmisor relacionado con la memoria, el pensamiento, el placer, la coordinación y la percepción del tiempo. El THC se une a los receptores cannabinoides, especialmente en el sistema endocannabinoide del cerebro, alterando la comunicación cerebral normal.</p><p>Químicamente, el THC es una molécula liposoluble, lo que significa que se almacena en el tejido adiposo del cuerpo y puede permanecer detectable durante semanas después de su consumo. Su fórmula química es C₂₁H₃₀O₂ y se presenta en diversas formas, como aceites, comestibles, tinturas y productos inhalables. La potencia del THC en el cannabis ha aumentado con los años debido al cultivo selectivo, lo que hace que las cepas modernas sean significativamente más potentes que las de décadas pasadas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el nombre completo del THC?",
+        "answers": [
+          {
+            "answer": "Hidrocarburo tetracannabinoide",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tetrahidrocannabinol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compuesto de tricloruro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tetrahidrocarbonato",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "THC significa tetrahidrocannabinol, el principal compuesto psicoactivo del cannabis."
+      },
+      {
+        "question": "¿Qué sistema corporal afecta principalmente el THC?",
+        "answers": [
+          {
+            "answer": "Sistema inmunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema circulatorio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema endocannabinoide",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sistema digestivo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El THC interactúa con los receptores cannabinoides del sistema endocannabinoide del cerebro."
+      },
+      {
+        "question": "¿Cómo se almacena el THC en el cuerpo?",
+        "answers": [
+          {
+            "answer": "Solo en el torrente sanguíneo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permanentemente en el hígado",
+            "isCorrect": false
+          },
+          {
+            "answer": "En proteínas hidrosolubles",
+            "isCorrect": false
+          },
+          {
+            "answer": "En el tejido adiposo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Al ser liposoluble, el THC se almacena en la grasa y puede detectarse en el cuerpo mucho tiempo después de su consumo."
+      },
+      {
+        "question": "¿Cuál es la fórmula química del THC?",
+        "answers": [
+          {
+            "answer": "C₁₀H₂₀O",
+            "isCorrect": false
+          },
+          {
+            "answer": "C₂₁H₃₀O₂",
+            "isCorrect": true
+          },
+          {
+            "answer": "C₂₅H₃₂N₂",
+            "isCorrect": false
+          },
+          {
+            "answer": "C₁₄H₁₈O₅",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La fórmula química correcta del THC es C₂₁H₃₀O₂."
+      },
+      {
+        "question": "¿Qué ha ocurrido con la potencia del THC en el cannabis a lo largo del tiempo?",
+        "answers": [
+          {
+            "answer": "Ha disminuido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se ha mantenido igual",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ha aumentado significativamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ha sido prohibido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los métodos de cultivo modernos han aumentado los niveles de THC en el cannabis en comparación con décadas anteriores."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos psicológicos del THC",
+    "description": "<p>El THC afecta al cerebro de diversas maneras, especialmente en áreas relacionadas con la memoria, el estado de ánimo, la percepción y la toma de decisiones. Su consumo puede provocar euforia, relajación y alteración de la percepción sensorial. Sin embargo, el THC también puede causar efectos psicológicos negativos, como ansiedad, paranoia, juicio alterado y pérdida de memoria a corto plazo. Estos efectos son más probables con dosis altas o un uso frecuente.</p><p>En adolescentes y adultos jóvenes, el cerebro aún está en desarrollo, lo que lo hace más vulnerable a la influencia del THC. El uso prolongado puede contribuir a problemas de motivación, deterioro cognitivo e incluso síntomas de psicosis en personas susceptibles. Si bien algunas personas usan marihuana para automedicarse con problemas de salud mental, su uso sin supervisión profesional puede empeorar afecciones como la depresión o la ansiedad.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto positivo común a corto plazo del THC?",
+        "answers": [
+          {
+            "answer": "Fatiga extrema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Euforia o sensación de placer",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pérdida de memoria permanente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de las habilidades motoras",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El THC puede producir un estado de euforia temporal, incluyendo sensaciones de felicidad o euforia."
+      },
+      {
+        "question": "¿Qué grupo es más vulnerable a los efectos psicológicos a largo plazo del THC?",
+        "answers": [
+          {
+            "answer": "Niños menores de 5 años",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adultos mayores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Personas con lesiones físicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adolescentes y adultos jóvenes",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los jóvenes tienen cerebros en desarrollo, por lo que son más susceptibles al impacto del THC."
+      },
+      {
+        "question": "¿Cuál es un posible efecto psicológico negativo del THC?",
+        "answers": [
+          {
+            "answer": "Aumento de la presión arterial",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad o paranoia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumento de la inteligencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las dosis altas de THC pueden causar ansiedad, miedo o incluso paranoia en algunos usuarios."
+      },
+      {
+        "question": "¿Cómo afecta el THC a la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Agudiza la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la capacidad de resolución de problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta el juicio y el tiempo de reacción",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene efecto en la toma de decisiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El THC puede afectar negativamente el funcionamiento cognitivo, incluyendo el juicio y la toma de decisiones."
+      },
+      {
+        "question": "¿Qué afecciones de salud mental pueden empeorar con el THC?",
+        "answers": [
+          {
+            "answer": "Migraña y dolor de espalda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Depresión y ansiedad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo insomnio",
+            "isCorrect": false
+          },
+          {
+            "answer": "TDAH y dislexia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Si bien algunas personas usan marihuana para relajarse, el THC puede empeorar problemas de salud mental subyacentes si se usa de forma inadecuada."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Situación Legal de la Marihuana",
+    "description": "<p>La situación legal de la marihuana varía considerablemente entre países y regiones. En algunas partes del mundo, la marihuana está totalmente legalizada tanto para uso medicinal como recreativo, mientras que en otras permanece estrictamente prohibida. En Estados Unidos, por ejemplo, la marihuana es legal en muchos estados para fines medicinales y/o recreativos, pero aún se clasifica como una sustancia controlada de la Lista I según la ley federal.</p><p>Esta inconsistencia legal puede causar confusión y posibles problemas legales a los usuarios que viajan o cruzan las fronteras estatales. Además, suelen aplicarse restricciones de edad, límites de posesión y leyes de licencias. Los empleadores, las escuelas y las autoridades de vivienda también pueden tener sus propias políticas, independientemente de las leyes locales. Es importante comprender que la legalidad no necesariamente equivale a seguridad; que algo sea legal no significa que esté exento de riesgos o consecuencias.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la situación legal federal de la marihuana en Estados Unidos?",
+        "answers": [
+          {
+            "answer": "Sustancia controlada de la Lista I",
+            "isCorrect": true
+          },
+          {
+            "answer": "Totalmente legalizada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprobada para todas las edades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Completamente no regulada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Según la ley federal, la marihuana todavía se considera una droga de la Lista I, lo que significa que es ilegal y no se considera que tenga un uso médico aceptado."
+      },
+      {
+        "question": "En los estados donde es legal, ¿qué se suele requerir para usar marihuana legalmente con fines médicos?",
+        "answers": [
+          {
+            "answer": "Una receta de un amigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una tarjeta de marihuana medicinal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo una identificación oficial",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguna documentación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El uso legal de marihuana medicinal a menudo requiere una certificación estatal o la recomendación de un médico."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de cruzar las fronteras estatales con marihuana, incluso si ambos estados la han legalizado?",
+        "answers": [
+          {
+            "answer": "Seguridad garantizada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Protección federal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sanciones legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Muestras gratuitas de marihuana",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Transportar marihuana entre estados es ilegal según la ley federal, incluso entre estados donde su uso es legal."
+      },
+      {
+        "question": "¿Qué deben saber los consumidores sobre las leyes de la marihuana?",
+        "answers": [
+          {
+            "answer": "Son las mismas en todas partes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden variar según la ubicación y el contexto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se aplican solo a los cultivadores",
+            "isCorrect": false
+          },
+          {
+            "answer": "No afectan a los jóvenes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes sobre la marihuana no son uniformes y pueden variar de un lugar a otro, incluyendo las diferencias entre jurisdicciones estatales y federales."
+      },
+      {
+        "question": "¿La legalización de la marihuana significa que es completamente segura?",
+        "answers": [
+          {
+            "answer": "Sí, si se vende en tiendas",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, la legalidad no garantiza la seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo cuando se consume con alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, especialmente para los adolescentes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Incluso las sustancias legales pueden tener riesgos y consecuencias para la salud. Legal no siempre significa exento de riesgos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este Programa de Concientización sobre la Marihuana y el THC, esperamos que esta experiencia haya profundizado su comprensión no solo de la marihuana y el THC, sino también de las decisiones que toma y la vida que desea llevar. El conocimiento es poder, pero la concientización, la reflexión y la acción responsable transforman ese poder en un cambio duradero.</p><p>A lo largo de este programa, hemos explorado los riesgos, las realidades y las consecuencias del consumo de marihuana, destacando también la importancia de mecanismos de afrontamiento saludables, el conocimiento legal, las habilidades de comunicación y la responsabilidad personal. Estas reflexiones tienen como objetivo guiarle, no solo hoy, sino también en las decisiones que deberá tomar en el futuro.</p><p>Recuerde, elegir una vida libre de drogas no se trata de decir \"no\" una sola vez, sino de decir \"sí\" a su futuro, sus metas, sus relaciones y su bienestar. Y esa elección se vuelve más fácil con la práctica, el apoyo y la autoconciencia.</p><p>Gracias por dedicar su tiempo a usted mismo y a su futuro. Ha dado un paso significativo hacia el empoderamiento, la claridad y un camino más saludable. Mantente informado. Mantente fuerte. Y, lo más importante, sé fiel a la versión de ti mismo de la que te sientes orgulloso de ser.</p>",
+    "questions": []
+  }
+]

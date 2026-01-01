@@ -1,0 +1,2332 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comienza a tomar decisiones más inteligentes para un futuro brillante!</p><p>Como joven, las decisiones que tomes hoy pueden tener un gran impacto en tu futuro. Ya sea elegir a los amigos adecuados, manejar la presión de grupo, cumplir con tus responsabilidades escolares o afrontar desafíos, aprender a tomar decisiones inteligentes y reflexivas es una habilidad que te servirá para toda la vida.</p><p>Este curso de toma de decisiones para jóvenes está diseñado para guiarte a través de los fundamentos para tomar mejores decisiones. Aprenderás a pensar antes de actuar, a reconocer las consecuencias de tus acciones y a mantenerte fiel a tus valores, incluso cuando sea difícil.</p><p>A lo largo de este curso, exploraremos situaciones de la vida real, te enseñaremos estrategias comprobadas para manejar la presión y te ayudaremos a comprender cómo tus emociones, pensamientos y entorno pueden influir en tus decisiones. Mediante cuestionarios y reflexiones, desarrollarás la confianza y la claridad necesarias para tomar el control de tu vida, una decisión a la vez.</p><p>¿Estás listo para dar el primer paso para convertirte en una persona que toma decisiones de manera más responsable y con mayor autonomía? ¡Comencemos!</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Presión de grupo y pensamiento independiente",
+    "description": "<p>La presión de grupo es una fuerza poderosa, especialmente durante la adolescencia. Puede influir en las decisiones sobre amistades, estudios, comportamiento e incluso acciones riesgosas como el consumo de drogas o el vandalismo. Aprender a pensar de forma independiente y decir \"no\" con seguridad a las influencias negativas es clave para desarrollar sólidas habilidades de toma de decisiones.</p><p>Pensar de forma independiente no significa ignorar a los demás; significa ser capaz de escuchar, evaluar y tomar decisiones basadas en tus propios valores y razonamiento. Cuando reconoces la diferencia entre consejos constructivos y presión malsana, es más probable que te mantengas enfocado en tus metas y evites decisiones que puedan perjudicar tu futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Qué implica pensar de forma independiente?",
+        "answers": [
+          {
+            "answer": "Ignorar la opinión de todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones basadas en tus propios valores y razonamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Estar siempre de acuerdo con los amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negarse a escuchar a nadie",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Pensar de forma independiente significa considerar las opiniones, pero en última instancia, tomar decisiones basadas en los valores personales y una reflexión cuidadosa."
+      },
+      {
+        "question": "¿Cuál es uno de los riesgos de ceder a la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Ganar popularidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alcanzar metas personales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones que van en contra de tus valores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Construir relaciones sólidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo puede llevar a tomar decisiones que entran en conflicto con lo que realmente crees o deseas."
+      },
+      {
+        "question": "¿Cómo se puede resistir la presión negativa de grupo?",
+        "answers": [
+          {
+            "answer": "Siguiendo la corriente del grupo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardando silencio y esperando que desaparezca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislándose de todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicando cómo decir \"no\" y manteniendo la confianza",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Preparar y practicar respuestas ayuda a tener la confianza necesaria para decir \"no\" cuando sea necesario."
+      },
+      {
+        "question": "¿Por qué es importante reconocer la diferencia entre consejo y presión?",
+        "answers": [
+          {
+            "answer": "Para evitar pedir consejos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para seguir a la multitud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones que reflejen tus valores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para complacer a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer la diferencia ayuda a asegurar que tus decisiones se alineen con lo que te importa."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una señal de influencia positiva de los compañeros?",
+        "answers": [
+          {
+            "answer": "Que te reten a hacer algo peligroso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyo para probar nuevas actividades saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Incitación a hacer trampa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión para faltar a clase",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los compañeros positivos fomentan el crecimiento personal y la toma de buenas decisiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias y Responsabilidad",
+    "description": "<p>Cada decisión que tomamos tiene consecuencias. Algunas son inmediatas, mientras que otras se manifiestan más adelante. Comprender la relación entre las acciones y sus resultados es fundamental para tomar decisiones responsables. Ya sea meterse en problemas en la escuela, dañar relaciones o perder oportunidades futuras, las malas decisiones pueden tener efectos duraderos.</p><p>Asumir la responsabilidad significa hacerse cargo de las propias decisiones, tanto buenas como malas. Significa no culpar a los demás cuando las cosas salen mal y aprender de los errores para crecer como persona. Cuando te tomas el tiempo para reflexionar sobre las consecuencias antes de actuar, es más probable que tomes decisiones que te lleven a resultados positivos y a tu crecimiento personal.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa asumir la responsabilidad de tus acciones?",
+        "answers": [
+          {
+            "answer": "Culpar a los demás cuando las cosas salen mal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar los resultados de tus decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacerse cargo de las decisiones y aprender de los errores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar decisiones difíciles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La responsabilidad implica aceptar las consecuencias de tus acciones y aprender de ellas."
+      },
+      {
+        "question": "¿Por qué es importante considerar las consecuencias antes de tomar una decisión?",
+        "answers": [
+          {
+            "answer": "Para impresionar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para actuar con rapidez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar pensar demasiado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir resultados negativos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Pensar con anticipación ayuda a evitar arrepentimientos y facilita la toma de mejores decisiones."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de consecuencia inmediata?",
+        "answers": [
+          {
+            "answer": "Perder la confianza de tus padres con el tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspender un examen justo después de copiar",
+            "isCorrect": true
+          },
+          {
+            "answer": "No ingresar a la universidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Arruinar las perspectivas laborales futuras",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunas consecuencias ocurren de inmediato, como suspender un examen después de tomar una mala decisión."
+      },
+      {
+        "question": "¿Cuál es una consecuencia a largo plazo de las malas decisiones repetidas?",
+        "answers": [
+          {
+            "answer": "Más tiempo libre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Amistades más fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oportunidades limitadas en la vida",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor independencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las malas decisiones repetidas pueden cerrar las puertas al éxito y a las oportunidades futuras."
+      },
+      {
+        "question": "¿Cómo mejora la toma de decisiones el pensar en las consecuencias?",
+        "answers": [
+          {
+            "answer": "Te ralentiza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace la vida aburrida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a tomar decisiones más inteligentes y seguras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce la libertad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de las consecuencias ayuda a tomar decisiones mejores y más meditadas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Emociones y autocontrol en la toma de decisiones",
+    "description": "<p>Las emociones juegan un papel fundamental en cómo tomamos decisiones. La ira, la euforia, la tristeza o el miedo pueden nublar el juicio y provocar acciones impulsivas. Aprender a hacer una pausa y regular las emociones nos da el poder de tomar decisiones más claras e inteligentes. El autocontrol implica ser capaz de detenerse, pensar y actuar de acuerdo con nuestros valores, incluso cuando las emociones son intensas.</p><p>Al reconocer los desencadenantes emocionales y aprender técnicas de relajación —como la respiración profunda, hablar con alguien o alejarse del conflicto— podemos evitar tomar decisiones de las que nos arrepentiremos. La conciencia emocional es el primer paso hacia un mayor autocontrol y mejores resultados.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué las emociones intensas pueden llevar a malas decisiones?",
+        "answers": [
+          {
+            "answer": "Ayudan a actuar con rapidez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentan el pensamiento lógico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nublan el juicio y provocan acciones impulsivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejoran la concentración",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las emociones pueden anular el pensamiento lógico y dar lugar a malas decisiones."
+      },
+      {
+        "question": "¿Qué es el autocontrol?",
+        "answers": [
+          {
+            "answer": "Hacer lo que te apetece en el momento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Controlar el comportamiento de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar completamente tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Detenerse a pensar y actuar con responsabilidad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El autocontrol implica gestionar los impulsos para tomar mejores decisiones."
+      },
+      {
+        "question": "¿Cómo puedes gestionar las emociones intensas antes de tomar una decisión?",
+        "answers": [
+          {
+            "answer": "Gritar para liberar energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar una decisión rápida y seguir adelante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer una pausa y usar técnicas de relajación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardártelo todo para ti",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomarse un tiempo para calmarse ayuda a mejorar la toma de decisiones."
+      },
+      {
+        "question": "¿Cuál de estas es una estrategia de afrontamiento saludable?",
+        "answers": [
+          {
+            "answer": "Iniciar una discusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el problema por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar por impulso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar con una persona de confianza",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Compartir los sentimientos ayuda a pensar con mayor claridad y a tomar mejores decisiones."
+      },
+      {
+        "question": "¿Cuál es el primer paso para desarrollar la conciencia emocional?",
+        "answers": [
+          {
+            "answer": "Ignorar cómo te sientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros por tus emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocer lo que sientes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ocultar tus emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Identificar tus emociones es el primer paso para gestionarlas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Establecer metas y tomar decisiones positivas",
+    "description": "<p>Tener metas claras te ayuda a tomar decisiones a diario. Cuando sabes hacia dónde te diriges —ya sea tener un buen rendimiento escolar, desarrollar una habilidad o mantenerte alejado de los problemas—, resulta más fácil tomar decisiones que apoyen esas metas.</p><p>Tomar decisiones positivas significa considerar cómo tus acciones de hoy afectan tu futuro. Se trata de mantener la concentración, planificar y mantener el compromiso, incluso ante distracciones u obstáculos. Al practicar el establecimiento de metas, obtienes motivación y un sentido de dirección que te ayuda a mantenerte en un camino positivo.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo influyen las metas en tus decisiones diarias?",
+        "answers": [
+          {
+            "answer": "Te confunden",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te dan dirección y propósito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te complican la vida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limitan la libertad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas te ayudan a tomar decisiones y a mantenerte concentrado."
+      },
+      {
+        "question": "¿Cuál es un beneficio de establecer metas personales?",
+        "answers": [
+          {
+            "answer": "Más distracciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor presión social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Motivación para tomar mejores decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menos tiempo para uno mismo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas proporcionan una razón para mantenerse comprometido y enfocado."
+      },
+      {
+        "question": "¿Cuál de estas opciones es un ejemplo de una decisión positiva?",
+        "answers": [
+          {
+            "answer": "Faltar a clase",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estudiar para un examen",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mentirle a un amigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las responsabilidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones positivas apoyan tus metas y tu éxito."
+      },
+      {
+        "question": "¿Qué puede ayudarte a mantenerte enfocado en tus metas?",
+        "answers": [
+          {
+            "answer": "Rendirse cuando las cosas se ponen difíciles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar planificar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer un plan y revisar el progreso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confiar en la suerte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Planificar y revisar el progreso te ayuda a alcanzar tus metas."
+      },
+      {
+        "question": "¿Por qué es importante mantenerse enfocado en tus metas?",
+        "answers": [
+          {
+            "answer": "Para impresionar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar asumir responsabilidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones inteligentes que conduzcan al éxito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para seguir la corriente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener la concentración te ayuda a tomar decisiones que favorezcan tu futuro."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Resolución de Problemas y Solicitud de Ayuda",
+    "description": "<p>La vida nos presenta desafíos a todos. Tomar buenas decisiones implica la capacidad de resolver problemas y saber cuándo pedir ayuda. Resolver problemas significa dividir un desafío en pasos más pequeños, analizar las opciones y elegir la mejor solución. También significa estar abierto a aprender de los errores.</p><p>A veces, resolver un problema significa hablar con un adulto de confianza, un mentor o un consejero. Pedir ayuda es una fortaleza, no una debilidad. Demuestra madurez y responsabilidad. Saber a quién acudir y estar dispuesto a aceptar apoyo puede marcar una gran diferencia en la eficacia con la que afrontamos situaciones difíciles.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el primer paso para resolver un problema?",
+        "answers": [
+          {
+            "answer": "Reaccionar sin pensar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Identificar el problema claramente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a otra persona",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender el problema es el primer paso para resolverlo."
+      },
+      {
+        "question": "¿Por qué es importante pedir ayuda?",
+        "answers": [
+          {
+            "answer": "Demuestra debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te impide aprender",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra madurez y responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Retrasa el progreso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar apoyo te ayuda a crecer y a resolver problemas con mayor eficacia."
+      },
+      {
+        "question": "¿A quién puedes acudir para que te ayude con una decisión difícil?",
+        "answers": [
+          {
+            "answer": "Un desconocido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un adulto de confianza o un mentor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Alguien que te presiona",
+            "isCorrect": false
+          },
+          {
+            "answer": "A nadie",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adultos de confianza brindan orientación y apoyo."
+      },
+      {
+        "question": "¿Cuál es una buena manera de resolver un gran problema?",
+        "answers": [
+          {
+            "answer": "Ignorarlo hasta que desaparezca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dividirlo en pasos más pequeños y manejables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Entrar en pánico y actuar rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfadarse y culpar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Abordarlo paso a paso facilita su resolución."
+      },
+      {
+        "question": "¿A qué suele conducir la resolución eficaz de problemas?",
+        "answers": [
+          {
+            "answer": "Mejores resultados y aprendizaje",
+            "isCorrect": true
+          },
+          {
+            "answer": "Más problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Resolver problemas genera confianza y conduce a decisiones más acertadas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Leyes Juveniles: Derechos y Responsabilidades",
+    "description": "<p>Comprender tus derechos y responsabilidades legales como menor de edad es fundamental para tomar decisiones informadas. Las leyes juveniles están diseñadas para proteger a los jóvenes y, al mismo tiempo, responsabilizarlos por sus actos. Estas leyes abarcan aspectos como la privacidad durante los interrogatorios, el acceso a asesoría legal y la protección contra registros ilegales. Asimismo, se espera que los menores de edad cumplan las normas en la escuela, en casa y en la comunidad; y cuando se infringen, pueden existir consecuencias legales.</p><p>Conocer tus derechos no significa que tengas libertad para hacer lo que quieras; significa que comprendes los límites y las protecciones que existen para mantenerte a salvo y ayudarte a desarrollarte. Aprender sobre las leyes juveniles te ayuda a estar informado, a tomar mejores decisiones y a evitar problemas legales innecesarios.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un derecho legal que tienen los menores de edad al ser interrogados por la policía?",
+        "answers": [
+          {
+            "answer": "Deben responder todas las preguntas inmediatamente.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden exigir una recompensa.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tienen derecho a guardar silencio.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pueden irse cuando quieran.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los menores, al igual que los adultos, tienen derecho a guardar silencio para evitar la autoincriminación."
+      },
+      {
+        "question": "¿Por qué es importante que los menores comprendan sus responsabilidades legales?",
+        "answers": [
+          {
+            "answer": "Para que puedan infringir las normas con astucia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que puedan culpar a otros.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que puedan evitar las consecuencias fingiendo desconocimiento.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que puedan actuar con responsabilidad y evitar problemas legales.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Comprender sus responsabilidades ayuda a los menores a mantenerse dentro de los límites legales."
+      },
+      {
+        "question": "¿A qué tiene derecho un menor al ser detenido?",
+        "answers": [
+          {
+            "answer": "Una fiesta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un abogado o asesor legal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una llamada telefónica, solo si son educados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nada: son menores de edad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los menores tienen derecho a representación legal cuando son detenidos."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una responsabilidad de un menor?",
+        "answers": [
+          {
+            "answer": "Seguir las normas escolares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respetar la propiedad ajena",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obedecer la ley",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pagar impuestos de adulto",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los menores no suelen estar sujetos a las responsabilidades fiscales de los adultos, pero deben cumplir las leyes y normas."
+      },
+      {
+        "question": "¿Qué te ayuda a hacer comprender los derechos y responsabilidades de un menor?",
+        "answers": [
+          {
+            "answer": "Faltar a la escuela",
+            "isCorrect": false
+          },
+          {
+            "answer": "Salirse con la suya",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones informadas y responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desobedecer a la autoridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El conocimiento permite tomar mejores decisiones y asumir responsabilidades."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Relaciones sanas vs. relaciones tóxicas",
+    "description": "<p>Las relaciones desempeñan un papel fundamental en la vida de una persona joven. Ya sean con amigos, familiares o parejas, estos vínculos deben basarse en la confianza, el respeto, el apoyo y la honestidad. Una relación sana te ayuda a crecer, a sentirte seguro y a ser tú mismo.</p><p>Por otro lado, las relaciones tóxicas pueden implicar control, manipulación, deshonestidad e incluso abuso emocional o físico. Estas relaciones pueden disminuir tu autoestima, aumentar el estrés y llevarte a tomar malas decisiones. Reconocer la diferencia entre relaciones sanas y tóxicas es clave para proteger tu bienestar mental y emocional.</p><p>Establecer límites, comunicarse abiertamente y buscar ayuda de adultos de confianza son herramientas importantes para mantener relaciones sanas y evitar las dañinas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una característica clave de una relación sana?",
+        "answers": [
+          {
+            "answer": "Controlar las acciones de tu pareja",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respeto y confianza mutuos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los sentimientos del otro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener miedo de expresarte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las relaciones sanas se basan en el respeto mutuo, la comunicación abierta y la confianza."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una señal de una relación tóxica?",
+        "answers": [
+          {
+            "answer": "Fomentar las metas del otro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sentirse seguro y apoyado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crítica y manipulación constantes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conversaciones abiertas y honestas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las relaciones tóxicas a menudo implican menospreciar o intentar controlar a la otra persona."
+      },
+      {
+        "question": "¿Por qué es importante establecer límites en las relaciones?",
+        "answers": [
+          {
+            "answer": "Crea distancia y desconfianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a que ambas personas se sientan seguras y respetadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Significa que no te importa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita cualquier tipo de comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los límites garantizan que se respeten las necesidades y los límites de cada persona."
+      },
+      {
+        "question": "¿Qué debes hacer si te sientes atrapado/a en una relación tóxica?",
+        "answers": [
+          {
+            "answer": "Guardar silencio y esperar que mejore",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culparte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar ayuda de un adulto de confianza o un terapeuta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esforzarte más por hacer feliz a la otra persona",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar apoyo es un paso importante para protegerte y mejorar tu situación."
+      },
+      {
+        "question": "¿Cómo pueden las relaciones sanas afectar tu vida?",
+        "answers": [
+          {
+            "answer": "Mejoran la confianza y el bienestar emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conducen al aislamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumentan el estrés y la ansiedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Siempre implican discusiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las relaciones positivas favorecen el crecimiento personal, la felicidad y la salud mental."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel de los tribunales y las sentencias para menores",
+    "description": "<p>Cuando un menor comete un delito, el caso suele pasar por un sistema judicial especializado diseñado para jóvenes. Los tribunales de menores se centran tanto en la responsabilidad como en la rehabilitación, es decir, buscan corregir la conducta en lugar de solo castigarla. Los jueces pueden considerar los antecedentes del joven, su intención y su voluntad de mejorar al dictar sentencia.</p><p>Las sentencias para menores pueden incluir asesoramiento, servicio comunitario, libertad vigilada o internamiento en un centro de menores. A diferencia de los tribunales de adultos, el objetivo es brindar apoyo y estructura que ayuden a los jóvenes a aprender de sus errores y evitar problemas futuros. Comprender cómo funciona este sistema puede ayudar a los jóvenes a tomarse el proceso en serio y a esforzarse por un futuro mejor.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo principal del sistema judicial de menores?",
+        "answers": [
+          {
+            "answer": "Castigo máximo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Infundir miedo en los jóvenes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rehabilitación y responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Humillación pública",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales de menores se centran en ayudar a los jóvenes a cambiar y a aprender de sus acciones."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones podría formar parte de una sentencia para menores?",
+        "answers": [
+          {
+            "answer": "Vacaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicio comunitario o terapia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una recompensa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prisión indefinida",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las sentencias suelen incluir medidas de apoyo y correctivas para ayudar al menor a aprender."
+      },
+      {
+        "question": "¿Qué considera un juez al dictar sentencia contra un menor?",
+        "answers": [
+          {
+            "answer": "Sus seguidores en redes sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Su estilo de vestir",
+            "isCorrect": false
+          },
+          {
+            "answer": "​​Sus antecedentes y su disposición a mejorar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Su pasatiempo favorito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los jueces consideran el contexto personal y el esfuerzo del menor al tomar decisiones sobre la sentencia."
+      },
+      {
+        "question": "¿Por qué es importante que los menores se tomen en serio los procedimientos judiciales?",
+        "answers": [
+          {
+            "answer": "Para impresionar a los medios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque es entretenido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque las decisiones pueden afectar su futuro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para poder faltar a la escuela",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las resoluciones judiciales pueden tener efectos duraderos en la educación, la libertad y otros aspectos."
+      },
+      {
+        "question": "¿En qué se diferencia el sistema judicial de menores del sistema judicial de adultos?",
+        "answers": [
+          {
+            "answer": "Los menores siempre quedan en libertad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se centra más en la rehabilitación que en el castigo.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los adultos tienen más segundas oportunidades.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los menores reciben penas más severas.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales de menores tienen como objetivo ayudar a los jóvenes a aprender de sus errores y a madurar."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Ética en la toma de decisiones cotidianas",
+    "description": "<p>Cada día, los jóvenes toman decisiones que revelan su carácter: cómo tratan a los demás, cómo responden a las normas y cómo distinguen entre el bien y el mal. La ética en la toma de decisiones consiste en comprender qué es correcto, justo y respetuoso. Las decisiones éticas se basan no solo en las normas, sino también en valores como la honestidad, la empatía, la responsabilidad y el respeto.</p><p>Ser ético no significa ser perfecto; significa pensar antes de actuar, considerar cómo afectan tus acciones a los demás y elegir hacer lo correcto incluso cuando es difícil. Desarrollar el pensamiento ético te ayuda a construir relaciones más sólidas, ganarte la confianza y mantenerte en un camino positivo en la vida.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la toma de decisiones éticas?",
+        "answers": [
+          {
+            "answer": "Hacer siempre lo que quieren tus amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones basadas en valores y justicia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hacer lo que te hace sentir bien en el momento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Romper las reglas por diversión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones éticas implican reflexionar sobre lo que es correcto, justo y respetuoso."
+      },
+      {
+        "question": "¿Por qué es importante pensar éticamente antes de tomar una decisión?",
+        "answers": [
+          {
+            "answer": "Para evitar responsabilidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo para complacer a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para comprender las consecuencias y hacer lo correcto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ganar discusiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El pensamiento ético ayuda a guiar el comportamiento y a obtener mejores resultados."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de una acción ética?",
+        "answers": [
+          {
+            "answer": "Mentir para evitar problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudar a alguien necesitado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar algo sin pedir permiso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las reglas a propósito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El comportamiento ético incluye la honestidad, la empatía y la ayuda a los demás."
+      },
+      {
+        "question": "¿Qué valor está más relacionado con la toma de decisiones éticas?",
+        "answers": [
+          {
+            "answer": "Popularidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rapidez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Miedo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Actuar con responsabilidad es fundamental para tomar decisiones éticas."
+      },
+      {
+        "question": "¿Cómo puede la ética ayudar en la vida diaria?",
+        "answers": [
+          {
+            "answer": "Creando más discusiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Haciendo que la gente te tema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejorando la confianza y las relaciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayudando a infringir las reglas discretamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones éticas ayudan a construir respeto, confianza y buenas relaciones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprensión de los Programas de Libertad Condicional y Desvío",
+    "description": "<p>Los programas de libertad condicional y de desvío ofrecen a los jóvenes una segunda oportunidad para corregir su conducta sin ser internados en un centro de detención juvenil. La libertad condicional permite que un joven permanezca en la comunidad bajo supervisión, mientras que los programas de desvío lo orientan hacia la consejería, el servicio comunitario o la educación, en lugar de un proceso judicial formal.</p><p>Estos programas tienen como objetivo ayudar a los jóvenes a aprender de sus errores, desarrollar mejores hábitos y evitar una mayor implicación en el sistema judicial. El éxito en la libertad condicional o el desvío requiere compromiso, responsabilidad y cooperación con las normas y los mentores. Conocer el funcionamiento de estos programas puede motivar a los jóvenes a asumir la responsabilidad y mejorar activamente su futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo principal de los programas de desvío?",
+        "answers": [
+          {
+            "answer": "Castigar severamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dar a los jóvenes la oportunidad de cambiar sin un proceso judicial formal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Premiar la mala conducta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de desvío se centran en la educación y la rehabilitación, en lugar del castigo."
+      },
+      {
+        "question": "¿Qué implica generalmente la libertad condicional?",
+        "answers": [
+          {
+            "answer": "Ignorar la infracción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Supervisión y cumplimiento de condiciones específicas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Vivir libremente sin reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Libertad inmediata sin responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La libertad vigilada exige que los jóvenes sigan las directrices y se presenten ante los oficiales o mentores."
+      },
+      {
+        "question": "¿Por qué un tribunal podría asignar a un menor a libertad vigilada en lugar de a detención?",
+        "answers": [
+          {
+            "answer": "Para mantener las cárceles llenas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque es más caro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ayudar al joven a permanecer en la comunidad y cambiar su comportamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar trámites burocráticos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La libertad vigilada apoya la rehabilitación en el ámbito comunitario."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones podría incluirse en un programa de desvío?",
+        "answers": [
+          {
+            "answer": "No hacer nada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicio comunitario o asesoramiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Arresto domiciliario de por vida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Unirse a una pandilla",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de desvío incluyen acciones correctivas positivas como el servicio y la educación."
+      },
+      {
+        "question": "¿Cómo puede un menor tener éxito en libertad condicional?",
+        "answers": [
+          {
+            "answer": "Siguiendo las normas y demostrando responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Faltando a las citas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorando las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpando a otros",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El éxito en libertad condicional depende de la responsabilidad y la cooperación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Amistades sanas vs. tóxicas",
+    "description": "<p>Las amistades tienen un gran impacto en nuestras decisiones, comportamientos y emociones. Las amistades sanas son de apoyo, respetuosas y positivas; te animan a ser la mejor versión de ti mismo/a. Las amistades tóxicas, por otro lado, pueden implicar manipulación, presión de grupo o falta de respeto, lo que lleva a malas decisiones y daño emocional.</p><p>Reconocer la diferencia entre relaciones sanas y tóxicas te da el poder de establecer límites y elegir amigos que te impulsen, no que te desanimen. Saber quién apoya realmente tu crecimiento puede ayudarte a mantenerte en un camino alineado con tus metas y valores.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una señal de una amistad sana?",
+        "answers": [
+          {
+            "answer": "Presión de grupo para romper las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ánimo y respeto mutuo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Crítica constante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar tus sentimientos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una amistad sana se basa en el apoyo, la confianza y la igualdad."
+      },
+      {
+        "question": "¿Qué comportamiento es común en las amistades tóxicas?",
+        "answers": [
+          {
+            "answer": "Respetar los límites",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la honestidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudarte a alcanzar tus metas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacerte sentir culpable o con miedo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las amistades tóxicas suelen manipularte o faltarte al respeto."
+      },
+      {
+        "question": "¿Por qué es importante reconocer las amistades tóxicas?",
+        "answers": [
+          {
+            "answer": "Para vengarte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar hablar con la gente para siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proteger tu salud mental y tomar mejores decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ser más popular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Saber cuándo una amistad es tóxica te ayuda a tomar decisiones que protegen tu bienestar."
+      },
+      {
+        "question": "¿Cómo puedes mejorar tus amistades?",
+        "answers": [
+          {
+            "answer": "Fingiendo ser otra persona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Exigiendo atención constante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comunicándose con honestidad y respetándose mutuamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardando secretos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La buena comunicación y el respeto son clave para las amistades sanas."
+      },
+      {
+        "question": "¿Qué debes hacer si una amistad es constantemente tóxica?",
+        "answers": [
+          {
+            "answer": "Considerar establecer límites o terminar la amistad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culparte a ti mismo/a",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardar silencio y esperar que cambie",
+            "isCorrect": false
+          },
+          {
+            "answer": "Competir con ellos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Protegerse a veces significa alejarse de las relaciones tóxicas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comunicación efectiva y asertividad",
+    "description": "<p>Una buena comunicación es una herramienta poderosa para resolver problemas, construir relaciones y expresarse con claridad y respeto. La asertividad implica defender tus ideas con calma, seguridad y respeto, sin agresividad ni pasividad.</p><p>Aprender a comunicarte eficazmente te ayuda a decir lo que piensas, escuchar activamente y manejar los desacuerdos de forma positiva. Estas habilidades te ayudan a tomar mejores decisiones, generar confianza y prevenir malentendidos con amigos, familiares y figuras de autoridad.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la comunicación asertiva?",
+        "answers": [
+          {
+            "answer": "Gritar para que te entiendan",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expresar tus ideas con claridad y respeto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardar silencio para evitar conflictos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Interrumpir a los demás para que te escuchen",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad consiste en ser honesto y respetuoso a la vez."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de comunicación efectiva?",
+        "answers": [
+          {
+            "answer": "Ignorar a la persona con la que estás hablando",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a los demás sin escuchar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar frases con \"yo\" y practicar la escucha activa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hablar lo más rápido posible",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las frases con \"yo\" se centran en tus sentimientos y fomentan un diálogo constructivo."
+      },
+      {
+        "question": "¿Por qué es importante la asertividad en las relaciones?",
+        "answers": [
+          {
+            "answer": "Te permite defenderte con respeto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a evitar desacuerdos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te impide expresar opiniones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Garantiza que siempre te salgas con la tuya",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad ayuda a mantener el respeto y el equilibrio en la comunicación."
+      },
+      {
+        "question": "¿Qué es la escucha activa?",
+        "answers": [
+          {
+            "answer": "Pensar en la siguiente respuesta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar el turno para hablar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prestar toda la atención y responder con atención",
+            "isCorrect": true
+          },
+          {
+            "answer": "Asentir sin comprender",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La escucha activa demuestra interés y comprensión."
+      },
+      {
+        "question": "¿Cómo se puede practicar la comunicación efectiva a diario?",
+        "answers": [
+          {
+            "answer": "Interrumpir a los demás para expresar tu punto de vista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar las conversaciones difíciles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expresar tus sentimientos solo por mensaje de texto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar con claridad y escuchar atentamente",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La comunicación efectiva implica tanto hablar como escuchar atentamente."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Estrategias para la resolución de conflictos",
+    "description": "<p>Los conflictos son parte natural de la vida, ya sea en la escuela, en casa o en entornos sociales. La clave no es evitarlos, sino aprender a manejarlos de manera sana y constructiva. La resolución de conflictos implica comprender ambas partes de un desacuerdo, comunicarse con calma y trabajar para encontrar una solución que respete a todos los involucrados.</p><p>Desarrollar buenas habilidades para la resolución de conflictos ayuda a prevenir que las situaciones se agraven y fomenta relaciones más sólidas. Aprender a escuchar, mantener la calma y encontrar puntos en común puede conducir a mejores resultados y ayudar a construir respeto mutuo con compañeros y figuras de autoridad.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el primer paso para resolver un conflicto?",
+        "answers": [
+          {
+            "answer": "Gritar para imponer tu punto de vista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar a la otra persona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuchar la perspectiva de la otra persona",
+            "isCorrect": true
+          },
+          {
+            "answer": "Irse sin decir nada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender la otra parte ayuda a desarrollar empatía y encontrar soluciones."
+      },
+      {
+        "question": "¿Por qué es importante mantener la calma en la resolución de conflictos?",
+        "answers": [
+          {
+            "answer": "Te hace parecer más fuerte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita que el conflicto empeore",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a evitar desacuerdos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te permite ignorar el problema",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener la calma ayuda a controlar la situación y a mantener un ambiente respetuoso."
+      },
+      {
+        "question": "¿Qué estrategia es efectiva para resolver desacuerdos?",
+        "answers": [
+          {
+            "answer": "Culpar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar frases con \"yo\" para expresar sentimientos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Negarse a hablar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sacar a relucir viejas discusiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las frases con \"yo\" ayudan a comunicar tus emociones sin atacar a la otra persona."
+      },
+      {
+        "question": "¿Qué significa compromiso en la resolución de conflictos?",
+        "answers": [
+          {
+            "answer": "Dejar que la otra persona gane",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negarse a cambiar de opinión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que ambas partes cedan un poco para encontrar una solución justa",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El compromiso ayuda a satisfacer las necesidades de ambas personas involucradas."
+      },
+      {
+        "question": "¿Qué papel juega la empatía en la resolución de conflictos?",
+        "answers": [
+          {
+            "answer": "Te ayuda a dominar la discusión.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te permite ignorar cómo se sienten los demás.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te ayuda a comprender y respetar los sentimientos de la otra persona.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te hace evitar resolver problemas.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La empatía crea vínculos y reduce la hostilidad durante los desacuerdos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo afrontar el acoso escolar y el ciberacoso",
+    "description": "<p>El acoso escolar puede manifestarse de muchas maneras: física, verbal, emocional o en línea (ciberacoso). Independientemente de cómo ocurra, el acoso escolar es dañino y nunca debe ignorarse. Saber reconocer el acoso escolar, responder de forma segura y buscar ayuda es fundamental para tu bienestar y el de los demás.</p><p>Si estás siendo acosado o ves que alguien más lo está siendo, es importante que lo denuncies. Infórmalo a un adulto de confianza, evita represalias y apoya a las personas afectadas. El ciberacoso, en particular, puede resultar abrumador, pero se puede detener bloqueando, denunciando y guardando pruebas. Todos merecen sentirse seguros y respetados, tanto en línea como en la vida real.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una señal clave de acoso escolar?",
+        "answers": [
+          {
+            "answer": "Bromas amistosas entre amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Discusión puntual",
+            "isCorrect": false
+          },
+          {
+            "answer": "Daño o intimidación repetidos e intencionales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar conversaciones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El acoso escolar implica un comportamiento dañino y continuo con la intención de herir o controlar."
+      },
+      {
+        "question": "¿Qué debes hacer si presencias acoso escolar?",
+        "answers": [
+          {
+            "answer": "Apoyar a la víctima y denunciarlo a un adulto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorarlo e irte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reírte con el acosador",
+            "isCorrect": false
+          },
+          {
+            "answer": "Grabarlo y publicarlo en internet",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Actuar demuestra que el acoso escolar no es aceptable y ayuda a proteger a los demás."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de ciberacoso?",
+        "answers": [
+          {
+            "answer": "Publicar comentarios ofensivos sobre alguien en línea",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compartir mensajes positivos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar un chat grupal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Publicar fotos con amigos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El ciberacoso utiliza plataformas digitales para dañar o acosar a otros."
+      },
+      {
+        "question": "¿Por qué es importante contarle a alguien sobre el acoso?",
+        "answers": [
+          {
+            "answer": "Para que el acosador tenga problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que otros puedan ayudar y detener el comportamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para poder chismorrear sobre ello después",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que te vean como un héroe",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Contárselo a un adulto de confianza permite obtener apoyo e intervención."
+      },
+      {
+        "question": "¿Cuál es una manera sana de responder al ciberacoso?",
+        "answers": [
+          {
+            "answer": "Responder con mensajes ofensivos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Compartir la publicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bloquear a la persona, guardar pruebas y denunciarla",
+            "isCorrect": true
+          },
+          {
+            "answer": "Eliminar tu cuenta inmediatamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esto te protege y permite que otros tomen las medidas necesarias para detener el comportamiento."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Inteligencia Emocional y Manejo de la Ira",
+    "description": "<p>La inteligencia emocional (IE) es la capacidad de comprender, gestionar y expresar las emociones de manera sana y constructiva. Desempeña un papel fundamental en cómo afrontamos las situaciones sociales, tomamos decisiones y respondemos al estrés. Gestionar la ira es una parte clave de la inteligencia emocional, especialmente para los jóvenes que lidian con la presión de grupo, la dinámica familiar y el creciente desarrollo de su independencia.</p><p>Cuando desarrollas una sólida inteligencia emocional, eres más capaz de reflexionar antes de reaccionar, considerar cómo tus acciones afectan a los demás y elegir una respuesta tranquila incluso en momentos de tensión. Reconocer tus emociones, identificar sus desencadenantes y encontrar maneras positivas de expresarlas —como hablarlo o tomarte un respiro— puede prevenir arrebatos y ayudar a construir mejores relaciones.</p>",
+    "questions": [
+      {
+        "question": "¿Qué te ayuda a hacer la inteligencia emocional?",
+        "answers": [
+          {
+            "answer": "Ocultar tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reaccionar sin pensar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprender y gestionar tus emociones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar las emociones por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La inteligencia emocional implica reconocer y controlar las respuestas emocionales."
+      },
+      {
+        "question": "¿Cuál es una manera saludable de manejar la ira?",
+        "answers": [
+          {
+            "answer": "Gritar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar completamente el sentimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Romper cosas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar profundamente y hablarlo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Un manejo saludable de la ira incluye técnicas de relajación y comunicación abierta."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una señal de un mal manejo de la ira?",
+        "answers": [
+          {
+            "answer": "Salir a caminar cuando se está enojado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Agresión física hacia los demás",
+            "isCorrect": true
+          },
+          {
+            "answer": "Escribir en un diario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar con calma sobre los sentimientos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La agresión física es una manera dañina y poco saludable de expresar la ira."
+      },
+      {
+        "question": "¿Qué significa “hacer una pausa antes de reaccionar”?",
+        "answers": [
+          {
+            "answer": "Decir lo primero que se te ocurra",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensar en tu respuesta y las consecuencias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Irte para siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardar silencio pase lo que pase",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hacer una pausa te ayuda a elegir una respuesta reflexiva, en lugar de una emocional."
+      },
+      {
+        "question": "¿Por qué es importante identificar los detonantes emocionales?",
+        "answers": [
+          {
+            "answer": "Para poder ignorarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para controlar las emociones de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para gestionar mejor tus reacciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para usarlos y enfadarte con más facilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los detonantes te ayuda a mantener el control y evitar reacciones exageradas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender las leyes sobre drogas y alcohol para menores",
+    "description": "<p>Los menores están sujetos a leyes específicas sobre drogas y alcohol que difieren de las de los adultos. Estas leyes están diseñadas para proteger a los jóvenes de los peligros del consumo de sustancias y prevenir consecuencias a largo plazo. El consumo de alcohol, la posesión o el uso de sustancias ilegales por parte de menores de edad puede acarrear sanciones legales, medidas disciplinarias escolares e incluso afectar sus oportunidades futuras.</p><p>Es importante que los menores comprendan que incluso probarlas una sola vez puede generar graves problemas legales, especialmente si implica conducir bajo los efectos de las drogas, poseerlas en la escuela o compartirlas con sus compañeros. El conocimiento de estas leyes les permite tomar mejores decisiones, evitar conductas de riesgo y mantenerse enfocados en sus metas a largo plazo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la edad legal para beber en la mayoría de los estados de EE. UU.?",
+        "answers": [
+          {
+            "answer": "16",
+            "isCorrect": false
+          },
+          {
+            "answer": "18",
+            "isCorrect": false
+          },
+          {
+            "answer": "21",
+            "isCorrect": true
+          },
+          {
+            "answer": "25",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mayoría de los estados prohíben la posesión o el consumo de alcohol a menores de 21 años."
+      },
+      {
+        "question": "¿Qué puede suceder si un menor es sorprendido con drogas en la escuela?",
+        "answers": [
+          {
+            "answer": "Suspensión, expulsión y acciones legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Elogios por ser honesto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nada, si se trata de una pequeña cantidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una advertencia sin consecuencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las escuelas y las autoridades se toman muy en serio la posesión de drogas, y a menudo intervienen las fuerzas del orden."
+      },
+      {
+        "question": "¿Por qué las leyes sobre drogas y alcohol son más estrictas para los menores?",
+        "answers": [
+          {
+            "answer": "Los menores tienen derechos diferentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los menores tienen más probabilidades de consumir de forma responsable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proteger el desarrollo cerebral y promover un crecimiento seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las leyes no se aplican a los menores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo precoz puede perjudicar el desarrollo y tener consecuencias para toda la vida."
+      },
+      {
+        "question": "¿Qué significa “tolerancia cero” en relación con el consumo de alcohol y la conducción en menores de edad?",
+        "answers": [
+          {
+            "answer": "Se permite una bebida alcohólica a los menores antes de conducir.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No se permite ninguna cantidad de alcohol al conducir siendo menor de edad.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las normas no se aplican a los pasajeros.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los menores pueden beber con el permiso de sus padres.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de “tolerancia cero” prohíben el consumo de alcohol antes de conducir a los menores de edad."
+      },
+      {
+        "question": "¿Cuál es una alternativa inteligente al consumo de sustancias cuando se sufre presión de grupo?",
+        "answers": [
+          {
+            "answer": "Ceder para evitar llamar la atención.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alejarse de la situación y hablar con alguien de confianza.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aceptar y guardar silencio.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar la presión y no decir nada.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Alejarse de la situación y buscar apoyo ayuda a evitar decisiones arriesgadas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El impacto del consumo de sustancias en la toma de decisiones",
+    "description": "<p>El consumo de sustancias puede afectar significativamente la capacidad de un joven para pensar con claridad, evaluar riesgos y tomar decisiones informadas. Las drogas y el alcohol alteran la química cerebral, disminuyendo las inhibiciones y afectando el juicio. Esto puede conducir a conductas riesgosas como relaciones sexuales sin protección, violencia, actividades delictivas o incluso acciones que ponen en peligro la vida, como conducir bajo los efectos del alcohol.</p><p>Los jóvenes que consumen sustancias a menudo tienen dificultades en la escuela, en sus relaciones y con su autoestima, lo que dificulta que tomen decisiones saludables para su vida. Incluso el consumo ocasional puede tener consecuencias a largo plazo en el desarrollo cerebral, especialmente en las áreas responsables del autocontrol, la resolución de problemas y la regulación emocional. Comprender cómo influyen las sustancias en la toma de decisiones es clave para resistir la presión de grupo y elegir un camino más seguro y responsable.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo afecta el consumo de sustancias a la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Mejora la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta el autocontrol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta el juicio e incrementa la propensión a tomar riesgos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a resolver problemas más rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las sustancias afectan la función cerebral, dificultando pensar con claridad y evitar conductas riesgosas."
+      },
+      {
+        "question": "¿Qué parte del cerebro se ve más afectada por las drogas y el alcohol en los adolescentes?",
+        "answers": [
+          {
+            "answer": "Corazón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Corteza prefrontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Músculos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hígado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta parte controla la toma de decisiones, el control de los impulsos y el juicio; áreas que aún se están desarrollando en los adolescentes."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de la alteración del juicio debido al consumo de sustancias?",
+        "answers": [
+          {
+            "answer": "Mayor concentración en clase",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejores amistades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conductas de riesgo como sexo sin protección o violencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor capacidad de decisión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las malas decisiones tomadas bajo los efectos de sustancias pueden tener consecuencias graves y duraderas."
+      },
+      {
+        "question": "¿Por qué los adolescentes son más vulnerables a los efectos del consumo de sustancias?",
+        "answers": [
+          {
+            "answer": "Tienen cerebros más desarrollados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sus cerebros aún se están desarrollando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conocen todos los riesgos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beben menos que los adultos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El cerebro de los adolescentes aún está madurando, especialmente en las áreas que controlan la toma de decisiones y los impulsos."
+      },
+      {
+        "question": "¿Cómo puede ayudar a los adolescentes comprender estos efectos?",
+        "answers": [
+          {
+            "answer": "Fomentar un mayor consumo de drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Incentivar la experimentación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Empoderarlos para tomar decisiones más seguras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Volverlos rebeldes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El conocimiento ayuda a los adolescentes a resistir la presión y a priorizar su salud y sus metas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconociendo las señales de adicción",
+    "description": "<p>La adicción no se desarrolla de la noche a la mañana; a menudo comienza con un consumo ocasional y se agrava con el tiempo. Reconocer las primeras señales de adicción es crucial para obtener ayuda antes de que el problema empeore. Algunas señales de alerta incluyen cambios en el estado de ánimo o el comportamiento, negligencia de responsabilidades, mentir sobre el consumo de sustancias o continuar consumiendo a pesar de las consecuencias negativas.</p><p>En el caso de los jóvenes, estos cambios también pueden manifestarse como un descenso en las calificaciones, distanciamiento de amigos o familiares, pérdida de interés en actividades o problemas legales o disciplinarios. Cuanto antes se reconozca la adicción, mayores serán las probabilidades de recuperación con menos consecuencias negativas. Comprender qué buscar y saber cómo obtener ayuda puede salvar vidas y futuros.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una señal temprana de adicción?",
+        "answers": [
+          {
+            "answer": "Comer más verduras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ser más responsable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mentir sobre el consumo de sustancias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dormir más",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ocultar o mentir sobre el consumo de drogas o alcohol puede ser una señal de alerta de adicción."
+      },
+      {
+        "question": "¿Qué comportamiento podría indicar que alguien está luchando contra una adicción?",
+        "answers": [
+          {
+            "answer": "Mejor rendimiento escolar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más tiempo con la familia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Descuidar responsabilidades o actividades",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Descuidar la escuela, el trabajo o los pasatiempos es una señal común de dependencia a sustancias."
+      },
+      {
+        "question": "¿Por qué es importante la detección temprana de la adicción?",
+        "answers": [
+          {
+            "answer": "Para ocultar mejor el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para retrasar el tratamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para obtener ayuda y reducir los daños",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para que la persona pueda consumir de forma más segura",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuanto antes se aborde la adicción, más fácil suele ser la recuperación."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones NO es una señal común de adicción en adolescentes?",
+        "answers": [
+          {
+            "answer": "Bajada en las calificaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor honestidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aislamiento de los amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cambios de humor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción suele asociarse con el secretismo, no con una mayor apertura."
+      },
+      {
+        "question": "¿Qué debes hacer si reconoces señales de adicción en ti mismo o en otra persona?",
+        "answers": [
+          {
+            "answer": "Ignorarlo y esperar que desaparezca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantenerlo en secreto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar ayuda de un adulto de confianza o de un terapeuta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Intentar solucionarlo por tu cuenta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El apoyo profesional y la comunicación abierta son fundamentales para obtener ayuda."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Entornos sociales seguros y cómo evitar situaciones peligrosas",
+    "description": "<p>Crear y mantener entornos sociales seguros es fundamental para que los jóvenes crezcan, aprendan y se desarrollen plenamente. Estos entornos se caracterizan por el respeto, la influencia positiva de los compañeros, la comunicación abierta y los límites claros. Sin embargo, los jóvenes a menudo se enfrentan a situaciones en las que la presión de grupo o las conductas de riesgo ponen a prueba su capacidad para mantenerse a salvo.</p><p>Saber reconocer las señales de alerta, establecer límites y alejarse de situaciones inseguras es una habilidad esencial. Evitar situaciones peligrosas no significa renunciar a la diversión, sino aprender a confiar en la intuición, evaluar los riesgos y elegir personas y lugares que favorezcan el bienestar y las metas futuras.</p>",
+    "questions": [
+      {
+        "question": "¿Qué define un entorno social seguro?",
+        "answers": [
+          {
+            "answer": "Lugares con música alta y sin reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ambientes donde las personas son respetuosas y se respetan los límites",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cualquier lugar al que vayan tus amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lugares sin adultos presentes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los espacios respetuosos y de apoyo fomentan la seguridad y la toma de decisiones saludables."
+      },
+      {
+        "question": "¿Qué debes hacer si te sientes inseguro/a en un entorno social?",
+        "answers": [
+          {
+            "answer": "Confiar en tu intuición e irte",
+            "isCorrect": true
+          },
+          {
+            "answer": "Unirte a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quedarte y ver qué pasa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar a que alguien más tome la decisión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Escuchar a tu intuición puede evitar que te encuentres en situaciones peligrosas."
+      },
+      {
+        "question": "¿Por qué la presión de grupo a veces es peligrosa?",
+        "answers": [
+          {
+            "answer": "Siempre lleva a tomar buenas decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te ayuda a destacar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede impulsarte a hacer cosas con las que no te sientes cómodo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Enseña responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión negativa de los compañeros puede llevar a comportamientos riesgosos y poco saludables."
+      },
+      {
+        "question": "¿Cuál de estas opciones es una señal de alerta en una situación social?",
+        "answers": [
+          {
+            "answer": "Que las personas respeten los límites de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sentirse presionado a hacer algo ilegal o peligroso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conversaciones abiertas y honestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presencia de adultos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión para infringir las leyes o hacerse daño a uno mismo o a los demás es una señal de alerta importante."
+      },
+      {
+        "question": "¿Cuál es una manera inteligente de evitar situaciones peligrosas?",
+        "answers": [
+          {
+            "answer": "Sigue a la multitud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sigue siempre a tu mejor amigo/a",
+            "isCorrect": false
+          },
+          {
+            "answer": "Planifica con anticipación y elige entornos positivos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Deja que otros decidan por ti",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Elegir con cuidado adónde vas y con quién estás aumenta la seguridad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias del juicio alterado",
+    "description": "<p>El juicio es la capacidad de pensar con claridad, evaluar situaciones y tomar decisiones responsables. Cuando el juicio se ve afectado —ya sea por estrés, presión de grupo, emociones o sustancias— los jóvenes son más propensos a tomar decisiones de las que luego se arrepientan. Estas decisiones pueden tener consecuencias a corto plazo, como castigos o lesiones, y efectos a largo plazo, como problemas legales, relaciones dañadas o dificultades escolares.</p><p>El juicio alterado no siempre se origina en grandes sucesos. Incluso pequeños momentos —como reaccionar con ira en un conflicto o publicar algo inapropiado en línea— pueden tener grandes repercusiones. Al comprender qué afecta el juicio y aprender a tomarse su tiempo y pensar críticamente, los jóvenes pueden evitar tomar decisiones que perjudiquen su futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa juicio alterado?",
+        "answers": [
+          {
+            "answer": "Tomar decisiones rápidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensar con claridad y responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener dificultades para pensar con claridad y evaluar riesgos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confiar siempre en los sentimientos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un juicio alterado impide que las personas evalúen las consecuencias y tomen decisiones acertadas."
+      },
+      {
+        "question": "¿Cuál de los siguientes factores puede alterar el juicio?",
+        "answers": [
+          {
+            "answer": "Pensamiento claro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés y emociones intensas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Planificar con anticipación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyo de adultos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las emociones intensas pueden nublar el pensamiento y llevar a tomar malas decisiones."
+      },
+      {
+        "question": "¿Qué puede resultar de un juicio alterado?",
+        "answers": [
+          {
+            "answer": "Problemas legales o arrepentimientos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejores calificaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejores relaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor respeto de los compañeros",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las malas decisiones tomadas en el momento pueden tener graves consecuencias a largo plazo."
+      },
+      {
+        "question": "¿Cuál es una buena manera de evitar tomar decisiones con un juicio alterado?",
+        "answers": [
+          {
+            "answer": "Apresurarse a decidir",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflexionar sobre las consecuencias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar que los amigos decidan por ti",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomarse un momento para reflexionar ayuda a tomar mejores decisiones."
+      },
+      {
+        "question": "¿Por qué es importante que los adolescentes comprendan el juicio afectado?",
+        "answers": [
+          {
+            "answer": "Les ayuda a cometer más errores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Les prepara para las discusiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Les da la capacidad de tomar decisiones más seguras e inteligentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Les permite imitar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de las consecuencias ayuda a evitar decisiones que pueden perjudicar el futuro."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este Curso de Toma de Decisiones para Jóvenes, tómate un momento para reflexionar sobre tu progreso. Las decisiones que tomas hoy te ayudan a convertirte en la persona que serás mañana, y aprender a tomar decisiones reflexivas y responsables es una habilidad valiosa que te beneficiará a lo largo de tu vida.</p><p>En este curso, has explorado el impacto de la presión de grupo, la importancia de asumir responsabilidades, el papel de las emociones, el valor de establecer metas y el poder de la resolución de problemas. Estas herramientas no son solo para la escuela, sino para la vida. Ya sea que estés cultivando amistades, manejando el estrés o planificando tu futuro, las estrategias que has aprendido te guiarán hacia mejores resultados.</p><p>Recuerda: ser una persona que toma buenas decisiones no significa que nunca cometas errores, sino que aprendas de ellos, crezcas y sigas adelante. Confía en tu capacidad de pensamiento crítico, mantente fiel a tus valores y pide ayuda cuando la necesites.</p><p>Gracias por invertir en ti mismo y en tu futuro. Sigue practicando lo que has aprendido y ten presente que cada decisión positiva te acerca a convertirte en la mejor versión de ti mismo.</p>",
+    "questions": []
+  }
+]

@@ -1,0 +1,1404 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Demos el primer paso hacia una conducción más segura!</p><p>Conducir bajo los efectos del alcohol o las drogas no solo afecta tu vida, sino también la seguridad de quienes te rodean. Este curso para reincidentes por conducir en estado de ebriedad está diseñado para ayudarte a reflexionar sobre tus comportamientos pasados, comprender las consecuencias reales de conducir bajo los efectos del alcohol o las drogas y brindarte las herramientas necesarias para tomar decisiones más seguras y responsables en el futuro.</p><p>A lo largo de este curso, explorarás cómo el alcohol y otras sustancias afectan el juicio, el tiempo de reacción y la toma de decisiones al volante. Aprenderás sobre las responsabilidades legales, las consecuencias físicas y emocionales de la reincidencia y cómo desarrollar nuevos hábitos que fomenten un estilo de vida saludable y sobrio.</p><p>Al participar en los cuestionarios y en cada lección, obtendrás información valiosa sobre tu comportamiento y desarrollarás estrategias para evitar futuras infracciones. Esto es más que un simple curso: es tu oportunidad para tomar el control, mantenerte informado y realizar cambios significativos.</p><p>Comencemos, porque cada decisión inteligente que tomes hoy te acerca a un mañana más seguro.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender el impacto de la conducción bajo los efectos del alcohol o las drogas",
+    "description": "<p>Conducir bajo los efectos del alcohol o las drogas no es solo un problema legal, sino también un asunto de seguridad personal, social y pública. Cuando el alcohol o las drogas afectan la capacidad de conducir, también afectan el juicio, la coordinación y el tiempo de reacción. Estos efectos pueden ser mortales no solo para el conductor, sino también para los pasajeros, los peatones y demás usuarios de la vía. La reincidencia suele reflejar patrones de comportamiento o consumo de sustancias más profundos que requieren una profunda reflexión y un cambio.</p><p>En esta sección, analizaremos los peligros y las consecuencias de la conducción bajo los efectos del alcohol o las drogas, desde los riesgos físicos hasta los costos emocionales y financieros. Reconocer el alcance total de estos efectos puede ayudarnos a cambiar nuestra perspectiva y reforzar la importancia de tomar decisiones responsables antes de conducir.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es uno de los principales efectos físicos de conducir bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiempo de reacción más lento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor estado de alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor coordinación óculo-manual",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol y las drogas ralentizan el sistema nervioso central, lo que retrasa la capacidad de reacción."
+      },
+      {
+        "question": "¿Por qué es especialmente preocupante la reincidencia en la conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Demuestra que sabes conducir bajo los efectos del alcohol o las drogas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede indicar un patrón de conducta arriesgada.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Significa que perderás automáticamente la licencia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No hay diferencia real con una primera infracción.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las infracciones reiteradas suelen indicar problemas más profundos, como el consumo habitual de alcohol o el desprecio por las leyes."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia emocional de causar un accidente en estado de ebriedad?",
+        "answers": [
+          {
+            "answer": "Aumento de la confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminución de la empatía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpa y remordimiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Excitación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Causar daño a otros puede provocar un trauma emocional, incluyendo culpa duradera."
+      },
+      {
+        "question": "¿Cómo puede afectar la conducción bajo los efectos del alcohol o las drogas a su situación financiera?",
+        "answers": [
+          {
+            "answer": "Podría ganar dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Primas de seguro reducidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gastos legales y aumento del costo del seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Bonificación por conducción segura",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conducir bajo los efectos del alcohol o las drogas conlleva altos gastos legales, tasas judiciales y aumentos del seguro a largo plazo."
+      },
+      {
+        "question": "¿Qué papel juega la concientización en la prevención de la conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Reduce tu habilidad al volante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te incita a ignorar la ley",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la impulsividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te ayuda a reconocer las consecuencias y a tomar mejores decisiones",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Ser consciente de los riesgos lleva a tomar decisiones más responsables antes de conducir."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El alcohol y sus efectos en el cuerpo y el cerebro",
+    "description": "<p>Cuando el alcohol entra en el torrente sanguíneo, comienza a afectar al cuerpo y al cerebro en cuestión de minutos. Ralentiza la función cerebral y la actividad neuronal, lo que dificulta pensar con claridad, tomar decisiones y controlar las habilidades motoras. Cuanto más se bebe, mayor es el deterioro. Con niveles elevados de alcohol en sangre, se puede experimentar visión borrosa, falta de coordinación muscular e incluso lagunas mentales.</p><p>Es importante saber que cada persona metaboliza el alcohol de forma diferente, dependiendo de factores como el peso, la edad, el sexo y la salud general. Sin embargo, nadie es inmune a sus efectos. Comprender cómo actúa el alcohol en el organismo es fundamental para tomar decisiones más seguras y responsables sobre cuándo y cómo se bebe.</p>",
+    "questions": [
+      {
+        "question": "¿De qué manera afecta el alcohol al cerebro?",
+        "answers": [
+          {
+            "answer": "Acelera la toma de decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora el equilibrio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ralentiza la función cerebral",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol deprime el sistema nervioso central, reduciendo las capacidades cognitivas."
+      },
+      {
+        "question": "¿Qué ocurre cuando aumenta la concentración de alcohol en sangre (CAS)?",
+        "answers": [
+          {
+            "answer": "Mayor deterioro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Visión más nítida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor coordinación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor estado de alerta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una CAS elevada conlleva una mayor pérdida de control, juicio y habilidades motoras."
+      },
+      {
+        "question": "¿Por qué las personas metabolizan el alcohol de forma diferente?",
+        "answers": [
+          {
+            "answer": "Porque el alcohol es un estimulante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Debido a factores individuales como la edad y el peso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque el alcohol se elimina del cuerpo instantáneamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque todos beben la misma cantidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las características personales influyen en la rapidez con que el cuerpo procesa el alcohol."
+      },
+      {
+        "question": "¿Cuál de los siguientes NO es un efecto del consumo excesivo de alcohol?",
+        "answers": [
+          {
+            "answer": "Mala coordinación muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida de memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Juicio lúcido",
+            "isCorrect": true
+          },
+          {
+            "answer": "Visión borrosa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol nubla el juicio y la capacidad de tomar decisiones."
+      },
+      {
+        "question": "¿Qué papel juega la comprensión de los efectos del alcohol en la prevención de la conducción bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Fomenta el consumo de riesgo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a tomar decisiones responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Promueve la presión social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la capacidad de conducción",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Saber cómo te afecta el alcohol puede ayudarte a planificar acciones más seguras, como no conducir."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias legales de una segunda infracción por conducir bajo los efectos del alcohol",
+    "description": "<p>Una segunda infracción por conducir bajo los efectos del alcohol es un asunto legal grave que puede tener consecuencias que le cambiarán la vida. Las penas son más severas que las de una primera infracción y a menudo incluyen pena de cárcel obligatoria, multas más elevadas, suspensión de la licencia por un período más prolongado y la instalación obligatoria de un dispositivo de bloqueo de encendido. También podría enfrentar libertad condicional, servicio comunitario o la inscripción en programas de educación o tratamiento obligatorios.</p><p>Tener una segunda infracción en su historial también puede afectar negativamente su empleo, vivienda, viajes y reputación. Los tribunales consideran a los reincidentes como personas de alto riesgo, y su caso podría ser manejado con mucha menos indulgencia. Comprender las implicaciones legales puede ayudar a resaltar la gravedad de la infracción y motivar un verdadero cambio de comportamiento.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia legal común de una segunda infracción por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Carta de advertencia del DMV",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducción de sanciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cárcel obligatoria",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sin impacto en sus antecedentes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las segundas infracciones suelen conllevar sanciones más severas, incluyendo la cárcel."
+      },
+      {
+        "question": "¿Qué función tiene un dispositivo de bloqueo de encendido?",
+        "answers": [
+          {
+            "answer": "Reproduce música mientras se conduce",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide que el coche arranque si se detecta alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la eficiencia del combustible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce las tarifas del seguro del coche",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos dispositivos garantizan que el conductor esté sobrio antes de conducir."
+      },
+      {
+        "question": "¿Cómo puede afectar una segunda condena por conducir bajo los efectos del alcohol a su empleo?",
+        "answers": [
+          {
+            "answer": "Puede propiciar ascensos",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede descalificarle para ciertos empleos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Garantiza un aumento de sueldo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los antecedentes penales pueden limitar el acceso a determinadas oportunidades laborales."
+      },
+      {
+        "question": "¿Por qué los reincidentes son tratados con mayor severidad por los tribunales?",
+        "answers": [
+          {
+            "answer": "Porque olvidaron la ley",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque se les considera de alto riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque a los jueces no les caen bien",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque los delincuentes primerizos nunca se castigan",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La reincidencia indica un patrón, lo que conlleva una menor tolerancia por parte del tribunal."
+      },
+      {
+        "question": "¿Cuál es uno de los objetivos de las penas más severas para los reincidentes?",
+        "answers": [
+          {
+            "answer": "Premiar al delincuente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la reincidencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disuadir futuras infracciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Agilizar el proceso legal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las consecuencias más severas buscan prevenir la reincidencia mediante la disuasión."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel de la influencia de los pares y los círculos sociales",
+    "description": "<p>Uno de los factores que a menudo se pasan por alto en la conducción bajo los efectos del alcohol o las drogas es la influencia de los pares. Las personas con las que pasamos tiempo pueden afectar significativamente nuestro comportamiento y toma de decisiones. Los amigos que normalizan o fomentan el consumo de alcohol y la conducción pueden dificultar decir no, especialmente cuando existe presión de grupo. Por otro lado, rodearse de personas que apoyan las decisiones saludables puede reforzar los esfuerzos por mantenerse sobrio y responsable.</p><p>Comprender la dinámica de los pares y aprender a establecer límites es esencial. Es importante reconocer las influencias tóxicas y buscar relaciones que promuevan la responsabilidad. Cambiar el entorno social puede ser una herramienta poderosa para reducir las probabilidades de reincidir y crear una vida centrada en mejores decisiones.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo puede la influencia de los pares contribuir a la conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Te anima a cumplir la ley.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede presionar a las personas para que beban y conduzcan.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te hace más precavido.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te ayuda a recordar las consecuencias.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo y la normalización del consumo de alcohol pueden llevar a tomar malas decisiones."
+      },
+      {
+        "question": "¿Qué es una acción saludable si tus amigos fomentan comportamientos de riesgo?",
+        "answers": [
+          {
+            "answer": "Ignorarlos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ceder para evitar conflictos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establecer límites o cambiar de círculo social.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Retarlos a una competencia de bebida.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las relaciones sanas apoyan tus metas y tu bienestar."
+      },
+      {
+        "question": "¿Por qué es importante establecer límites?",
+        "answers": [
+          {
+            "answer": "Para hacer más amigos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ser más popular.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar tomar decisiones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para protegerte de influencias negativas.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los límites te ayudan a mantenerte fiel a tus valores."
+      },
+      {
+        "question": "¿Qué tipo de grupo de pares es más útil para prevenir futuras infracciones por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Uno que ignora tus decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Uno que promueve las fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Uno que apoya la sobriedad y la responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Uno que evita toda interacción social",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los pares que brindan apoyo refuerzan las conductas positivas."
+      },
+      {
+        "question": "¿Cómo puede beneficiar tu toma de decisiones el cambiar tu entorno social?",
+        "answers": [
+          {
+            "answer": "No ayuda en absoluto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te aísla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elimina la presión y fomenta la responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la presión de grupo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un entorno positivo ayuda a mantener un cambio de comportamiento a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cambio de Comportamiento a Largo Plazo y Sistemas de Apoyo",
+    "description": "<p>La recuperación y el cambio no ocurren de la noche a la mañana. Para quienes reinciden en un delito de conducción bajo los efectos del alcohol, es fundamental adoptar un enfoque a largo plazo que incluya la autorreflexión constante, la responsabilidad y el apoyo. Esto significa trabajar activamente para comprender qué llevó a las decisiones anteriores, aprender nuevas estrategias de afrontamiento y buscar apoyo a través de recursos comunitarios, terapia o grupos de apoyo.</p><p>Establecer una rutina que refuerce la sobriedad y los comportamientos positivos es esencial. Rodearte de un sistema de apoyo confiable —ya sea familia, amigos, patrocinadores o mentores— puede brindar el ánimo necesario para mantenerte firme en el camino. El cambio de comportamiento a largo plazo consiste en crear nuevos hábitos, afrontar los desafíos directamente y nunca perder de vista el compromiso contigo mismo y con los demás de conducir sobrio y vivir responsablemente.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un componente clave del cambio de comportamiento a largo plazo?",
+        "answers": [
+          {
+            "answer": "Ignorar el comportamiento pasado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Repetir las mismas decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar los sistemas de apoyo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflexionar sobre los errores del pasado y aprender de ellos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La autoconciencia ayuda a tomar mejores decisiones en el futuro."
+      },
+      {
+        "question": "¿Cómo pueden los sistemas de apoyo ayudar a prevenir la reincidencia?",
+        "answers": [
+          {
+            "answer": "Te justifican",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te presionan",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te ofrecen orientación y ánimo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te aíslan",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los sistemas de apoyo positivos te hacen responsable y te ayudan a mantenerte enfocado."
+      },
+      {
+        "question": "¿Por qué es importante crear nuevos hábitos para un cambio a largo plazo?",
+        "answers": [
+          {
+            "answer": "Confunde a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Refuerza los comportamientos seguros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hace la vida más espontánea",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te permite olvidar las consecuencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los hábitos saludables promueven la toma de decisiones responsables."
+      },
+      {
+        "question": "¿Qué papel puede desempeñar la terapia o el asesoramiento en el cambio de comportamiento?",
+        "answers": [
+          {
+            "answer": "Es una pérdida de tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a identificar las causas profundas y a desarrollar habilidades de afrontamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la negación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es solo para delincuentes primerizos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El apoyo profesional puede contribuir al crecimiento personal y a la recuperación."
+      },
+      {
+        "question": "¿Cómo afecta el compromiso con el cambio a tu futuro?",
+        "answers": [
+          {
+            "answer": "Ayuda a construir una vida más sana y estable",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta el estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limita tus oportunidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elimina todos los desafíos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El compromiso a largo plazo conduce a un mayor bienestar y seguridad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Costos Financieros y Sociales de una Segunda Condena por Conducir Bajo los Efectos del Alcohol",
+    "description": "<p>Una segunda condena por conducir bajo los efectos del alcohol no solo afecta su historial de manejo, sino que también puede tener un gran impacto en su economía y sus relaciones. Financieramente, puede enfrentar costos judiciales, primas de seguro más altas, multas y gastos relacionados con programas obligatorios o dispositivos de bloqueo de encendido. Pero el daño va más allá del dinero. Una segunda condena puede dañar su reputación, tensar las relaciones con familiares y amigos y aislarlo socialmente.</p><p>Comprender estas consecuencias es importante porque se extienden más allá de los tribunales. Ser consciente de los costos más amplios puede servir como un fuerte incentivo para tomar decisiones diferentes en el futuro y recuperar la confianza perdida.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una carga financiera común de una segunda condena por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Premios de lotería",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pagos reducidos del auto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Primas de seguro más altas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Descuentos en viajes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las compañías de seguros consideran a los reincidentes como de alto riesgo y aumentan las tarifas significativamente."
+      },
+      {
+        "question": "¿Cómo puede afectar una segunda condena por conducir bajo los efectos del alcohol a las relaciones personales?",
+        "answers": [
+          {
+            "answer": "Puede fortalecer la confianza.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede dañar la confianza y generar tensión emocional.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Garantiza mejores amistades.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto en las relaciones.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los seres queridos pueden sentirse traicionados o preocupados, lo que puede provocar conflictos o distanciamiento."
+      },
+      {
+        "question": "¿Por qué les importan a los empleadores las condenas por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Ofrecen bonos por ellas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra buena gestión del tiempo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede indicar un comportamiento irresponsable.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Garantiza ascensos laborales.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los empleadores suelen ver las reincidencias como señales de falta de fiabilidad o riesgo."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un posible costo oculto de una segunda condena por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Representación legal gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida de ingresos y ausencias laborales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Créditos para viajes compartidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Días de vacaciones adicionales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las comparecencias ante el tribunal, la pena de cárcel y la suspensión de la licencia pueden afectar su capacidad para trabajar."
+      },
+      {
+        "question": "¿Cómo puede el conocimiento de estos costos ayudar a prevenir futuros casos de conducción bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Motiva a tomar decisiones más responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a planificar mejor las rutas de fiesta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta el estrés sin beneficio",
+            "isCorrect": false
+          },
+          {
+            "answer": "No influye en el comportamiento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender las consecuencias puede fomentar una mejor toma de decisiones"
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender los dispositivos de bloqueo de encendido y su función",
+    "description": "<p>Los dispositivos de bloqueo de encendido (DBE) suelen ser obligatorios tras una segunda infracción por conducir bajo los efectos del alcohol. Estos dispositivos se instalan en su vehículo y requieren que sople en un alcoholímetro antes de arrancar el motor. Si se detecta alcohol, el coche no arrancará. Los DBE no son solo medidas punitivas, sino dispositivos de seguridad que ayudan a prevenir la conducción bajo los efectos del alcohol en el futuro.</p><p>Aprender cómo funcionan y por qué son importantes puede cambiar la perspectiva de una molestia a una oportunidad. Los DBE brindan a los conductores una segunda oportunidad para demostrar su responsabilidad, a la vez que protegen al público de posibles daños.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la función principal de un dispositivo de bloqueo de encendido?",
+        "answers": [
+          {
+            "answer": "Mejora el rendimiento del motor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reproduce música mientras se conduce",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide que el coche arranque si se detecta alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Controla la velocidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los DBE requieren una muestra de aliento para confirmar la sobriedad antes de arrancar el vehículo."
+      },
+      {
+        "question": "¿Cuándo se suelen exigir los dispositivos de bloqueo de encendido (IID)?",
+        "answers": [
+          {
+            "answer": "Tras una segunda condena por conducir bajo los efectos del alcohol (DWI)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tras la compra de un coche",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para conductores noveles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Al aprobar el examen de conducir",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los reincidentes suelen estar obligados por ley a instalar dispositivos de bloqueo de encendido (IID)."
+      },
+      {
+        "question": "¿Cómo ayuda un IID a proteger la seguridad pública?",
+        "answers": [
+          {
+            "answer": "Reproduciendo alertas de tráfico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Garantizando que solo los conductores sobrios puedan conducir el coche",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejorando el GPS",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llamando a la policía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los IID impiden que las personas intoxicadas arranquen sus vehículos."
+      },
+      {
+        "question": "¿Qué podría ocurrir si alguien manipula un IID?",
+        "answers": [
+          {
+            "answer": "Reciben una recompensa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejoran la función del dispositivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podrían enfrentar sanciones legales adicionales",
+            "isCorrect": true
+          },
+          {
+            "answer": "El auto rinde menos combustible",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Manipular un dispositivo de bloqueo de encendido (IID) es una infracción grave que puede acarrear cargos adicionales."
+      },
+      {
+        "question": "¿Cuál es una forma positiva de ver el requisito del IID?",
+        "answers": [
+          {
+            "answer": "Solo como un castigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como un aparato inútil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como algo que se debe evitar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como una oportunidad para recuperar hábitos de conducción seguros",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los IID fomentan la conducción segura y ayudan a recuperar la confianza y los privilegios legales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo afecta la conducción bajo los efectos del alcohol al seguro y la responsabilidad civil",
+    "description": "<p>Una segunda infracción por conducir bajo los efectos del alcohol puede afectar drásticamente su seguro de auto y su responsabilidad legal. Tras una condena, las compañías de seguros pueden clasificarlo como conductor de \"alto riesgo\", lo que provoca un aumento considerable de sus tarifas, o incluso la cancelación total de su cobertura. Es posible que deba obtener formularios de seguro especiales, como el SR-22, que son costosos y generan estigma.</p><p>Además de primas más altas, una segunda infracción aumenta su responsabilidad en casos civiles. Si lesiona a alguien mientras conduce bajo los efectos del alcohol, podría ser responsable financiera y legalmente de los gastos médicos, los daños y perjuicios, entre otros. Estos riesgos son duraderos y pueden generar una pesada carga financiera de la que es difícil recuperarse.</p>",
+    "questions": [
+      {
+        "question": "¿Qué suele ocurrir con su seguro después de una segunda infracción por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Las primas aumentan o se cancela la cobertura",
+            "isCorrect": true
+          },
+          {
+            "answer": "Obtienes un descuento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las primas disminuyen",
+            "isCorrect": false
+          },
+          {
+            "answer": "No hay cambios",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las reincidencias por conducir bajo los efectos del alcohol (DWI) clasifican a los conductores como de alto riesgo, lo que aumenta los costos o cancela la cobertura."
+      },
+      {
+        "question": "¿Qué es un formulario SR-22?",
+        "answers": [
+          {
+            "answer": "Una solicitud de empleo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un certificado de buen desempeño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprobante de seguro para conductores de alto riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una multa por exceso de velocidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El SR-22 es un certificado que demuestra que cuentas con el seguro obligatorio después de una infracción."
+      },
+      {
+        "question": "¿Por qué una segunda infracción por conducir bajo los efectos del alcohol (DWI) podría aumentar tu responsabilidad civil?",
+        "answers": [
+          {
+            "answer": "Los tribunales son indulgentes con las segundas infracciones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podrías causar daños y ser demandado.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se te considera menos responsable.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efecto.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Si lesionas a alguien mientras conduces bajo los efectos del alcohol, eres responsable de los daños."
+      },
+      {
+        "question": "¿Cuánto tiempo pueden durar las tarifas de seguro más altas después de una segunda infracción por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Una semana.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Unos meses.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Varios años.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un día.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los aumentos de tarifas relacionados con conducir bajo los efectos del alcohol suelen mantenerse durante 3 a 7 años o más."
+      },
+      {
+        "question": "¿Cuál es una manera de reducir futuros problemas con el seguro?",
+        "answers": [
+          {
+            "answer": "Evitar abordar la infracción por conducir bajo los efectos del alcohol.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar pólizas ilegales.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cancelar el seguro.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprometerse a conducir de forma segura y sobria.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las aseguradoras pueden ofrecer mejores tarifas con el tiempo si se tiene un historial de conducción limpio."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Impacto en las víctimas: Consecuencias reales de la conducción bajo los efectos del alcohol o las drogas",
+    "description": "<p>La conducción bajo los efectos del alcohol o las drogas no solo afecta al conductor; puede tener consecuencias devastadoras para las víctimas inocentes. Estas incluyen lesiones físicas, traumas emocionales e incluso la muerte. Los sobrevivientes a menudo viven con dolor crónico, dificultades económicas y problemas de salud mental. Las familias de las víctimas pueden lidiar con el duelo, la ira y el impacto transformador de la pérdida de un ser querido.</p><p>Comprender las consecuencias reales y personales de la conducción bajo los efectos del alcohol o las drogas en los demás ayuda a poner la infracción en perspectiva. No se trata solo de sanciones legales, sino del daño irreversible causado a personas reales.</p>",
+    "questions": [
+      {
+        "question": "¿Quiénes corren mayor riesgo de verse afectados por la conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Solo el conductor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo los agentes de policía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pasajeros inocentes, peatones y otros conductores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mecánicos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La conducción bajo los efectos del alcohol o las drogas suele perjudicar a personas que no son responsables de las decisiones del conductor."
+      },
+      {
+        "question": "¿Qué tipo de trauma podrían experimentar las víctimas de conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trauma emocional y psicológico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Recuperación instantánea",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguno",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las víctimas suelen sufrir estrés postraumático, ansiedad y depresión debido a sus experiencias."
+      },
+      {
+        "question": "¿Cuál es una consecuencia a largo plazo para las familias de las víctimas?",
+        "answers": [
+          {
+            "answer": "Ganar un premio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recuperación emocional inmediata",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vacaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Duelo permanente y dificultades económicas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El impacto emocional y económico en las familias puede durar toda la vida."
+      },
+      {
+        "question": "¿Por qué es importante escuchar a víctimas reales de conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Es entretenido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrece una perspectiva sobre las verdaderas consecuencias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hace que conducir sea divertido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a los conductores a evadir las normas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las historias reales generan empatía y refuerzan la importancia de conducir sobrio."
+      },
+      {
+        "question": "¿Cuál es una forma de honrar a las víctimas de la conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Minimizar su experiencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprometerse a conducir de forma responsable",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar conducir por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomar decisiones más seguras ayuda a prevenir futuras tragedias"
+      }
+    ]
+  },
+  {
+    "quiz_name": "Impacto de la conducción bajo los efectos del alcohol en la dinámica y las relaciones familiares",
+    "description": "<p>Una segunda infracción por conducir bajo los efectos del alcohol puede tensar gravemente las relaciones familiares. La confianza suele verse dañada, las rutinas se interrumpen y la seguridad emocional se pone en riesgo. Los cónyuges o parejas pueden sentirse traicionados o agobiados, y los hijos pueden experimentar confusión o miedo. Reconocer cómo afectan tus acciones a tus seres queridos es un poderoso incentivo para el cambio.</p><p>Reparar estas relaciones requiere tiempo, comunicación abierta y un cambio de comportamiento constante. Esta sección invita a reflexionar sobre cómo reconstruir la confianza, establecer límites saludables e involucrar a la familia en el proceso de recuperación cuando sea apropiado.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo puede una segunda infracción por conducir bajo los efectos del alcohol afectar emocionalmente a los miembros de la familia?",
+        "answers": [
+          {
+            "answer": "Generalmente no les afecta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede causar estrés, ansiedad y miedo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora las relaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Les hace sentir orgullosos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los miembros de la familia a menudo cargan con responsabilidades emocionales debido a tus problemas legales y tu comportamiento."
+      },
+      {
+        "question": "¿Cuál es un primer paso saludable para reconstruir la confianza con la familia?",
+        "answers": [
+          {
+            "answer": "Evitar toda conversación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer promesas que no se cumplen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comunicación abierta y acciones consistentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esperar perdón instantáneo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La confianza se reconstruye con honestidad y un comportamiento confiable a lo largo del tiempo."
+      },
+      {
+        "question": "¿Quiénes suelen ser los más afectados emocionalmente cuando un padre o madre recibe una segunda condena por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Compañeros de trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vecinos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hijos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Amigos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los hijos pueden no comprender completamente la situación, pero a menudo se sienten confundidos y asustados."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones puede ayudar a reparar las relaciones familiares dañadas?",
+        "answers": [
+          {
+            "answer": "Continuar con viejos hábitos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asistir a terapia familiar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar sus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negar el impacto de la condena por conducir bajo los efectos del alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La terapia familiar puede promover la sanación a través de la comunicación guiada y el apoyo."
+      },
+      {
+        "question": "¿Qué mensaje transmite la sobriedad constante a tu familia?",
+        "answers": [
+          {
+            "answer": "Que los estás evitando",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que finges estar mejor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que estás comprometido/a con el cambio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Que nada ha cambiado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La sobriedad a largo plazo ayuda a reconstruir la confianza y a reparar las relaciones"
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer conductas de consumo de alcohol de riesgo",
+    "description": "<p>No todos los hábitos de consumo de alcohol son inofensivos. Algunas conductas indican un mayor riesgo de conducir bajo los efectos del alcohol y de problemas relacionados con el mismo. Estas incluyen el consumo excesivo de alcohol, beber para afrontar el estrés o las emociones, ocultar el consumo de alcohol o ignorar las responsabilidades debido a la bebida. Reconocer estas señales de alerta puede ayudar a prevenir daños mayores y fomentar decisiones más saludables.</p><p>Comprender qué se considera una conducta de consumo de alcohol de riesgo te ayuda a mantener el control. Al prestar atención a tus hábitos y sus consecuencias, puedes tomar medidas para evitar patrones que te lleven a problemas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un ejemplo de conducta de consumo de alcohol de riesgo?",
+        "answers": [
+          {
+            "answer": "Beber con responsabilidad en una celebración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar una copa de vino con la cena",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el alcohol por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumir alcohol en exceso los fines de semana",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Consumir grandes cantidades de alcohol en un corto período de tiempo aumenta el riesgo de sufrir daños y de afectar el juicio."
+      },
+      {
+        "question": "¿Por qué se considera de riesgo beber para afrontar el estrés?",
+        "answers": [
+          {
+            "answer": "Resuelve todos los problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrolla resiliencia emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede generar dependencia y patrones poco saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Siempre lo recomiendan los médicos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Usar el alcohol como mecanismo de afrontamiento puede aumentar la dependencia emocional y conducir a la adicción."
+      },
+      {
+        "question": "¿Qué sugiere ocultar tu consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Estás siendo considerado/a",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podrías sentir vergüenza o culpa por tu consumo de alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disfrutas de la privacidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estás ahorrando dinero",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ocultar los hábitos de consumo de alcohol puede ser una señal de alerta de un comportamiento problemático."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una señal de pérdida de control sobre la bebida?",
+        "answers": [
+          {
+            "answer": "Beber solo en días festivos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limitarse a una sola bebida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Faltar frecuentemente al trabajo o cumplir con las responsabilidades debido al alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Optar por no beber",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol que interfiere con la vida diaria es una clara señal de conducta de riesgo."
+      },
+      {
+        "question": "¿Cuál es el beneficio de identificar las conductas de riesgo a tiempo?",
+        "answers": [
+          {
+            "answer": "Permite beber más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a evitar las consecuencias y a buscar ayuda antes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la popularidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la tolerancia al alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La detección temprana puede generar cambios positivos y reducir el riesgo de reincidencia."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reincidencia y Aumento de las Sanciones",
+    "description": "<p>Una segunda infracción por conducir bajo los efectos del alcohol no solo duplica los problemas, sino que conlleva sanciones legales más severas, suspensiones de licencia más prolongadas, mayores costos de seguro, programas de tratamiento obligatorios e incluso posible encarcelamiento. El sistema judicial toma en serio la reincidencia, considerándola una señal de que el individuo no ha realizado los cambios necesarios en su comportamiento.</p><p>Más allá de las consecuencias legales, una segunda infracción puede causar un mayor daño a sus relaciones personales, su empleo y su futuro en general. El mensaje es claro: cada infracción tiene un costo mayor y las infracciones continuas pueden afectar su vida de forma permanente. Reconocer este patrón a tiempo es clave para romperlo y evitar daños a largo plazo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué suele ocurrir con una segunda infracción por conducir bajo los efectos del alcohol en comparación con la primera?",
+        "answers": [
+          {
+            "answer": "Las sanciones disminuyen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las sanciones se vuelven más severas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las consecuencias son las mismas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recibe una advertencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La reincidencia muestra un patrón de comportamiento, lo que conlleva consecuencias legales más severas."
+      },
+      {
+        "question": "¿Cómo afecta una segunda condena por conducir bajo los efectos del alcohol a los privilegios de conducir?",
+        "answers": [
+          {
+            "answer": "Generalmente resulta en una suspensión de licencia más larga.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se obtiene un descuento en el seguro del auto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se borra el historial de manejo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto sobre la licencia.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El tiempo de suspensión de la licencia generalmente aumenta con cada infracción."
+      },
+      {
+        "question": "¿Cuál es una consecuencia no legal de una segunda condena por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Mejora del estatus social.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayores oportunidades laborales.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida de la confianza de familiares y amigos.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ascenso profesional más rápido.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las reincidencias pueden tensar las relaciones y dañar la reputación."
+      },
+      {
+        "question": "¿Por qué los tribunales imponen consecuencias más severas para los reincidentes?",
+        "answers": [
+          {
+            "answer": "Para fomentar la reincidencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para castigar sin motivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proteger la seguridad pública y promover el cambio de comportamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ahorrar tiempo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales buscan desalentar la continuación de conductas de riesgo aumentando la responsabilidad."
+      },
+      {
+        "question": "¿Qué podría requerirse tras una segunda condena por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Una simple disculpa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Participación en un programa de prevención o tratamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Indulto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Celebración comunitaria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de tratamiento suelen ser necesarios para abordar los problemas subyacentes."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este curso para reincidentes por conducir bajo los efectos del alcohol, tómate un momento para reconocer el progreso que has logrado: no solo al aprender los hechos, sino también al reflexionar sobre las decisiones que te trajeron hasta aquí y la dirección que ahora estás preparado para tomar.</p><p>Este curso no se trató solo de reglas y consecuencias. Se trató de ayudarte a reconectar con tus valores, comprender el verdadero impacto de conducir bajo los efectos del alcohol y desarrollar las herramientas para tomar decisiones más seguras e inteligentes en el futuro. Hemos explorado cómo el alcohol afecta la mente y el cuerpo, las consecuencias legales de las reincidencias y la importancia de la influencia de los demás, la concientización y la responsabilidad personal.</p><p>El cambio no ocurre de la noche a la mañana, pero cada paso cuenta. Al elegir participar en este curso, ya has dado un paso significativo hacia la responsabilidad y el crecimiento personal. Has demostrado tu disposición para afrontar verdades difíciles, reflexionar sobre tu comportamiento y elegir un mejor camino, no solo para ti, sino para todos los que comparten la carretera contigo.</p><p>Recuerda: no te definen tus errores, sino lo que haces después. Sigue aplicando lo que has aprendido, rodéate de personas que te apoyen en tu camino y nunca subestimes el poder de una buena decisión.</p><p>Gracias por tu compromiso con el cambio. Tu futuro está en tus manos: impúlsalo con propósito, claridad y atención.</p>",
+    "questions": []
+  }
+]

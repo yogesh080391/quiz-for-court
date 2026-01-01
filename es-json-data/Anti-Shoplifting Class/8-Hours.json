@@ -1,0 +1,940 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Da un paso hacia la responsabilidad y la integridad!</p><p>Cada decisión que tomamos refleja quiénes somos, y cuando se trata de hurto en tiendas, una mala decisión puede tener graves consecuencias. Este curso contra el hurto en tiendas está diseñado para ayudarte a comprender el impacto de esas decisiones, por qué son importantes y cómo puedes construir un futuro basado en la honestidad, el respeto y la responsabilidad.</p><p>A lo largo de este curso, explorarás las razones detrás del hurto en tiendas, las consecuencias legales y personales y, lo más importante, las habilidades necesarias para tomar decisiones positivas y respetuosas de la ley. Desde comprender la tentación y la presión social hasta aprender estrategias de autocontrol y razonamiento ético, este curso te brinda herramientas para un cambio real en tu vida.</p><p>Al participar en este cuestionario y seguir las lecciones, te comprometes con tu crecimiento personal y un mejor futuro. Comencemos y da el primer paso hacia una versión más responsable y empoderada de ti mismo/a.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender el impacto del hurto en tiendas",
+    "description": "<p>Para algunos, el hurto en tiendas puede parecer una infracción menor, pero tiene consecuencias de gran alcance que van más allá del acto inmediato. Los comerciantes pierden miles de millones de dólares anualmente debido a robos, lo que no solo afecta a su negocio, sino que también conlleva precios más altos para los clientes honestos. El hurto en tiendas también pone a los empleados en situaciones difíciles y puede dar lugar a medidas de seguridad más estrictas que afectan a todos.</p><p>A nivel personal, ser sorprendido robando en tiendas puede acarrear consecuencias legales, dañar la reputación y reducir las oportunidades futuras de empleo o educación. Más importante aún, puede generar un ciclo de comportamiento deshonesto difícil de romper. Comprender estas consecuencias es el primer paso para tomar mejores decisiones y evitar aquellas que pueden tener efectos negativos duraderos.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es uno de los principales efectos del hurto en tiendas en los negocios?",
+        "answers": [
+          {
+            "answer": "Aumenta las ganancias de la empresa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obliga a las empresas a bajar sus precios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera pérdidas financieras y precios más altos para los clientes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora el servicio al cliente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El hurto en tiendas provoca pérdidas económicas a las empresas, lo que a menudo resulta en precios más altos para compensar dichas pérdidas."
+      },
+      {
+        "question": "¿Cómo puede afectar el hurto en tiendas tus oportunidades futuras?",
+        "answers": [
+          {
+            "answer": "Mejora tu currículum",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede limitar tus opciones laborales y educativas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Garantiza ascensos futuros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te hace más confiable",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser sorprendido robando en tiendas puede aparecer en tus antecedentes penales y dificultar la obtención de empleo o la admisión a programas educativos."
+      },
+      {
+        "question": "¿Qué impacto tiene el hurto en tiendas en los empleados?",
+        "answers": [
+          {
+            "answer": "Les facilita el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce los controles de seguridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los expone a situaciones estresantes y riesgosas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la moral de los empleados",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los empleados pueden enfrentarse a confrontaciones o tener que lidiar con las consecuencias del robo, lo que aumenta el estrés laboral."
+      },
+      {
+        "question": "¿Por qué es importante comprender las consecuencias del hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Para evitar ser atrapado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aprender a robar mejor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones más informadas y responsables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para llamar la atención",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de las consecuencias ayuda a las personas a comprender el impacto general de sus acciones y fomenta una mejor toma de decisiones."
+      },
+      {
+        "question": "¿Qué suele ocurrir con los precios cuando el hurto en tiendas es un problema frecuente?",
+        "answers": [
+          {
+            "answer": "Los precios suben",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los precios se mantienen igual",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los precios bajan",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los precios desaparecen por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los comerciantes aumentan los precios para cubrir las pérdidas ocasionadas por los robos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias legales del hurto en tiendas",
+    "description": "<p>El hurto en tiendas se considera un delito en todos los estados, y ser atrapado puede tener importantes repercusiones legales. Dependiendo del valor de los artículos robados y de si se trata de la primera vez o de reincidencia, el hurto en tiendas puede clasificarse como delito menor o grave. Las penas pueden incluir multas, servicio comunitario, libertad condicional o incluso cárcel.</p><p>Además de las sanciones inmediatas, tener antecedentes penales puede afectarle durante años. Puede repercutir en su capacidad para encontrar trabajo, conseguir vivienda o acceder a ayudas financieras. Los jóvenes infractores pueden enfrentarse a medidas disciplinarias escolares o ser expulsados ​​de programas educativos. Es fundamental comprender que el sistema legal se toma el hurto en tiendas muy en serio y que las consecuencias pueden cambiarle la vida.</p>",
+    "questions": [
+      {
+        "question": "¿Qué tipo de delito se suele considerar el hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Infracción administrativa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Delito menor o grave, según el caso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Infracción de tránsito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Delito no punible",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El hurto en tiendas se clasifica según el valor de los artículos robados y los antecedentes penales."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una posible consecuencia legal del hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Servicio comunitario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una carta de felicitación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puntos extra en una solicitud de empleo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Artículos con descuento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las sanciones por hurto en tiendas pueden incluir servicio comunitario, entre otras penas legales."
+      },
+      {
+        "question": "¿Cómo puede afectar tu vida un antecedente penal por hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Puede hacerte más popular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede limitar tus oportunidades laborales y de vivienda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los empleadores lo ignorarán",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desaparece después de una semana",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los empleadores y arrendadores suelen revisar los antecedentes penales antes de ofrecer oportunidades laborales."
+      },
+      {
+        "question": "¿Qué puede sucederles a los estudiantes sorprendidos robando en tiendas?",
+        "answers": [
+          {
+            "answer": "Obtienen puntos extra",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son promovidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reciben becas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden enfrentar medidas disciplinarias o la expulsión",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las escuelas pueden castigar a los estudiantes sorprendidos robando en tiendas con la suspensión o la expulsión."
+      },
+      {
+        "question": "¿Por qué se debe tomar en serio el hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Porque es divertido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque puede acarrear consecuencias legales y personales negativas a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque todo el mundo lo hace",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque da recompensas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El hurto en tiendas puede tener graves consecuencias para la situación legal y las oportunidades futuras de una persona."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender la psicología detrás del hurto en tiendas",
+    "description": "<p>Muchas personas que hurtan en tiendas no lo hacen por necesidad. A menudo, las razones son emocionales o psicológicas. Algunas personas hurtan debido al estrés, la presión social, la búsqueda de emociones fuertes o como una forma de afrontar problemas personales. Otras pueden tener problemas de salud mental subyacentes, como la cleptomanía, que es un impulso compulsivo de robar.</p><p>Reconocer las causas profundas de este comportamiento es importante para romper el ciclo. Comprender los desencadenantes, practicar la autoconciencia y buscar ayuda cuando sea necesario puede marcar una gran diferencia. El hurto en tiendas no se trata solo de tomar algo sin pagar; a menudo revela problemas más profundos que requieren atención, apoyo y cambio.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una razón psicológica por la que algunas personas hurtan en tiendas?",
+        "answers": [
+          {
+            "answer": "Para ahorrar dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para afrontar el estrés emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ayudar a la tienda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para practicar el presupuesto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Problemas emocionales como el estrés o la ansiedad pueden llevar a algunas personas a hurtar en tiendas."
+      },
+      {
+        "question": "¿Qué es la cleptomanía?",
+        "answers": [
+          {
+            "answer": "Afición por las compras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una estrategia financiera",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un trastorno mental que implica el impulso compulsivo de robar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un tipo de sistema de seguridad en las tiendas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La cleptomanía es una condición en la que las personas tienen un impulso compulsivo de robar, a menudo sin necesidad."
+      },
+      {
+        "question": "¿Cómo puede la autoconciencia ayudar a prevenir el hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Hace que la gente compre más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a identificar los desencadenantes emocionales y a encontrar métodos de afrontamiento más saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta el robo por diversión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elimina todas las reglas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de los propios pensamientos y emociones puede conducir a un mejor control de los impulsos."
+      },
+      {
+        "question": "¿Por qué es importante comprender las razones detrás del comportamiento de hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Para mejorar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para sentirse justificado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para abordar las causas profundas y generar un cambio duradero",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar ser descubierto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender el porqué de las acciones ayuda a desarrollar comportamientos más saludables."
+      },
+      {
+        "question": "¿Qué papel puede desempeñar la presión social en el hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Puede impulsar a alguien a robar para encajar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desincentiva el robo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la toma de decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enseña responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El deseo de encajar en un grupo puede llevar a alguien a tomar malas decisiones como el hurto en tiendas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Estrategias para prevenir el hurto en tiendas",
+    "description": "<p>Prevenir el hurto en tiendas no se trata solo de evitar problemas legales; se trata de cultivar la autoconciencia, la regulación emocional y la toma de decisiones éticas. Muchas personas que hurtan en tiendas lo hacen impulsivamente, a menudo sin considerar plenamente las consecuencias. Desarrollar estrategias para controlar estos impulsos es fundamental.</p><p>Un enfoque eficaz es identificar los desencadenantes personales: situaciones o emociones que aumentan la probabilidad de hurtar en tiendas. Los desencadenantes comunes incluyen el estrés, la presión social o los sentimientos de insuficiencia. Al reconocer estos desencadenantes, las personas pueden desarrollar mecanismos de afrontamiento como la respiración profunda, buscar apoyo o participar en actividades alternativas.</p><p>Establecer límites y metas personales claros también puede disuadir el hurto en tiendas. Cuando las personas tienen un fuerte sentido de propósito y autoestima, es menos probable que realicen acciones que puedan poner en peligro su futuro. Además, buscar ayuda profesional, como asesoramiento o terapia, puede proporcionar herramientas para abordar los problemas subyacentes que contribuyen a este comportamiento.</p><p>Recuerda: el cambio es un proceso. Al comprometerse con el desarrollo personal y utilizar los recursos disponibles, las personas pueden superar el impulso de robar en tiendas y llevar una vida más plena.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un desencadenante emocional común que puede llevar a robar en tiendas?",
+        "answers": [
+          {
+            "answer": "Alegría",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Satisfacción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Emoción",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El estrés puede afectar el juicio y aumentar la probabilidad de comportamientos impulsivos como robar en tiendas."
+      },
+      {
+        "question": "¿Cómo puede ayudar a prevenir el robo en tiendas establecer metas personales?",
+        "answers": [
+          {
+            "answer": "Creando distracciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentando la toma de riesgos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumentando la presión social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentando un sentido de propósito y dirección",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Tener metas claras puede motivar a las personas a tomar decisiones que se alineen con el futuro que desean, reduciendo la tentación de involucrarse en comportamientos perjudiciales."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un mecanismo de afrontamiento eficaz para evitar robar en tiendas?",
+        "answers": [
+          {
+            "answer": "Ignorar el impulso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ejercicios de respiración profunda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aislarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suprimir las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La respiración profunda puede ayudar a controlar el estrés y reducir los impulsos, convirtiéndose en una herramienta útil para prevenir el hurto en tiendas."
+      },
+      {
+        "question": "¿Por qué es beneficioso buscar ayuda profesional para alguien que lucha contra el hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Garantiza el cese inmediato de la conducta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporciona herramientas para abordar los problemas subyacentes que contribuyen a la conducta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Elimina todas las consecuencias legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrece una solución rápida",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ayuda profesional puede descubrir y abordar las causas raíz, ofreciendo estrategias para cambiar la conducta de manera efectiva."
+      },
+      {
+        "question": "¿Qué papel juega la autoconciencia en la prevención del hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Ayuda a identificar los desencadenantes y a desarrollar estrategias de afrontamiento.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la emoción de robar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta el secretismo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminuye la responsabilidad personal.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de uno mismo permite reconocer situaciones o emociones que pueden llevar al hurto en tiendas y tomar medidas preventivas para evitarlo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Construyendo un futuro más allá del hurto en tiendas",
+    "description": "<p>Superar el hurto en tiendas implica mucho más que simplemente dejar de hacerlo; se trata de reconstruir la confianza, recuperar la autoestima y crear un camino positivo hacia el futuro. Reconocer el daño causado —a uno mismo, a los negocios y a la comunidad— es un paso fundamental en este proceso.</p><p>Reconstruir la confianza comienza con asumir la responsabilidad de los actos cometidos y reparar el daño cuando sea posible. Esto puede incluir disculparse con las personas afectadas, cumplir con las obligaciones legales o participar en actividades de servicio comunitario. Dichas acciones demuestran un compromiso con el cambio y pueden ayudar a sanar las relaciones.</p><p>Recuperar la autoestima es igualmente importante. Participar en actividades positivas, establecer y alcanzar metas personales y rodearse de personas que brinden apoyo puede reforzar el sentido de valía personal. La educación y el desarrollo de habilidades pueden abrir nuevas oportunidades, reduciendo la probabilidad de recaer en conductas pasadas.</p><p>En definitiva, construir un futuro más allá del hurto en tiendas requiere esfuerzo constante, resiliencia y la disposición para buscar ayuda cuando sea necesario. Con determinación y apoyo, las personas pueden superar los errores del pasado y llevar una vida plena y respetuosa de la ley.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un paso clave para reconstruir la confianza después de un hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Asumir la responsabilidad y reparar el daño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Negar el comportamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar a las personas afectadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las consecuencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer la falta y esforzarse por rectificarla es esencial para restaurar la confianza."
+      },
+      {
+        "question": "¿Cómo puede ayudar a alguien superar el hurto en tiendas el participar en actividades positivas?",
+        "answers": [
+          {
+            "answer": "Proporcionando distracciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reforzando la autoestima y el sentido de propósito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ocupando el tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitando consecuencias legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las actividades positivas pueden aumentar la confianza y reducir el atractivo de los comportamientos negativos."
+      },
+      {
+        "question": "¿Por qué es importante rodearse de personas que brinden apoyo en este contexto?",
+        "answers": [
+          {
+            "answer": "Pueden ofrecer oportunidades para robar en tiendas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden ofrecer apoyo financiero.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden ayudar a ocultar comportamientos pasados.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden brindar aliento y responsabilidad.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las relaciones de apoyo pueden motivar a las personas a mantener cambios positivos y evitar recaídas."
+      },
+      {
+        "question": "¿Qué papel juega la educación en la prevención de futuros robos en tiendas?",
+        "answers": [
+          {
+            "answer": "No tiene ningún impacto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede conducir a mejores oportunidades de empleo, reduciendo las presiones financieras.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta la competencia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta los niveles de estrés.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La educación puede abrir las puertas a empleos estables, disminuyendo la tentación de robar."
+      },
+      {
+        "question": "¿Qué es esencial para alguien que aspira a construir un futuro más allá del robo en tiendas?",
+        "answers": [
+          {
+            "answer": "Esfuerzo constante y resiliencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aislamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Olvidar el pasado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar todos los desafíos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Superar comportamientos del pasado requiere un compromiso continuo y la capacidad de recuperarse de los contratiempos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tomar mejores decisiones y buscar apoyo",
+    "description": "<p>Evitar el hurto en tiendas comienza con tomar decisiones conscientes y positivas, y reconocer cuándo buscar ayuda. Nunca es tarde para cambiar de rumbo. Ya sea que hayas hurtado antes o te sientas presionado a hacerlo, decidir parar es un paso importante. Asumir la responsabilidad, encontrar maneras saludables de manejar el estrés y rodearte de influencias positivas puede ayudarte a mantenerte en el camino correcto.</p><p>Puedes encontrar apoyo a través de consejería, programas comunitarios, recursos escolares o adultos de confianza. Nadie tiene que enfrentar los desafíos solo. Pedir ayuda es una señal de fortaleza, no de debilidad. Al comprometerte con tu crecimiento personal y ser responsable, puedes construir un futuro basado en la honestidad y el respeto propio.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una clave para evitar el hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Ignorar tus problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones conscientes y positivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir malas influencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Elegir hacer lo correcto y ser consciente de tus acciones ayuda a evitar conductas dañinas como el hurto en tiendas."
+      },
+      {
+        "question": "¿Qué debes hacer si sientes presión para robar en una tienda?",
+        "answers": [
+          {
+            "answer": "Ceder para encajar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar apoyo y alejarte de la situación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardar silencio y no hacer nada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fingir que no pasó nada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hablar con alguien y alejarte de situaciones negativas te ayuda a mantenerte fiel a tus valores."
+      },
+      {
+        "question": "¿A quién puedes acudir en busca de ayuda si tienes dificultades para controlar el impulso de robar?",
+        "answers": [
+          {
+            "answer": "Tu celebridad favorita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un guardia de seguridad de una tienda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adultos de confianza, orientadores escolares o programas de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desconocidos en internet",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas son fuentes confiables de orientación que pueden ayudarte a encontrar estrategias saludables para afrontar las dificultades."
+      },
+      {
+        "question": "¿Qué demuestra pedir ayuda?",
+        "answers": [
+          {
+            "answer": "Debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Deshonestidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortaleza y responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Falta de independencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar ayuda al enfrentar desafíos demuestra madurez y un deseo de superación."
+      },
+      {
+        "question": "¿Cómo puede ayudar rodearse de influencias positivas?",
+        "answers": [
+          {
+            "answer": "Hace que robar sea más divertido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la presión de grupo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta conductas de riesgo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a tomar mejores decisiones",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Estar rodeado de personas que respetan las reglas y te apoyan para hacer lo correcto te ayuda a mantenerte en un camino positivo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer y controlar la conducta impulsiva",
+    "description": "<p>La conducta impulsiva se refiere a las acciones que se realizan sin pensar detenidamente, a menudo en un arrebato. El hurto en tiendas a veces ocurre de esta manera: alguien puede no planear robar, pero lo hace impulsivamente debido a emociones como el estrés, la ira o la euforia. Reconocer cuándo se actúa por impulso puede ayudar a detenerse y tomar una mejor decisión.</p><p>Desarrollar estrategias de autocontrol, como respirar profundamente, contar hasta diez o hablar con alguien, puede reducir las decisiones impulsivas. Cuanto mejor comprenda sus desencadenantes emocionales y practique su control, menos probable será que actúe de maneras de las que se arrepienta después.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la conducta impulsiva?",
+        "answers": [
+          {
+            "answer": "Acciones cuidadosamente planeadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar sin pensar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conducta lenta y reflexiva",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La conducta impulsiva ocurre rápidamente y sin considerar las consecuencias."
+      },
+      {
+        "question": "¿Cómo puede la conducta impulsiva llevar al hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Ayuda a las personas a tomar mejores decisiones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que las personas se detengan a pensar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar robos impulsivos debido a emociones intensas.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Previene el robo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A veces, las personas roban por impulso cuando se sienten abrumadas por emociones como el estrés o la ira."
+      },
+      {
+        "question": "¿Cuál es una buena manera de controlar el comportamiento impulsivo?",
+        "answers": [
+          {
+            "answer": "Actuar rápidamente e ignorar las consecuencias.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar hondo y hacer una pausa antes de actuar.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir siempre el primer instinto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfadarse y culpar a los demás.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hacer una pausa permite pensar y elegir una mejor respuesta."
+      },
+      {
+        "question": "¿Por qué es importante reconocer los impulsos?",
+        "answers": [
+          {
+            "answer": "Ignorarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar las consecuencias y tomar decisiones más acertadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Impresionar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer los impulsos ayuda a prevenir malas decisiones y fomenta un mejor comportamiento."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una estrategia útil de autocontrol?",
+        "answers": [
+          {
+            "answer": "Contar hasta diez",
+            "isCorrect": true
+          },
+          {
+            "answer": "Gritar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar por impulso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Técnicas como contar ayudan a calmar las emociones y a prevenir acciones impulsivas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Resistir la presión de grupo y tomar decisiones independientes",
+    "description": "<p>La presión de grupo ocurre cuando las personas te influyen para que actúes de cierta manera con el fin de ser aceptado. En algunos casos, esta presión puede llevar a comportamientos riesgosos como el hurto en tiendas. Querer encajar en un grupo puede dificultar decir \"no\", incluso si sabes que algo está mal.</p><p>Aprender a defenderte, elegir amigos que apoyen tus valores y practicar cómo decir \"no\" son claves para resistir las influencias negativas. Los verdaderos amigos no te presionarán para que hagas algo que pueda meterte en problemas. Tomar decisiones independientes demuestra fortaleza y te ayuda a construir un futuro mejor.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Animar a otros a seguir las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "La influencia de amigos o compañeros para hacer algo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pensar por uno mismo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar las actividades grupales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo se da cuando las personas intentan influir en tu comportamiento para que encajes o seas aceptado."
+      },
+      {
+        "question": "¿Cómo puede la presión de grupo incitar al hurto en tiendas?",
+        "answers": [
+          {
+            "answer": "Enseña habilidades para administrar el dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a las personas a ser honestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede hacer que alguien sienta que debe robar para encajar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo puede llevar a malas decisiones como el hurto en tiendas."
+      },
+      {
+        "question": "¿Cuál es una buena manera de resistir la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Guardar silencio y seguir la corriente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elegir amigos que apoyen las buenas decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hacer lo que hacen los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reírse e ignorar la situación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las amistades positivas facilitan defender tus valores."
+      },
+      {
+        "question": "¿Qué demuestra tomar decisiones de forma independiente?",
+        "answers": [
+          {
+            "answer": "Debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortaleza y autoestima",
+            "isCorrect": true
+          },
+          {
+            "answer": "Rebeldía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser capaz de tomar tus propias decisiones demuestra confianza y responsabilidad."
+      },
+      {
+        "question": "¿Qué deberías decir si alguien te presiona para que robes en una tienda?",
+        "answers": [
+          {
+            "answer": "“Claro, solo esta vez.”",
+            "isCorrect": false
+          },
+          {
+            "answer": "“No quiero meterme en problemas.”",
+            "isCorrect": false
+          },
+          {
+            "answer": "“No, eso no es algo que yo haga.”",
+            "isCorrect": true
+          },
+          {
+            "answer": "“Tal vez más tarde.”",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un “no” firme y claro demuestra que te mantienes fiel a tus valores."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este curso contra el hurto en tiendas, esperamos que la experiencia le haya brindado más que solo información: se trata de autoconocimiento, responsabilidad y la posibilidad de tomar mejores decisiones para su futuro. El hurto en tiendas puede parecer un acto menor en el momento, pero sus consecuencias son amplias y duraderas.</p><p>A lo largo de este curso, hemos explorado el impacto real del hurto en tiendas en empresas, individuos y comunidades. Hemos examinado las consecuencias legales, los factores psicológicos desencadenantes y el costo personal que puede tener. Lo más importante es que usted ha comprendido cómo las decisiones, grandes o pequeñas, pueden moldear su futuro.</p><p>No se trata solo de evitar el castigo; se trata de construir una mentalidad basada en la integridad, la responsabilidad y el crecimiento personal. Cada decisión es una oportunidad para superar los errores del pasado y avanzar hacia un futuro del que pueda sentirse orgulloso.</p><p>Gracias por invertir en esta experiencia de aprendizaje. Que sea un paso importante, no solo hacia mejores decisiones, sino hacia una mejor versión de sí mismo. Sigue realizando cambios positivos, mantente fiel a tus valores y recuerda: eres capaz de mucho más de lo que crees.</p>",
+    "questions": []
+  }
+]

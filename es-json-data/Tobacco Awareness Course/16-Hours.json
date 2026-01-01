@@ -1,0 +1,1868 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Toma el control de tu salud, una decisión a la vez!</p><p>El consumo de tabaco afecta a millones de personas cada año, y las decisiones que tomamos hoy pueden tener un impacto duradero en nuestra salud, nuestras relaciones y nuestro futuro. Este curso de concientización sobre el tabaco está diseñado para educarte, empoderarte y animarte a analizar más detenidamente los riesgos y las realidades del consumo de tabaco.</p><p>A lo largo del curso, explorarás las consecuencias físicas, emocionales y sociales de la adicción al tabaco. Cubriremos la ciencia detrás de la nicotina, la influencia de la presión social y los efectos a largo plazo en tu cuerpo y mente. También aprenderás estrategias para resistir los desencadenantes, establecer metas saludables y tomar decisiones informadas que favorezcan un estilo de vida sin tabaco.</p><p>Al participar en estas lecciones interactivas y cuestionarios, desarrollarás el conocimiento y la confianza para tomar mejores decisiones, no solo sobre el tabaco, sino también sobre tu bienestar general. Comencemos este viaje hacia la concientización, la responsabilidad y un futuro más saludable.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Riesgos para la salud a corto y largo plazo del consumo de tabaco",
+    "description": "<p>El consumo de tabaco representa amenazas inmediatas y duraderas para la salud. A corto plazo, fumar puede provocar mal aliento, disminución de la función pulmonar, aumento de la frecuencia cardíaca y disminución del sentido del gusto y el olfato. Muchos consumidores también experimentan tos, fatiga e infecciones respiratorias frecuentes. Estos primeros signos pueden parecer leves, pero indican problemas más profundos en los sistemas vitales del cuerpo.</p><p>Los riesgos para la salud a largo plazo son mucho más graves. El consumo crónico de tabaco aumenta significativamente el riesgo de enfermedades cardíacas, accidentes cerebrovasculares, cáncer (especialmente cáncer de pulmón, boca y garganta) y enfermedad pulmonar obstructiva crónica (EPOC). Con el tiempo, fumar puede dañar casi todos los órganos del cuerpo, acortando la esperanza de vida y reduciendo la calidad de vida. Cuanto antes deje de fumar, más podrá reducir su riesgo y comenzar a recuperarse de los efectos nocivos del tabaco.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto a corto plazo del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Cáncer",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfermedad cardíaca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mal aliento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Accidente cerebrovascular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los efectos a corto plazo del consumo de tabaco incluyen mal aliento y disminución del sentido del gusto y del olfato."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un riesgo para la salud a largo plazo del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Fatiga",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfermedad pulmonar obstructiva crónica (EPOC)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumento temporal de la frecuencia cardíaca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La EPOC es una enfermedad pulmonar progresiva y a largo plazo, comúnmente causada por el tabaquismo."
+      },
+      {
+        "question": "¿Cómo afecta el tabaquismo a la esperanza de vida?",
+        "answers": [
+          {
+            "answer": "Aumenta los niveles de energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la esperanza de vida",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cura enfermedades leves",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El tabaco daña órganos vitales con el tiempo y puede provocar una muerte prematura."
+      },
+      {
+        "question": "¿Cuál es una señal temprana visible de alerta del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Accidente cerebrovascular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminución de la capacidad pulmonar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cáncer",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Fumar reduce la función pulmonar, lo que provoca disnea y fatiga."
+      },
+      {
+        "question": "¿Cuál es la mejor manera de reducir los riesgos a largo plazo relacionados con el tabaco?",
+        "answers": [
+          {
+            "answer": "Fumar con menos frecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar el ejercicio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cambiar a puros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar de fumar por completo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Dejar de fumar reduce significativamente los riesgos para la salud y permite que el cuerpo comience a recuperarse."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos de la nicotina en el cerebro y el cuerpo",
+    "description": "<p>La nicotina, la principal sustancia química adictiva del tabaco, llega rápidamente al cerebro al inhalarse o absorberse. Estimula la liberación de dopamina, un neurotransmisor asociado con el placer y la recompensa. Este efecto de bienestar puede generar dependencia, haciendo que el consumidor desee más tabaco para mantener la misma sensación. Con el tiempo, el cerebro se adapta a la nicotina para regular el estado de ánimo y aliviar el estrés.</p><p>En el cuerpo, la nicotina aumenta la frecuencia cardíaca y la presión arterial, contrae los vasos sanguíneos y altera la circulación. También reduce la sensibilidad a la insulina e interfiere con los niveles hormonales. Su consumo regular puede interrumpir el sueño, perjudicar la memoria y provocar ansiedad o depresión. Comprender los poderosos efectos de la nicotina es esencial para reconocer su influencia tanto en la mente como en el cuerpo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué neurotransmisor estimula la nicotina para crear una sensación de placer?",
+        "answers": [
+          {
+            "answer": "Dopamina",
+            "isCorrect": true
+          },
+          {
+            "answer": "Adrenalina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Serotonina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Acetilcolina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina desencadena la liberación de dopamina, lo que genera sensaciones placenteras y refuerza la adicción."
+      },
+      {
+        "question": "¿Qué efecto tiene la nicotina en el sistema cardiovascular?",
+        "answers": [
+          {
+            "answer": "Reduce la presión arterial",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminuye la frecuencia cardíaca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la frecuencia cardíaca y la presión arterial",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la circulación sanguínea",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina estimula el sistema nervioso, lo que provoca un aumento de la actividad cardíaca y la constricción de los vasos sanguíneos."
+      },
+      {
+        "question": "¿Cómo contribuye la nicotina a la adicción?",
+        "answers": [
+          {
+            "answer": "Mejora el sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Libera dopamina",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fortalece el sistema inmunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desintoxica el cuerpo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La sensación placentera que produce la liberación de dopamina hace que la nicotina sea adictiva."
+      },
+      {
+        "question": "¿Cuál es un posible efecto del consumo prolongado de nicotina en la salud mental?",
+        "answers": [
+          {
+            "answer": "Mayor estado de alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducción permanente de la ansiedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad y depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Calma permanente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo prolongado de nicotina puede alterar la química cerebral y agravar los problemas de salud mental."
+      },
+      {
+        "question": "¿Qué les sucede a los vasos sanguíneos cuando se consume nicotina?",
+        "answers": [
+          {
+            "answer": "Se expanden",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se fortalecen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se contraen",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se regeneran",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina provoca el estrechamiento de los vasos sanguíneos, lo que reduce la circulación y aumenta el esfuerzo cardíaco."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo afecta el tabaco a los sistemas respiratorio y cardiovascular",
+    "description": "<p>El humo del tabaco contiene sustancias químicas nocivas como el alquitrán, el monóxido de carbono y el formaldehído, que dañan el sistema respiratorio. Estas sustancias irritan los pulmones, provocando inflamación, bronquitis crónica y reducción de la función pulmonar. Los delicados tejidos de los pulmones se destruyen progresivamente, lo que dificulta la respiración y aumenta la vulnerabilidad a las infecciones.</p><p>El sistema cardiovascular también se ve afectado. Fumar reduce el suministro de oxígeno, endurece las arterias (ateroesclerosis) y aumenta el riesgo de coagulación. Con el tiempo, los fumadores se enfrentan a una mayor probabilidad de sufrir infartos, hipertensión arterial y accidentes cerebrovasculares. Incluso el consumo ocasional de tabaco puede dañar el corazón y los pulmones, lo que subraya la necesidad de dejarlo lo antes posible para una salud integral.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una afección respiratoria importante causada por el tabaquismo?",
+        "answers": [
+          {
+            "answer": "Artritis",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bronquitis crónica",
+            "isCorrect": true
+          },
+          {
+            "answer": "Insomnio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Diabetes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Fumar causa inflamación en los pulmones, lo que provoca bronquitis crónica."
+      },
+      {
+        "question": "¿Cómo afecta el tabaco al suministro de oxígeno en el cuerpo?",
+        "answers": [
+          {
+            "answer": "Aumenta los niveles de oxígeno",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el oxígeno debido al monóxido de carbono",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la absorción de oxígeno",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El monóxido de carbono del humo se une a la hemoglobina, disminuyendo el suministro de oxígeno."
+      },
+      {
+        "question": "¿Qué afección cardiovascular está relacionada con el tabaquismo?",
+        "answers": [
+          {
+            "answer": "Apendicitis",
+            "isCorrect": false
+          },
+          {
+            "answer": "Accidente cerebrovascular",
+            "isCorrect": true
+          },
+          {
+            "answer": "Asma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Migraña",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Fumar aumenta la presión arterial y la formación de coágulos, lo que aumenta el riesgo de ictus."
+      },
+      {
+        "question": "¿Qué les sucede a las arterias como resultado del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Se vuelven más flexibles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se curan más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se endurecen y se estrechan",
+            "isCorrect": true
+          },
+          {
+            "answer": "Permanecen inalteradas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las sustancias químicas del tabaco causan daño arterial, lo que contribuye a la aterosclerosis."
+      },
+      {
+        "question": "¿Qué efectos produce el tabaquismo crónico en el tejido pulmonar?",
+        "answers": [
+          {
+            "answer": "Lo fortalece.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promueve el crecimiento celular.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lo hace resistente a la contaminación.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Destruye el tejido pulmonar.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las sustancias químicas tóxicas del humo dañan y destruyen las células pulmonares sanas, lo que dificulta la respiración."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprensión del humo de segunda mano y del humo de tercera mano",
+    "description": "<p>El humo de segunda mano es la combinación del humo de la combustión de los productos de tabaco y el humo que exhala el fumador. Contiene más de 7000 sustancias químicas nocivas, cientos de las cuales son tóxicas y alrededor de 70 se sabe que causan cáncer. La exposición al humo de segunda mano puede provocar enfermedades cardíacas, infecciones pulmonares, ataques de asma e incluso el síndrome de muerte súbita del lactante (SMSL) en bebés.</p><p>El humo de tercera mano se refiere a los residuos que quedan en las superficies, la ropa y el cabello mucho después de haber dejado de fumar. Los niños, especialmente los que gatean, son particularmente vulnerables, ya que pueden ingerir toxinas al tocar o llevarse a la boca objetos contaminados. A diferencia del humo de segunda mano, el humo de tercera mano es invisible, lo que lo hace aún más peligroso debido a la falta de consciencia.</p>",
+    "questions": [
+      {
+        "question": "¿En qué consiste el humo de segunda mano?",
+        "answers": [
+          {
+            "answer": "Solo el humo del cigarrillo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo el aliento del fumador",
+            "isCorrect": false
+          },
+          {
+            "answer": "El humo del cigarrillo y la exhalación del fumador",
+            "isCorrect": true
+          },
+          {
+            "answer": "Contaminantes del aire",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El humo de segunda mano incluye tanto el humo del tabaco quemado como el humo exhalado."
+      },
+      {
+        "question": "¿Cuántas sustancias químicas presentes en el humo de segunda mano se sabe que causan cáncer?",
+        "answers": [
+          {
+            "answer": "5",
+            "isCorrect": false
+          },
+          {
+            "answer": "15",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alrededor de 70",
+            "isCorrect": true
+          },
+          {
+            "answer": "Más de 200",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El humo de segunda mano contiene aproximadamente 70 carcinógenos conocidos."
+      },
+      {
+        "question": "¿Qué es el humo de tercera mano?",
+        "answers": [
+          {
+            "answer": "Residuos tóxicos en superficies y telas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un fuerte olor a tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Humo que se dispersa al exterior",
+            "isCorrect": false
+          },
+          {
+            "answer": "Humo que afecta a una tercera persona en una habitación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El humo de tercera mano se refiere a las toxinas que quedan adheridas a los objetos después de fumar."
+      },
+      {
+        "question": "¿Quiénes son más vulnerables al humo de tercera mano?",
+        "answers": [
+          {
+            "answer": "Fumadores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adolescentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bebés y niños pequeños que gatean",
+            "isCorrect": true
+          },
+          {
+            "answer": "Atletas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños son más propensos a ingerir residuos nocivos al llevarse las manos a la boca."
+      },
+      {
+        "question": "¿Qué afección de salud no es causada directamente por el humo de segunda mano?",
+        "answers": [
+          {
+            "answer": "SMSL",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ataques de asma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cáncer",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de la capacidad pulmonar",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El humo de segunda mano daña los pulmones y aumenta el riesgo de asma e infecciones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Enfermedades relacionadas con el tabaco: Cáncer, EPOC, cardiopatías",
+    "description": "<p>El consumo de tabaco es la principal causa de muerte prevenible en todo el mundo y está relacionado con varias enfermedades graves. Las más comunes incluyen el cáncer de pulmón, el cáncer de garganta y el cáncer de boca. El tabaco también contribuye significativamente a la enfermedad pulmonar obstructiva crónica (EPOC), un grupo de afecciones pulmonares que obstruyen el flujo de aire y dificultan la respiración. Además, el consumo de tabaco daña el sistema cardiovascular, aumentando el riesgo de infartos, accidentes cerebrovasculares e hipertensión arterial. Estas afecciones suelen ser permanentes y pueden ser mortales. Reconocer la conexión entre el consumo de tabaco y estas enfermedades potencialmente mortales es clave para elegir un camino más saludable.</p>",
+    "questions": [
+      {
+        "question": "¿Qué tipo de cáncer se asocia más comúnmente con el consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Cáncer de piel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cáncer de colon",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cáncer de hígado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cáncer de pulmón",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Fumar es la principal causa de cáncer de pulmón debido a la inhalación de carcinógenos."
+      },
+      {
+        "question": "¿Qué enfermedad causa dificultad para respirar y está relacionada con el tabaquismo?",
+        "answers": [
+          {
+            "answer": "Gripe",
+            "isCorrect": false
+          },
+          {
+            "answer": "EPOC",
+            "isCorrect": true
+          },
+          {
+            "answer": "Anemia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo bronquitis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La EPOC es causada por el daño pulmonar a largo plazo causado por el tabaquismo e incluye afecciones como el enfisema."
+      },
+      {
+        "question": "¿Cómo afecta el tabaco al corazón?",
+        "answers": [
+          {
+            "answer": "Aumenta el riesgo de enfermedades cardíacas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la eficiencia cardíaca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el colesterol",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El tabaco daña las arterias y aumenta las probabilidades de infarto y accidente cerebrovascular."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una enfermedad relacionada con el tabaco?",
+        "answers": [
+          {
+            "answer": "Cáncer de garganta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfisema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tuberculosis",
+            "isCorrect": true
+          },
+          {
+            "answer": "Enfermedad cardíaca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Aunque es grave, la tuberculosis no está directamente causada por el tabaco."
+      },
+      {
+        "question": "¿Cuál es la mejor manera de prevenir las enfermedades relacionadas con el tabaco?",
+        "answers": [
+          {
+            "answer": "Reducir el consumo de azúcar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar de fumar o no empezar nunca",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hacer ejercicio a diario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar cigarrillos con filtro",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La manera más eficaz de prevenir las enfermedades relacionadas con el tabaco es evitar por completo el consumo de productos de tabaco."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consumo de tabaco en poblaciones vulnerables (bajos ingresos, salud mental, etc.)",
+    "description": "<p>El consumo de tabaco afecta desproporcionadamente a ciertas poblaciones vulnerables, como las personas con bajos ingresos, menor nivel educativo y quienes padecen trastornos de salud mental o por consumo de sustancias. Estos grupos suelen enfrentarse a la publicidad dirigida por la industria tabacalera, un acceso limitado a recursos para dejar de fumar y una mayor exposición a factores ambientales estresantes. Como resultado, presentan tasas de tabaquismo más altas y sufren más problemas de salud relacionados con el tabaco. Abordar el consumo de tabaco en estas poblaciones requiere intervenciones personalizadas, mayores servicios de apoyo y cambios en las políticas para reducir las disparidades en salud.</p>",
+    "questions": [
+      {
+        "question": "¿Qué grupo tiene más probabilidades de ser el objetivo de la publicidad del tabaco?",
+        "answers": [
+          {
+            "answer": "Profesionales con altos ingresos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atletas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Profesores universitarios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Personas con bajos ingresos y problemas de salud mental",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Históricamente, la industria tabacalera se ha dirigido a las poblaciones vulnerables mediante publicidad y promociones."
+      },
+      {
+        "question": "¿Por qué las personas con problemas de salud mental tienden a consumir más tabaco?",
+        "answers": [
+          {
+            "answer": "El tabaco ayuda a curar enfermedades mentales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Falta de acceso a apoyo y aumento del estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Son menos inteligentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disfrutan del sabor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niveles más altos de estrés y el acceso limitado a servicios de salud mental o para dejar de fumar contribuyen a mayores tasas de consumo."
+      },
+      {
+        "question": "¿Cuál es una estrategia clave para ayudar a las poblaciones vulnerables a dejar el tabaco?",
+        "answers": [
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo aumentar los precios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecer programas y apoyo personalizados para dejar de fumar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Promover salones de fumadores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas personalizados que abordan barreras específicas son esenciales para una intervención eficaz."
+      },
+      {
+        "question": "¿Cuál de las siguientes afirmaciones sobre el consumo de tabaco en poblaciones de bajos ingresos es verdadera?",
+        "answers": [
+          {
+            "answer": "Es menor que en los grupos de altos ingresos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tienen mayor acceso a ayudas para dejar de fumar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo afecta a las personas mayores.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es significativamente mayor que en los grupos con mayores recursos.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El consumo de tabaco es más frecuente en las poblaciones económicamente desfavorecidas debido a múltiples factores sociales y sistémicos."
+      },
+      {
+        "question": "¿Qué papel pueden desempeñar los programas comunitarios en la reducción del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Desalentar la comunicación.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promover la venta de tabaco.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyar las iniciativas de prevención y cesación.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las disparidades en salud.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas locales son vitales para ofrecer educación, recursos y apoyo adaptados a las necesidades de la comunidad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Costos económicos del consumo de tabaco (Salud, pérdida de productividad)",
+    "description": "<p>El consumo de tabaco supone una enorme carga financiera para las personas, las familias, los sistemas de salud y la sociedad. Solo en Estados Unidos, las enfermedades relacionadas con el tabaquismo cuestan más de 240 000 millones de dólares anuales en gastos médicos directos y más de 185 000 millones de dólares en pérdida de productividad. Los fumadores tienen mayor probabilidad de tomar días de baja por enfermedad, padecer enfermedades crónicas y morir prematuramente. Estos costos suelen ser asumidos por los contribuyentes a través de Medicaid y Medicare. Reducir el consumo de tabaco no solo mejora la salud, sino que también genera importantes ahorros económicos tanto a nivel personal como nacional.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un importante impacto económico del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Aumento de los costos de la atención médica",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disminución del gasto en entretenimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor asistencia escolar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor productividad laboral",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tratar las enfermedades relacionadas con el tabaquismo es extremadamente costoso para las personas y el sistema de salud."
+      },
+      {
+        "question": "¿Qué significa \"pérdida de productividad\" debido al consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Los fumadores pasan más tiempo en el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los fumadores son más creativos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los fumadores toman menos descansos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los fumadores faltan al trabajo por enfermedad o fallecen prematuramente",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La pérdida de productividad se refiere al ausentismo, la reducción del rendimiento laboral y la muerte prematura causados ​​por el tabaquismo."
+      },
+      {
+        "question": "¿Quién paga gran parte del costo de la atención médica asociado con las enfermedades relacionadas con el tabaco?",
+        "answers": [
+          {
+            "answer": "Las compañías tabacaleras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo los fumadores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los contribuyentes a través de programas públicos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los entrenadores físicos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas gubernamentales como Medicaid y Medicare cubren una parte significativa de los gastos de atención médica relacionados con el tabaquismo."
+      },
+      {
+        "question": "¿Cuál es el costo anual estimado de la atención médica por fumar en EE. UU.?",
+        "answers": [
+          {
+            "answer": "50 millones de dólares",
+            "isCorrect": false
+          },
+          {
+            "answer": "10 mil millones de dólares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más de 240 mil millones de dólares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menos de mil millones de dólares",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los costos de atención médica relacionados con el tabaquismo superan los 240 mil millones de dólares anuales en EE. UU."
+      },
+      {
+        "question": "¿Cómo puede la reducción del consumo de tabaco beneficiar a la economía?",
+        "answers": [
+          {
+            "answer": "Aumenta la venta de dulces",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce los costos de atención médica y aumenta la productividad laboral",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta el desempleo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la venta de tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Menos consumidores de tabaco se traducen en una fuerza laboral más saludable, lo que reduce los costos y mejora la producción."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Muertes relacionadas con el tabaco y estadísticas nacionales",
+    "description": "<p>El consumo de tabaco sigue siendo la principal causa de muerte prevenible en Estados Unidos, responsable de más de 480,000 muertes al año, incluidas las muertes por tabaquismo pasivo. Esto supera el total de muertes por alcohol, consumo de drogas ilegales, accidentes automovilísticos, suicidios y homicidios combinados. Fumar causa casi 1 de cada 5 muertes en el país. Estas alarmantes cifras reflejan el impacto mortal del tabaco y enfatizan la importancia de los esfuerzos continuos de prevención y cesación.</p>",
+    "questions": [
+      {
+        "question": "¿Cuántas muertes causa el consumo de tabaco anualmente en EE. UU.?",
+        "answers": [
+          {
+            "answer": "100,000",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más de 480,000",
+            "isCorrect": true
+          },
+          {
+            "answer": "1 millón",
+            "isCorrect": false
+          },
+          {
+            "answer": "25,000",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Según datos de los CDC, el consumo de tabaco está relacionado con más de 480,000 muertes en EE. UU. cada año."
+      },
+      {
+        "question": "¿Cuál de las siguientes causas causa más muertes en EE. UU. que el tabaco?",
+        "answers": [
+          {
+            "answer": "Consumo de drogas ilegales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Accidentes automovilísticos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguna de las anteriores",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las muertes relacionadas con el tabaco superan las causadas por drogas, alcohol, accidentes automovilísticos y violencia en conjunto."
+      },
+      {
+        "question": "¿Qué porcentaje de muertes en EE. UU. se deben al tabaquismo?",
+        "answers": [
+          {
+            "answer": "Aproximadamente el 5 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aproximadamente el 10 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aproximadamente el 20 %",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aproximadamente el 50 %",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Casi 1 de cada 5 muertes en EE. UU. se atribuye al tabaquismo."
+      },
+      {
+        "question": "¿Cuántas muertes se producen cada año en EE. UU. por el tabaquismo pasivo?",
+        "answers": [
+          {
+            "answer": "Aproximadamente 10 000",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aproximadamente 41 000",
+            "isCorrect": true
+          },
+          {
+            "answer": "Más de 100 000",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguna",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La exposición al tabaquismo pasivo provoca aproximadamente 41 000 muertes al año."
+      },
+      {
+        "question": "¿Qué sugieren las estadísticas nacionales sobre las tendencias del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Ha desaparecido por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Está aumentando rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sigue siendo un importante problema de salud pública",
+            "isCorrect": true
+          },
+          {
+            "answer": "No hay datos fiables disponibles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A pesar de los avances, el consumo de tabaco sigue cobrándose vidas y agotando recursos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Estrategias de marketing del tabaco y su impacto",
+    "description": "<p>Las tabacaleras invierten miles de millones de dólares al año en publicidad, promociones y patrocinios para atraer nuevos usuarios y fidelizar a los existentes. Estas estrategias de marketing suelen dirigirse a poblaciones vulnerables como los jóvenes, las comunidades de bajos ingresos y las minorías raciales. Las tácticas incluyen empaques llamativos, productos de tabaco con sabores y publicidad en tiendas minoristas o medios de entretenimiento. Las investigaciones demuestran que la exposición al marketing del tabaco aumenta significativamente la probabilidad de consumo, especialmente entre los adolescentes. El conocimiento de estas estrategias puede empoderar a las personas para tomar decisiones informadas.</p>",
+    "questions": [
+      {
+        "question": "¿A qué grupo se dirige con mayor intensidad el marketing del tabaco?",
+        "answers": [
+          {
+            "answer": "Jubilados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Jóvenes y adolescentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Personal sanitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Científicos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las tabacaleras suelen centrarse en los jóvenes para crear una base de clientes a largo plazo."
+      },
+      {
+        "question": "¿Por qué se comercializan los productos de tabaco con sabores de forma tan agresiva?",
+        "answers": [
+          {
+            "answer": "Son más saludables",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atraen más a los adultos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son más seguros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atraen a nuevos consumidores jóvenes",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los sabores enmascaran el sabor fuerte del tabaco, haciéndolo más atractivo para principiantes."
+      },
+      {
+        "question": "¿Dónde se ve todavía con frecuencia la publicidad del tabaco?",
+        "answers": [
+          {
+            "answer": "En dibujos animados infantiles",
+            "isCorrect": false
+          },
+          {
+            "answer": "En tiendas de conveniencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "En los tablones de anuncios de las escuelas públicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "En los frascos de medicamentos recetados",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El marketing en el punto de venta sigue siendo una de las herramientas promocionales más potentes de la industria tabacalera."
+      },
+      {
+        "question": "¿Qué efecto tiene la publicidad del tabaco en los jóvenes?",
+        "answers": [
+          {
+            "answer": "Los hace más resistentes al tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún impacto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los ayuda a dejar de fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la probabilidad de probar el tabaco",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las investigaciones demuestran que los jóvenes expuestos a la publicidad del tabaco tienen más probabilidades de empezar a consumir tabaco."
+      },
+      {
+        "question": "¿Cuál es una manera de reducir el impacto de la publicidad del tabaco?",
+        "answers": [
+          {
+            "answer": "Prohibir todos los anuncios de tabaco dirigidos a los jóvenes.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reducir los precios de los cigarrillos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar el consumo de tabaco.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promover el tabaco en las escuelas.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Unas regulaciones estrictas pueden evitar que los jóvenes se vean influenciados por la publicidad del tabaco."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tabaquismo y embarazo: Riesgos para la madre y el bebé.",
+    "description": "<p>Fumar durante el embarazo expone tanto a la madre como al feto a sustancias químicas nocivas. Aumenta el riesgo de aborto espontáneo, parto prematuro, bajo peso al nacer y problemas de desarrollo. El consumo de tabaco también reduce el suministro de oxígeno al feto y puede causar problemas de salud a largo plazo, como el síndrome de muerte súbita del lactante (SMSL). A pesar de los riesgos, muchas mujeres embarazadas tienen dificultades para dejar de fumar debido a la adicción. El apoyo y la educación son fundamentales para proteger la salud maternoinfantil.</p>",
+    "questions": [
+      {
+        "question": "¿Qué riesgos aumenta fumar durante el embarazo?",
+        "answers": [
+          {
+            "answer": "Mejor desarrollo cerebral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor peso al nacer",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor inmunidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nacimiento prematuro",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Fumar interfiere con el crecimiento fetal y, a menudo, provoca un parto prematuro."
+      },
+      {
+        "question": "¿Cómo afecta el tabaco al feto?",
+        "answers": [
+          {
+            "answer": "Aumenta el suministro de oxígeno",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el flujo sanguíneo y el oxígeno",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la inmunidad del bebé contra las enfermedades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la fortaleza ósea",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina y el monóxido de carbono reducen el oxígeno que recibe el feto, lo que afecta su desarrollo."
+      },
+      {
+        "question": "¿Qué es el SMSL, a menudo relacionado con el tabaquismo durante y después del embarazo?",
+        "answers": [
+          {
+            "answer": "Síndrome de Muerte Súbita del Lactante",
+            "isCorrect": true
+          },
+          {
+            "answer": "Síndrome de Diarrea Infantil Grave",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfermedad Grave por Estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Síndrome de Enfermedad Inflamatoria por Tabaquismo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El SMSL es una muerte infantil inexplicable, y el tabaquismo es un factor de riesgo importante."
+      },
+      {
+        "question": "¿Cuál es el efecto a largo plazo en los niños expuestos al tabaco en el útero?",
+        "answers": [
+          {
+            "answer": "Reflejos más rápidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de estatura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Problemas de aprendizaje y comportamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sin efectos a largo plazo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños expuestos al tabaco en el útero pueden sufrir dificultades de atención, comportamiento y aprendizaje."
+      },
+      {
+        "question": "¿Cuál es la opción más segura para una fumadora embarazada?",
+        "answers": [
+          {
+            "answer": "Usar solo cigarrillos electrónicos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducir a un cigarrillo al día",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar el tabaco por completo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usar tabaco de mascar en su lugar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Dejar de fumar por completo es lo más seguro tanto para la madre como para el bebé."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El rol de las políticas en el control del tabaco (impuestos, leyes antitabaco)",
+    "description": "<p>Las políticas de salud pública han desempeñado un papel crucial en la reducción del consumo de tabaco. Medidas como el aumento de los impuestos a los productos de tabaco, la imposición de entornos libres de humo, la restricción del acceso a los jóvenes y la exigencia de etiquetas de advertencia han reducido significativamente las tasas de tabaquismo. El aumento de los impuestos al tabaco reduce la asequibilidad, especialmente para los jóvenes. Las leyes antitabaco protegen a las personas del humo de segunda mano y promueven el abandono del tabaco. Estas políticas han demostrado ser una de las estrategias más eficaces para el control del tabaco en todo el mundo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una de las principales razones por las que se aumentan los impuestos al tabaco?",
+        "answers": [
+          {
+            "answer": "Para ayudar a las tabacaleras a obtener más beneficios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que el tabaco sea más asequible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir el tabaquismo, especialmente entre los jóvenes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para promover el tabaco saborizado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los precios más altos desincentivan el consumo de tabaco, especialmente entre los grupos sensibles a los precios, como los adolescentes."
+      },
+      {
+        "question": "¿Qué suelen prohibir las leyes antitabaco?",
+        "answers": [
+          {
+            "answer": "Fumar en hogares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fumar en espacios públicos cerrados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fumar al aire libre en parques",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fumar en su propio auto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas leyes protegen a los no fumadores y reducen la exposición al humo de segunda mano."
+      },
+      {
+        "question": "¿Cuál es un beneficio de las etiquetas de advertencia sobre el tabaco?",
+        "answers": [
+          {
+            "answer": "Mejoran el sabor de los cigarrillos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecen consejos de seguridad para fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Informan a los consumidores sobre los riesgos para la salud",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomentan el consumo de tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las advertencias gráficas y la información ayudan a las personas a comprender los peligros de fumar."
+      },
+      {
+        "question": "¿Cómo impactan las políticas sobre el tabaco en la salud pública?",
+        "answers": [
+          {
+            "answer": "Solo afectan a las tabacaleras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducen las tasas de tabaquismo y protegen a los no fumadores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumentan el consumo de tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacen que fumar parezca atractivo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Políticas como los impuestos y las leyes antitabaco son herramientas comprobadas para mejorar la salud pública."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de una política antitabaco exitosa?",
+        "answers": [
+          {
+            "answer": "Fomentar el muestreo gratuito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permitir fumar en espacios cerrados en las escuelas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Repartir cigarrillos gratis a adultos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prohibir la publicidad del tabaco y aumentar los precios",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las políticas integrales ayudan a reducir el consumo y los riesgos para la salud."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Licencias para la venta minorista de tabaco y restricciones de zonificación",
+    "description": "<p>Las licencias para la venta minorista de tabaco garantizan que solo los vendedores autorizados puedan vender productos de tabaco. Esto permite a los gobiernos supervisar y regular quién vende, lo que ayuda a aplicar leyes como las restricciones de edad mínima y la prohibición de productos de tabaco ilegales o no aprobados. Las restricciones de zonificación añaden un nivel adicional de protección al limitar la ubicación de los minoristas de tabaco cerca de lugares sensibles como escuelas, parques infantiles o centros de salud. Estas estrategias combinadas reducen la accesibilidad y la visibilidad del tabaco para los jóvenes y las comunidades marginadas, lo que en última instancia ayuda a prevenir la iniciación en el tabaco y a proteger la salud pública.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el propósito de las licencias para la venta minorista de tabaco?",
+        "answers": [
+          {
+            "answer": "Promocionar las marcas de tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rastrear y regular quién vende tabaco",
+            "isCorrect": true
+          },
+          {
+            "answer": "Permitir ventas sin supervisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducir los impuestos al tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las licencias ayudan a los gobiernos a hacer cumplir las leyes y limitar las ventas ilegales o a menores de edad."
+      },
+      {
+        "question": "Las leyes de zonificación están diseñadas para:",
+        "answers": [
+          {
+            "answer": "Permitir tiendas de tabaco cerca de escuelas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la venta de tabaco en espacios públicos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Restringir la apertura de tiendas de tabaco cerca de zonas sensibles para jóvenes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Promover la publicidad del tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas leyes reducen la visibilidad y la disponibilidad del tabaco para los jóvenes."
+      },
+      {
+        "question": "¿Por qué un minorista podría perder su licencia de tabaco?",
+        "answers": [
+          {
+            "answer": "Por vender comestibles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Por ofrecer descuentos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Por infringir las leyes de restricción de edad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Por anunciarse en periódicos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los minoristas deben cumplir las normas legales, incluyendo no vender a menores."
+      },
+      {
+        "question": "¿Cuál es un beneficio de las restricciones de zonificación?",
+        "answers": [
+          {
+            "answer": "Mayor comercialización del tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Más tabaquerías en las escuelas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Precios más bajos del tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor exposición de los jóvenes al tabaco",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Limitar los lugares donde se puede vender tabaco ayuda a prevenir que los jóvenes comiencen a fumar."
+      },
+      {
+        "question": "Otorgar licencias a los minoristas de tabaco permite a los gobiernos:",
+        "answers": [
+          {
+            "answer": "Promover el consumo de tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ocultar las ventas de tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer cumplir las regulaciones de manera más efectiva",
+            "isCorrect": true
+          },
+          {
+            "answer": "Vender cigarrillos en línea",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Garantiza que los vendedores cumplan las normas, incluyendo los límites de ubicación y los controles de edad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Regulación de los productos de tabaco por parte de la FDA",
+    "description": "<p>La Administración de Alimentos y Medicamentos de los Estados Unidos (FDA) desempeña un papel fundamental en la regulación de la fabricación, la comercialización y la venta de productos de tabaco. En virtud de la Ley de Prevención del Tabaquismo Familiar y Control del Tabaco, la FDA tiene la autoridad para establecer normas para los productos de tabaco, restringir el acceso de los jóvenes, prohibir etiquetas engañosas como \"light\" o \"suave\" y exigir advertencias sanitarias. Estas iniciativas buscan reducir el consumo de tabaco y proteger la salud pública, especialmente entre los jóvenes y las poblaciones vulnerables.</p>",
+    "questions": [
+      {
+        "question": "¿Qué ley otorgó a la FDA la autoridad para regular los productos de tabaco?",
+        "answers": [
+          {
+            "answer": "La Ley de Reforma del Tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "La Ley de Seguridad Sanitaria",
+            "isCorrect": false
+          },
+          {
+            "answer": "La Ley de Prevención del Tabaquismo Familiar y Control del Tabaco",
+            "isCorrect": true
+          },
+          {
+            "answer": "La Ley de Aire Limpio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta ley se aprobó en 2009 y otorgó a la FDA la facultad de regular los productos de tabaco."
+      },
+      {
+        "question": "¿Cuál de los siguientes productos está regulado por la FDA?",
+        "answers": [
+          {
+            "answer": "La comercialización y el etiquetado de los productos de tabaco",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cómo se cultiva el tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los impuestos al tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las zonas públicas para fumadores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La FDA garantiza que los productos de tabaco se comercialicen de forma veraz e incluyan advertencias sanitarias."
+      },
+      {
+        "question": "¿Qué término prohíbe la FDA en los paquetes de cigarrillos?",
+        "answers": [
+          {
+            "answer": "Natural",
+            "isCorrect": false
+          },
+          {
+            "answer": "Light",
+            "isCorrect": true
+          },
+          {
+            "answer": "Bold",
+            "isCorrect": false
+          },
+          {
+            "answer": "Classic",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Términos como \"light\" o \"mild\" son engañosos y sugieren menores riesgos para la salud, lo cual es falso."
+      },
+      {
+        "question": "¿Cómo protege la FDA a los jóvenes del tabaco?",
+        "answers": [
+          {
+            "answer": "Ofreciendo tabaco con descuento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promoviendo el consumo de tabaco en películas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentando el vapeo de sabores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prohibiendo el tabaco saborizado y limitando la publicidad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La FDA restringe los sabores para jóvenes y la publicidad dirigida a menores."
+      },
+      {
+        "question": "¿Cuál es un objetivo clave de la regulación del tabaco de la FDA?",
+        "answers": [
+          {
+            "answer": "Fomentar el cultivo de tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumentar las ventas de tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducir los daños relacionados con el tabaco",
+            "isCorrect": true
+          },
+          {
+            "answer": "Apoyar la publicidad del tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las regulaciones de la FDA están diseñadas para reducir el consumo de tabaco y mejorar la salud pública."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Dejar de fumar: Métodos y sistemas de apoyo",
+    "description": "<p>Dejar de fumar es un desafío, pero existen muchos métodos y sistemas de apoyo eficaces. Estos incluyen asesoramiento, líneas telefónicas de ayuda, terapia conductual, aplicaciones móviles, programas grupales e intervenciones médicas. El apoyo de familiares, amigos y profesionales de la salud aumenta las probabilidades de éxito. Combinar estrategias, como el uso de sustitutos de nicotina y el asesoramiento, puede mejorar considerablemente las tasas de abandono. El proceso puede ser difícil, pero dejar de fumar es posible y ofrece beneficios para la salud de por vida.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una forma comprobada de dejar de fumar?",
+        "answers": [
+          {
+            "answer": "Intentar dejar de fumar sin ayuda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Unirse a un grupo de apoyo o a una línea telefónica para dejar de fumar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fumar menos cigarrillos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar más alternativas al tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los grupos de apoyo y las líneas telefónicas para dejar de fumar ofrecen orientación y facilitan el éxito al dejar de fumar."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una estrategia recomendada para dejar de fumar?",
+        "answers": [
+          {
+            "answer": "Terapia conductual",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyo social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducción gradual",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cambiar a puros",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Cambiar a otro producto de tabaco no reduce los riesgos para la salud."
+      },
+      {
+        "question": "¿Cuál es el número de teléfono de la línea telefónica para dejar de fumar en EE. UU.?",
+        "answers": [
+          {
+            "answer": "1-800-STOP-DRUGS",
+            "isCorrect": false
+          },
+          {
+            "answer": "1-800-QUIT-NOW",
+            "isCorrect": true
+          },
+          {
+            "answer": "1-800-HELP-YOU",
+            "isCorrect": false
+          },
+          {
+            "answer": "1-800-FDA-INFO",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Este es un servicio gratuito que ofrece apoyo y recursos para dejar de fumar."
+      },
+      {
+        "question": "¿Cómo ayuda el apoyo social a alguien a dejar de fumar?",
+        "answers": [
+          {
+            "answer": "Crea presión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reemplaza la nicotina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Brinda ánimo y responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compra tabaco para la persona",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El ánimo de los seres queridos puede motivar y apoyar los intentos de dejar de fumar."
+      },
+      {
+        "question": "¿Por qué es útil tener un plan para dejar de fumar?",
+        "answers": [
+          {
+            "answer": "Asegura el fracaso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a identificar los desencadenantes y a hacer un seguimiento del progreso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dificulta dejar de fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta los antojos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un plan ayuda a mantenerse organizado y aumenta las posibilidades de dejar de fumar con éxito."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Terapias de Reemplazo de Nicotina (Parches, Chicles, etc.)",
+    "description": "<p>Las Terapias de Reemplazo de Nicotina (TRN) son herramientas que ayudan a las personas a dejar de fumar al reducir los síntomas de abstinencia y las ansias. Las formas comunes de TRN incluyen parches, chicles, pastillas, inhaladores y aerosoles nasales de nicotina. Estas terapias proporcionan una cantidad controlada de nicotina sin las sustancias químicas nocivas presentes en el humo del tabaco. Usar las TRN correctamente y combinarlas con terapia o apoyo conductual aumenta las probabilidades de dejar de fumar con éxito.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el propósito de la TRN?",
+        "answers": [
+          {
+            "answer": "Ofrecer una forma más económica de fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reemplazar los cigarrillos por puros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducir los síntomas de abstinencia al dejar de fumar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomentar un mayor consumo de tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La TRN proporciona nicotina sin el humo de tabaco nocivo, lo que facilita el proceso de dejar de fumar."
+      },
+      {
+        "question": "¿Cuál de estos es un ejemplo de TRN?",
+        "answers": [
+          {
+            "answer": "Cachimba",
+            "isCorrect": false
+          },
+          {
+            "answer": "Parche de nicotina",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cigarrillo de hierbas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tabaco de mascar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los parches son herramientas aprobadas por la FDA para liberar lentamente la nicotina al cuerpo."
+      },
+      {
+        "question": "¿Cómo se debe usar la TRN?",
+        "answers": [
+          {
+            "answer": "Como reemplazo completo de la terapia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una vez al mes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Con el consumo regular de cigarrillos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Junto con terapia y un plan para dejar de fumar",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Combinar la TRN con apoyo conductual produce mejores resultados."
+      },
+      {
+        "question": "¿Cuál es un efecto secundario común del chicle de nicotina?",
+        "answers": [
+          {
+            "answer": "Calvicie",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dolor de pecho",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dolor de mandíbula o hipo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pérdida de audición",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El chicle de nicotina puede causar efectos secundarios orales leves si no se usa correctamente."
+      },
+      {
+        "question": "¿Qué TRN libera la nicotina lentamente a través de la piel?",
+        "answers": [
+          {
+            "answer": "Espray nasal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Parche de nicotina",
+            "isCorrect": true
+          },
+          {
+            "answer": "Inhalador",
+            "isCorrect": false
+          },
+          {
+            "answer": "Chicle",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El parche proporciona una liberación constante de nicotina a través de la piel durante varias horas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprensión de los desencadenantes y las ansias",
+    "description": "<p>Los desencadenantes son situaciones, emociones o hábitos que inducen a una persona a consumir tabaco. Los desencadenantes comunes incluyen el estrés, el aburrimiento, el consumo de alcohol o estar rodeado de otros fumadores. Las ansias son impulsos breves pero intensos de fumar. Identificar los desencadenantes personales y desarrollar estrategias de afrontamiento, como la respiración profunda, el ejercicio o masticar chicle, puede ayudar a gestionar estos desafíos. Comprender y prepararse para las ansias es clave para dejar de fumar y mantenerse alejado del tabaco.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es un \"desencadenante\" en el contexto del consumo de tabaco?",
+        "answers": [
+          {
+            "answer": "Un tipo de medicamento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una razón para empezar a fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una herramienta para encender un cigarrillo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una situación que provoca el deseo de fumar",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los desencadenantes pueden ser señales emocionales, sociales o ambientales que provocan antojos."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un desencadenante común?",
+        "answers": [
+          {
+            "answer": "Beber agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Salir a correr",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beber alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar una siesta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol suele reducir el autocontrol y aumentar el deseo de fumar."
+      },
+      {
+        "question": "¿Cuál es una manera de controlar los antojos?",
+        "answers": [
+          {
+            "answer": "Fumar un cigarrillo \"más saludable\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar profundamente o salir a caminar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar la sensación hasta que empeore",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumir más tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las técnicas de distracción y reducción del estrés ayudan a controlar los antojos."
+      },
+      {
+        "question": "¿Cuánto suelen durar los antojos?",
+        "answers": [
+          {
+            "answer": "Unas horas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todo el día",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo unos minutos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Varios días",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Aunque intensos, los antojos suelen ser de corta duración y se pueden controlar."
+      },
+      {
+        "question": "¿Cuál es un beneficio de monitorear tus desencadenantes?",
+        "answers": [
+          {
+            "answer": "Dificulta dejar de fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a identificar patrones y a preparar respuestas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Incentiva a fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la motivación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer tus desencadenantes te permite evitarlos o controlarlos eficazmente."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este Curso de Concientización sobre el Tabaco, lo felicitamos por dar un paso significativo hacia una mayor salud, concienciación y responsabilidad personal. Este recorrido no solo le ha proporcionado información sobre los peligros del consumo de tabaco, sino que también le ha brindado herramientas para tomar decisiones más sólidas y saludables que se alinean con su bienestar a largo plazo.</p><p>A lo largo de este curso, ha explorado los graves riesgos para la salud del tabaco, desde sus efectos inmediatos en el cuerpo hasta su papel en enfermedades que alteran la vida como el cáncer, la EPOC y las enfermedades cardíacas. También ha adquirido una comprensión más clara de cómo la nicotina afecta el cerebro, los peligros del humo de segunda y tercera mano, y el impacto que el consumo de tabaco puede tener, no solo en usted, sino también en quienes lo rodean.</p><p>Pero el conocimiento es solo el comienzo. El verdadero poder reside en aplicar lo aprendido a su vida diaria, ya sea dejando el tabaco, ayudando a alguien a cambiar o simplemente tomando decisiones más informadas para el futuro.</p><p>Gracias por asistir, mantenerse comprometido y priorizar su salud. Tu esfuerzo de hoy podría ser el comienzo de un futuro libre de humo y empoderado. Sigue dando pasos, pequeños o grandes, hacia la vida que realmente mereces. Tienes todo lo necesario para respirar mejor, vivir más y predicar con el ejemplo.</p>",
+    "questions": []
+  }
+]

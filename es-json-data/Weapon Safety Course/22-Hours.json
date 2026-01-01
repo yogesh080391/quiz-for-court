@@ -1,0 +1,2564 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comencemos su camino hacia un manejo de armas más seguro!</p><p>Las armas exigen respeto, responsabilidad y una sólida base de conocimientos de seguridad. Tanto si es principiante como si busca refrescar sus habilidades, este curso de seguridad con armas está diseñado para ayudarle a desarrollar la mentalidad y las prácticas esenciales para un uso responsable de las armas.</p><p>En las siguientes secciones, abordaremos los principios básicos de seguridad, las técnicas de manejo adecuadas, las mejores prácticas de almacenamiento y situaciones reales para poner a prueba su conocimiento y criterio. Aprenderá a evaluar riesgos, prevenir accidentes y tomar decisiones que prioricen la seguridad en todo momento.</p><p>Al profundizar en este material y completar el cuestionario, fortalecerá su confianza, afinará su respuesta en momentos críticos y se convertirá en un manipulador de armas más responsable. Comencemos y comprométase a hacer de la seguridad su prioridad, siempre.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Reglas básicas de seguridad con armas de fuego",
+    "description": "<p>La seguridad con armas de fuego comienza con un conjunto de reglas fundamentales que todo propietario responsable debe seguir en todo momento, sin excepción. Estas reglas están diseñadas no solo para proteger al usuario, sino también a todos a su alrededor. Los principios básicos incluyen tratar cada arma como si siempre estuviera cargada, nunca apuntar el cañón a nada que no se vaya a disparar, mantener el dedo alejado del gatillo hasta estar listo para disparar y estar siempre seguro del objetivo y de lo que se encuentra más allá.</p><p>Seguir estas reglas requiere disciplina, conciencia y un profundo respeto por el poder destructivo de las armas de fuego. La negligencia o la complacencia, por breve que sea, pueden tener consecuencias irreversibles. Ya sea en casa, en un campo de tiro o en una situación de alto estrés, estas reglas de seguridad deben permanecer presentes en su mente. Aprenderlas es solo el principio; la verdadera seguridad se logra practicándolas de forma constante y sin concesiones.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la regla más importante de seguridad con armas de fuego?",
+        "answers": [
+          {
+            "answer": "Mantenga siempre el arma limpia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nunca apunte al cielo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Siempre mantén el arma como si estuviera cargada.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mantén tu arma visible en todo momento.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta regla ayuda a prevenir disparos negligentes y refuerza la precaución en todo momento."
+      },
+      {
+        "question": "¿Cuándo debes tener el dedo en el gatillo?",
+        "answers": [
+          {
+            "answer": "Al apuntar al objetivo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "En cuanto levantes el arma.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo cuando estés listo para disparar.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Al limpiar el arma.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener el dedo alejado del gatillo hasta que estés listo para disparar ayuda a prevenir disparos accidentales."
+      },
+      {
+        "question": "¿Por qué debes saber qué hay detrás del objetivo antes de disparar?",
+        "answers": [
+          {
+            "answer": "Para detectar fauna silvestre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar impactar objetos o personas no deseadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para impresionar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para probar su campo de tiro",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las balas pueden sobrepasar el objetivo y causar daños no deseados."
+      },
+      {
+        "question": "¿Cuál de estas NO forma parte de las reglas básicas de seguridad con armas de fuego?",
+        "answers": [
+          {
+            "answer": "Guarde la munición en un contenedor separado con llave.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apunte siempre la boca del cañón hacia una dirección segura.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantenga el arma cargada para un acceso rápido.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esté seguro de su objetivo y de lo que hay detrás.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las armas de fuego deben estar descargadas cuando no se usen, especialmente durante el almacenamiento."
+      },
+      {
+        "question": "¿Qué significa mantener la boca del cañón hacia una dirección segura?",
+        "answers": [
+          {
+            "answer": "Apuntar hacia arriba o a los pies",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apuntar hacia un tope seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sostenerlo por encima de la cabeza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apuntar a alguien para indicar que está descargado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una dirección segura garantiza que no se produzcan lesiones ni daños si el arma se dispara."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Procedimientos de Manejo Seguro",
+    "description": "<p>Los procedimientos de manejo seguro garantizan que las armas de fuego se operen de forma que se eviten disparos accidentales y lesiones. Estos procedimientos no son solo pasos técnicos, sino hábitos que se forman mediante acciones constantes y deliberadas. Ya sea que recoja un arma de fuego, se la pase a alguien, la cargue o descargue, o verifique su estado, existe una manera correcta y segura de hacerlo.</p><p>Siempre comience por asegurarse de que el arma de fuego esté apuntando hacia una dirección segura. Al recibir un arma de alguien, verifique que el mecanismo esté abierto y que el arma esté descargada. Nunca dé por sentado que un arma de fuego es segura; verifíquela. Mantenga la disciplina en el gatillo manteniendo el dedo fuera del guardamonte hasta que esté listo para disparar. Estos protocolos también incluyen cómo portar un arma de fuego de forma segura, asegurándose de tener control sobre ella en todo momento.</p><p>El manejo seguro se vuelve instintivo mediante la repetición y el entrenamiento. Es especialmente vital en entornos desconocidos o rodeado de otras personas, donde un descuido puede derivar en una tragedia. Dominar el manejo seguro es una responsabilidad fundamental para todo propietario de armas.</p>",
+    "questions": [
+      {
+        "question": "¿Qué debe hacer antes de entregar un arma de fuego a alguien?",
+        "answers": [
+          {
+            "answer": "Descárguela y abra el mecanismo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Muéstrele cómo dispararla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cargue primero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apunte al suelo y pásela rápidamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Demuestre siempre que el arma de fuego es segura antes de pasársela a otra persona."
+      },
+      {
+        "question": "¿Cómo debe comprobar si un arma de fuego está cargada?",
+        "answers": [
+          {
+            "answer": "Agítela",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apriete el gatillo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Inspeccione visual y físicamente la recámara",
+            "isCorrect": true
+          },
+          {
+            "answer": "Apunte a un objetivo y compruebe si dispara",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Abra el mecanismo e inspeccione la recámara y el cargador para ver si hay munición."
+      },
+      {
+        "question": "¿Cuál es la forma más segura de portar un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Cargada con el seguro quitado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Con el cañón apuntando hacia abajo o hacia arriba, sin tocar el gatillo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Escondida en la cintura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sujetada por el gatillo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esto garantiza el control y evita un disparo accidental."
+      },
+      {
+        "question": "¿Cuándo se debe manipular un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Solo cuando se está solo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando se tiene curiosidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo cuando se está entrenado y en un entorno seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "En cualquier momento, siempre que se vea bien",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las armas de fuego solo deben manipularse con el conocimiento y la precaución adecuados."
+      },
+      {
+        "question": "¿Cuál es el propósito de revisar el mecanismo de acción antes de manipular un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Para admirar su diseño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ajustar la mira",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para asegurar que esté segura y sin carga",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para cargarla rápidamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Siempre revise la acción para verificar el estado del arma antes de usarla."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Almacenamiento de Armas y Control de Acceso",
+    "description": "<p>El almacenamiento adecuado y el control de acceso son aspectos cruciales para la tenencia responsable de armas de fuego, especialmente en hogares con niños, personas sin capacitación o con problemas de salud mental. Almacenar las armas de fuego de forma segura ayuda a prevenir el uso no autorizado, robos, accidentes y tragedias.</p><p>Las armas de fuego siempre deben almacenarse descargadas en un contenedor cerrado con llave, como una caja fuerte para armas, y nunca deben ser accesibles a personas sin la debida autorización. Las municiones deben almacenarse por separado, idealmente en su propio contenedor cerrado con llave. Dispositivos de seguridad adicionales, como seguros de gatillo o candados de cable, brindan una capa adicional de protección.</p><p>Las soluciones de seguridad modernas incluyen cajas fuertes biométricas, que permiten un acceso rápido y seguro solo a usuarios autorizados. En muchos estados, las leyes exigen estas precauciones por reglamento, y el incumplimiento puede resultar en cargos penales. Más allá de la legalidad, el almacenamiento seguro es un deber moral para garantizar que las armas de fuego no caigan en malas manos ni causen daños involuntarios.</p><p>El control de acceso no se trata solo de guardar las cosas bajo llave, sino de educar a los miembros de la familia, establecer límites estrictos y asegurarse de que todos comprendan los riesgos y las normas sobre las armas de fuego en el hogar.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la forma más segura de guardar un arma de fuego en casa?",
+        "answers": [
+          {
+            "answer": "Debajo del colchón",
+            "isCorrect": false
+          },
+          {
+            "answer": "En un estante alto",
+            "isCorrect": false
+          },
+          {
+            "answer": "En una caja fuerte con llave",
+            "isCorrect": true
+          },
+          {
+            "answer": "En un cajón de la mesita de noche",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las cajas fuertes para armas proporcionan acceso seguro y restringido solo a personas autorizadas."
+      },
+      {
+        "question": "¿Dónde se deben guardar las municiones?",
+        "answers": [
+          {
+            "answer": "En el arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "En un contenedor separado con llave",
+            "isCorrect": true
+          },
+          {
+            "answer": "Junto al arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "En el coche",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Guardar las municiones por separado añade una capa adicional de seguridad."
+      },
+      {
+        "question": "¿Qué es un candado para armas?",
+        "answers": [
+          {
+            "answer": "Un dispositivo para cerrar el estuche de un arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un mecanismo que impide que un arma se dispare",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un tipo de caja de almacenamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una cerradura para la puerta principal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las cerraduras para armas evitan disparos accidentales cuando están colocadas."
+      },
+      {
+        "question": "¿Quién debería tener acceso a las armas de fuego que guarda?",
+        "answers": [
+          {
+            "answer": "Amigos y vecinos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cualquier persona en su hogar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo personas autorizadas y capacitadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Todos los mayores de 18 años",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Limitar el acceso previene el uso indebido o el disparo accidental."
+      },
+      {
+        "question": "¿Por qué es importante guardar las armas de fuego de forma segura, incluso cuando no están cargadas?",
+        "answers": [
+          {
+            "answer": "Hace que el arma de fuego luzca mejor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es un requisito legal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar la manipulación o el manejo no autorizado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para no olvidar dónde está",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Incluso las armas descargadas pueden ser mal utilizadas si se manipulan incorrectamente."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprensión de los tipos de armas y sus funciones",
+    "description": "<p>Existen varios tipos de armas de fuego, cada uno diseñado para propósitos específicos y con un funcionamiento único. Conocer las diferencias entre ellos es crucial para manejarlos de forma segura y eficaz. Las categorías más comunes incluyen pistolas (como revólveres y pistolas semiautomáticas), rifles (de cerrojo, semiautomáticos y de palanca) y escopetas (de corredera, semiautomáticas y de quiebre).</p><p>Un revólver utiliza un cilindro giratorio para almacenar la munición, mientras que una pistola semiautomática carga las balas automáticamente desde un cargador después de cada disparo. Los rifles se utilizan a menudo para tiro de precisión y caza, y ofrecen mayor alcance y precisión. Las escopetas, en cambio, son eficaces a corta distancia y utilizan cartuchos que liberan múltiples perdigones o balas.</p><p>Cada tipo de arma de fuego tiene sus propias técnicas de manejo, procedimientos de carga, mecanismos de seguridad y consideraciones sobre la gestión del retroceso. Usar el tipo de munición incorrecto o no comprender el funcionamiento de un arma puede provocar fallos de funcionamiento peligrosos o accidentes.</p><p>Comprender estas distinciones ayuda a los usuarios a tomar decisiones informadas, garantizar un manejo seguro y cumplir con las restricciones legales aplicables a tipos específicos de armas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la principal diferencia entre una semiautomática y un revólver?",
+        "answers": [
+          {
+            "answer": "Los revólveres son más silenciosos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las semiautomáticas se cargan y expulsan automáticamente.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las semiautomáticas no necesitan balas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los revólveres disparan agua.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las semiautomáticas utilizan gas o energía de retroceso para ciclar la acción después de cada disparo."
+      },
+      {
+        "question": "¿Qué tipo de arma de fuego suele utilizar un cargador?",
+        "answers": [
+          {
+            "answer": "Escopeta de corredera.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rifle de un solo tiro.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pistola semiautomática.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Revólver.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las semiautomáticas suelen utilizar cargadores para introducir la munición en la recámara."
+      },
+      {
+        "question": "¿Qué tipo de arma de fuego tiene un cilindro que gira con cada disparo?",
+        "answers": [
+          {
+            "answer": "Rifle",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escopeta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Semiautomática",
+            "isCorrect": false
+          },
+          {
+            "answer": "Revólver",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Un revólver utiliza un cilindro giratorio para cargar las balas en la recámara."
+      },
+      {
+        "question": "¿Cuál es el propósito del patrón de dispersión de una escopeta?",
+        "answers": [
+          {
+            "answer": "Reducir el retroceso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejorar la precisión a larga distancia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dar en blancos móviles a corta distancia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dañar el cañón del arma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las escopetas son ideales para corta distancia debido a su dispersión de perdigones."
+      },
+      {
+        "question": "¿Qué arma de fuego se usa típicamente para precisión a larga distancia?",
+        "answers": [
+          {
+            "answer": "Escopeta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Revólver",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rifle de cerrojo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pistola semiautomática",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los rifles de cerrojo ofrecen alta precisión y control para disparos a larga distancia."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Mantenimiento e inspección de armas de fuego",
+    "description": "<p>El mantenimiento y la inspección regulares son esenciales para la tenencia segura y responsable de armas de fuego. Un arma de fuego mal mantenida puede fallar en momentos críticos, aumentando el riesgo de accidentes, fallos de disparo y daños. La suciedad, la acumulación de carbón, el óxido y las piezas desgastadas pueden afectar el funcionamiento de un arma, haciéndola potencialmente insegura.</p><p>Una rutina de limpieza adecuada implica desmontar el arma de fuego según las instrucciones del fabricante, utilizar herramientas de limpieza y disolventes aprobados e inspeccionar cuidadosamente cada pieza. Las áreas clave que se deben revisar incluyen el cañón, el percutor, la corredera, el extractor y el cargador. La limpieza no solo mantiene la funcionalidad, sino que también prolonga la vida útil del arma.</p><p>Antes de comenzar cualquier tarea de mantenimiento, asegúrese siempre de que el arma de fuego esté descargada. Retire toda la munición de la habitación y confirme visual y físicamente que la recámara esté vacía. Si observa grietas, desgaste anormal o problemas mecánicos, deje de usar el arma de fuego y consulte a un armero certificado.</p><p>El mantenimiento rutinario es una medida preventiva que refleja el compromiso del propietario con la seguridad y la preparación. Garantiza la fiabilidad de su arma de fuego cuando más la necesita y su seguridad cuando no la usa.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante el mantenimiento regular de las armas de fuego?",
+        "answers": [
+          {
+            "answer": "Mantiene el arma reluciente.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el ruido.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Previene fallos de funcionamiento y aumenta la seguridad.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Acorta el cañón.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El mantenimiento regular garantiza un funcionamiento fiable y prolonga la vida útil del arma de fuego."
+      },
+      {
+        "question": "¿Cuándo debe limpiar su arma de fuego?",
+        "answers": [
+          {
+            "answer": "Una vez al año.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si se moja.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Después de cada uso.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Antes de venderla.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Limpiar después de usarla previene la acumulación de suciedad que puede afectar su rendimiento."
+      },
+      {
+        "question": "¿Cuál es el primer paso para limpiar un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Engrasar el cañón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retirar la munición y comprobar que esté descargada",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pulir la empuñadura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desmontar el arma cargada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La seguridad es lo primero: siempre descargue y verifique antes de comenzar la limpieza."
+      },
+      {
+        "question": "¿Qué herramienta se usa comúnmente para limpiar el cañón de un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Cepillo de dientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bolita de algodón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cepillo para el ánima",
+            "isCorrect": true
+          },
+          {
+            "answer": "Papel de lija",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los cepillos para el ánima están diseñados para eliminar la suciedad y los residuos del interior del cañón."
+      },
+      {
+        "question": "¿Qué debe hacer si nota una grieta o daño durante la inspección?",
+        "answers": [
+          {
+            "answer": "Seguir usando el arma de fuego",
+            "isCorrect": false
+          },
+          {
+            "answer": "Intentar repararla usted mismo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorarla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar de usarla y que la inspeccione un profesional",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los daños pueden comprometer la seguridad; Sólo un profesional cualificado debe evaluarlo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conceptos básicos de munición",
+    "description": "<p>Comprender la munición es fundamental para el uso seguro y eficaz de las armas de fuego. La munición viene en varios tipos y calibres, y usar el tipo incorrecto puede causar lesiones graves o incluso dañar el arma. Una munición típica consta de cuatro componentes principales: el casquillo, el fulminante, el propelente (pólvora) y el proyectil (bala). Cada tipo de arma de fuego está diseñado para funcionar con un calibre o calibre de munición específico.</p><p>Siempre debe consultar el cañón o el manual de instrucciones de su arma para confirmar el tipo de munición correcto. Usar munición vieja, dañada o almacenada incorrectamente puede provocar fallos de disparo, descargas detonantes o explosiones. Los diferentes tipos de munición sirven para distintos propósitos (tiro al blanco, caza, defensa personal) y varían en potencia, precisión y alcance.</p><p>La seguridad también incluye el almacenamiento de la munición: debe mantenerse en un lugar fresco y seco, separado de las armas de fuego y fuera del alcance de usuarios no autorizados. Aprender cómo funciona la munición le brinda mayor control, garantiza la seguridad y aumenta la confianza en el uso de las armas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el orden correcto de los componentes en un cartucho típico?",
+        "answers": [
+          {
+            "answer": "Bala, mira telescópica, culata, fulminante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vaina, fulminante, propelente, bala",
+            "isCorrect": true
+          },
+          {
+            "answer": "Recámara, gatillo, cartucho, calibre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bala, empuñadura, mira, pólvora",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos son los cuatro componentes que componen un cartucho completo."
+      },
+      {
+        "question": "¿A qué se refiere el término \"calibre\"?",
+        "answers": [
+          {
+            "answer": "El tamaño de la empuñadura del arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "El peso de la bala",
+            "isCorrect": false
+          },
+          {
+            "answer": "El diámetro del cañón y la bala",
+            "isCorrect": true
+          },
+          {
+            "answer": "El tipo de gatillo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El calibre mide el diámetro del cañón y debe coincidir con el tamaño de la munición utilizada."
+      },
+      {
+        "question": "¿Por qué es peligroso usar munición incorrecta en un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Puede resultar en un mayor tiempo de recarga.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podría dañar el arma o causar lesiones.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumentará el peso del arma.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a que el arma dispare más rápido.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La munición incompatible puede causar fallos peligrosos, incluyendo explosiones."
+      },
+      {
+        "question": "¿Qué es una \"carga detonadora\"?",
+        "answers": [
+          {
+            "answer": "Una bala de alta potencia utilizada en competición.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una bala que se aloja en el cañón debido a la baja presión.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un tipo de seguro en la munición.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un cargador extendido para escopetas.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las cargas detonadoras son peligrosas porque pueden bloquear el cañón y provocar la explosión de la siguiente bala."
+      },
+      {
+        "question": "¿Dónde se debe almacenar la munición?",
+        "answers": [
+          {
+            "answer": "En el mismo estuche que el arma cargada",
+            "isCorrect": false
+          },
+          {
+            "answer": "En un lugar húmedo y oscuro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Separado de las armas de fuego, en un lugar seguro y seco",
+            "isCorrect": true
+          },
+          {
+            "answer": "Debajo de una almohada para un acceso rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El almacenamiento adecuado reduce el riesgo de accidentes, daños y acceso no autorizado."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Responsabilidades legales de la propiedad de armas",
+    "description": "<p>Poseer un arma de fuego conlleva serias responsabilidades legales que van mucho más allá de simplemente saber disparar. Como propietario de un arma, usted es responsable de cómo se guarda, porta y utiliza su arma. En muchas jurisdicciones, el incumplimiento de las leyes de registro, transporte, porte oculto y almacenamiento seguro puede dar lugar a cargos penales, incluso si nadie resulta herido.</p><p>Las responsabilidades legales también incluyen comprender las leyes de defensa personal de su estado, saber cuándo y dónde se pueden disparar armas de fuego legalmente y garantizar que personas no autorizadas, como menores o delincuentes, no tengan acceso a su arma. También debe mantenerse informado, ya que las leyes de armas varían ampliamente de un estado a otro y pueden cambiar con el tiempo.</p><p>Además de las leyes estatales y locales, las regulaciones federales se aplican a todos los propietarios de armas, incluyendo la verificación de antecedentes y las restricciones sobre ciertos tipos de armas de fuego. La propiedad responsable significa mantenerse informado, actuar con cautela y priorizar siempre la seguridad pública.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una de las principales responsabilidades legales de la propiedad de armas de fuego?",
+        "answers": [
+          {
+            "answer": "Prestar armas de fuego libremente a amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asegurarse de que usuarios no autorizados puedan acceder a ellas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Almacenamiento seguro para evitar el acceso de terceros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mantener el arma cargada en todo momento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El almacenamiento seguro es una responsabilidad tanto legal como moral."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO suele ser un requisito de la ley federal de armas de fuego?",
+        "answers": [
+          {
+            "answer": "Verificación de antecedentes para la mayoría de las compras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Portación abierta en todos los estados de EE. UU.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Restricciones sobre los tipos de armas de fuego",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prohibición para ciertas personas (por ejemplo, delincuentes)",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de portación abierta varían según el estado; no es un requisito federal."
+      },
+      {
+        "question": "¿Qué puede suceder si un menor accede a un arma de fuego sin seguro?",
+        "answers": [
+          {
+            "answer": "Se podrían emprender acciones legales contra el propietario.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo es preocupante si la usan.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El arma se bloqueará sola.",
+            "isCorrect": false
+          },
+          {
+            "answer": "La responsabilidad recae únicamente en los padres del niño.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos estados tienen leyes de prevención del acceso infantil que responsabilizan a los propietarios de armas."
+      },
+      {
+        "question": "¿Por qué es importante mantenerse al día sobre las leyes de armas?",
+        "answers": [
+          {
+            "answer": "Las leyes rara vez cambian, por lo que no es importante.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las leyes cambian con el tiempo y varían según el estado.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo los comerciantes deben conocer las leyes.",
+            "isCorrect": false
+          },
+          {
+            "answer": "La ley federal prevalece sobre todas las demás.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los propietarios de armas deben mantenerse informados para evitar infracciones legales accidentales."
+      },
+      {
+        "question": "¿Qué significa el término \"responsabilidad legal\" en la posesión de armas de fuego?",
+        "answers": [
+          {
+            "answer": "Responsabilidad por la limpieza de su arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obligación de capacitar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Responsabilidad por el uso de su arma",
+            "isCorrect": true
+          },
+          {
+            "answer": "Libertad de consecuencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Usted puede ser legalmente responsable de los daños causados ​​por su arma de fuego."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Uso de la Fuerza y ​​Consecuencias Legales",
+    "description": "<p>Comprender cuándo usar la fuerza y ​​cuándo no es fundamental para la posesión legal y responsable de armas de fuego. El uso de la fuerza, especialmente la fuerza letal, está estrictamente regulado por la ley y solo debe emplearse como último recurso en situaciones donde exista una amenaza inmediata para la vida o lesiones corporales graves.</p><p>Cada estado tiene sus propias leyes sobre defensa propia, \"Defensa Propia\" o \"Deber de Retirada\". Malinterpretar estas leyes puede dar lugar a cargos penales, incluso en situaciones en las que usted creyó actuar en defensa propia. Los tribunales examinarán si sus acciones fueron razonables, proporcionales y necesarias según las circunstancias.</p><p>Las consecuencias del uso injustificado de la fuerza pueden incluir demandas civiles, pérdida del derecho a portar armas, encarcelamiento o situaciones aún más graves. Por lo tanto, es crucial anticiparse, reducir la tensión siempre que sea posible y evitar la confrontación. Portar un arma de fuego también implica una enorme responsabilidad y posibles consecuencias.</p>",
+    "questions": [
+      {
+        "question": "¿Cuándo se justifica legalmente el uso de fuerza letal?",
+        "answers": [
+          {
+            "answer": "Para resolver disputas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ante una amenaza inmediata de muerte o lesiones graves",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuando alguien invade una propiedad privada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Si alguien roba de su buzón",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El uso de fuerza letal solo se justifica en situaciones que ponen en peligro la vida."
+      },
+      {
+        "question": "¿Qué significa \"uso proporcional de la fuerza\"?",
+        "answers": [
+          {
+            "answer": "Usar la mayor fuerza posible para acabar con una amenaza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ajustar la fuerza al nivel de amenaza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usar la fuerza según sus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar la fuerza para asustar a alguien",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La fuerza utilizada debe ser adecuada al peligro percibido."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia del uso injustificado de fuerza con un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Una medalla al coraje",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión de la membresía del gimnasio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cargos penales y pena de cárcel",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejoras gratuitas de armas de fuego",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El uso indebido de la fuerza puede conllevar graves sanciones legales."
+      },
+      {
+        "question": "¿Qué es el \"Deber de Retirarse\"?",
+        "answers": [
+          {
+            "answer": "La obligación de abandonar una situación peligrosa si es seguro hacerlo.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un término exclusivamente militar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El derecho a perseguir a intrusos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "La obligación de realizar disparos de advertencia.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunos estados exigen la retirada en lugar de usar la fuerza, si es posible."
+      },
+      {
+        "question": "¿Cómo se puede reducir el riesgo de tener que usar la fuerza?",
+        "answers": [
+          {
+            "answer": "Llevar siempre varias armas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Iniciar discusiones para demostrar fuerza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducir la intensidad de los conflictos y evitar situaciones de riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mantener el arma de fuego visible en todo momento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Evitar el peligro y mantener la calma ayuda a prevenir el uso de la fuerza."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Armas de fuego y concientización sobre la salud mental",
+    "description": "<p>La salud mental juega un papel crucial en la seguridad con las armas de fuego. Las personas que experimentan angustia emocional grave, depresión u otros problemas de salud mental pueden tener un mayor riesgo de hacerse daño a sí mismas o a otros si tienen acceso a armas de fuego. La tenencia responsable de armas implica reconocer cuándo es el momento de buscar ayuda o limitar el acceso a las armas, ya sea para usted o para alguien cercano.</p><p>Las leyes federales y muchas estatales restringen la posesión de armas de fuego a las personas que han sido internadas involuntariamente en centros de salud mental o que un tribunal ha determinado que no son mentalmente aptas. Sin embargo, incluso sin una restricción legal, los propietarios de armas deben tomar medidas voluntarias para asegurar sus armas de fuego cuando ellos o un ser querido puedan estar en crisis. Las cajas de seguridad, la retirada de municiones o la transferencia temporal del arma a una persona de confianza (según lo permita la ley) pueden salvar vidas.</p><p>El estigma a menudo impide que las personas busquen ayuda. Promover la concientización sobre la salud mental no se trata de juzgar, sino de prevenir tragedias. La seguridad con las armas de fuego no solo implica seguridad física, sino también responsabilidad emocional y psicológica.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante considerar la salud mental en la seguridad con las armas de fuego?",
+        "answers": [
+          {
+            "answer": "Ayuda a mejorar la puntería y la precisión.",
+            "isCorrect": false
+          },
+          {
+            "answer": "La mala salud mental puede aumentar el riesgo de mal uso de armas de fuego.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo es relevante para tiradores profesionales.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determina la frecuencia de limpieza del arma.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La angustia emocional puede conducir a comportamientos inseguros; reconocer esto puede prevenir daños."
+      },
+      {
+        "question": "¿Qué debe hacer un propietario de armas durante una crisis de salud mental?",
+        "answers": [
+          {
+            "answer": "Practicar en el campo de tiro.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardar la munición en un lugar visible.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asegurar o retirar temporalmente el acceso a las armas de fuego.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Llevar el arma para protección.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reducir el acceso durante la angustia emocional ayuda a prevenir daños impulsivos."
+      },
+      {
+        "question": "¿Quién tiene prohibido legalmente poseer un arma de fuego según las leyes relacionadas con la salud mental?",
+        "answers": [
+          {
+            "answer": "Cualquier persona con estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Personas con ansiedad leve",
+            "isCorrect": false
+          },
+          {
+            "answer": "Personas internadas involuntariamente o declaradas no aptas por un tribunal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Todos los veteranos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las prohibiciones legales se aplican cuando un tribunal o una institución mental intervienen formalmente."
+      },
+      {
+        "question": "¿Por qué es importante eliminar el estigma en torno a la salud mental para la seguridad con las armas de fuego?",
+        "answers": [
+          {
+            "answer": "Para que las personas puedan disparar mejor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para fomentar la búsqueda de ayuda y la acción responsable",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para vender más cajas fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene relación con la seguridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reducir el estigma significa que más personas reciben ayuda antes de que ocurran daños."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una acción responsable si se siente abrumado o enojado?",
+        "answers": [
+          {
+            "answer": "Salir de caza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limpiar el arma si estás molesto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asegurar el arma y buscar ayuda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Publicar amenazas en línea",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La seguridad implica saber cuándo retirar el acceso al arma de fuego."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Seguridad con el alcohol, las drogas y las armas de fuego",
+    "description": "<p>Manejar armas de fuego bajo los efectos del alcohol o las drogas es ilegal y extremadamente peligroso. El deterioro del juicio, la lentitud de reflejos y la mala toma de decisiones aumentan significativamente el riesgo de disparos accidentales, lesiones o accidentes mortales. El alcohol y las drogas pueden afectar la coordinación motora y el control emocional, aspectos fundamentales al operar cualquier arma.</p><p>Incluso los medicamentos con o sin receta que causan somnolencia o confusión pueden representar riesgos para la seguridad. Si no conduciría bajo los efectos del alcohol, definitivamente no debería manejar un arma de fuego. La mayoría de los estados tienen leyes estrictas que prohíben la posesión o el uso de armas de fuego en estado de ebriedad, y las infracciones pueden resultar en la pérdida del derecho a poseer armas de fuego o en cargos penales.</p><p>Ser un propietario responsable de armas significa mantenerse sobrio al manejar armas de fuego y animar a los demás a hacer lo mismo. Tus acciones no solo te afectan a ti, sino también a todos los que te rodean.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es peligroso manejar armas de fuego bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Mejora la precisión, pero reduce los reflejos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta el juicio y el tiempo de reacción.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la durabilidad del arma.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo es peligroso en público.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta alteración puede llevar a acciones peligrosas e involuntarias."
+      },
+      {
+        "question": "¿Qué puede resultar de manipular armas de fuego en estado de ebriedad?",
+        "answers": [
+          {
+            "answer": "Mejor concentración.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor toma de decisiones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cargos penales y pérdida del derecho a portar armas.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor retroceso.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos estados imponen consecuencias legales por el uso de armas bajo la influencia de sustancias."
+      },
+      {
+        "question": "¿Qué sustancias pueden afectar la capacidad para manipular un arma de fuego de forma segura?",
+        "answers": [
+          {
+            "answer": "Alcohol.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Drogas ilegales.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ciertos medicamentos recetados.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todas las anteriores.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Cualquier sustancia que afecte la cognición o la coordinación puede suponer un riesgo."
+      },
+      {
+        "question": "Si está tomando un medicamento que causa somnolencia, ¿qué debe hacer?",
+        "answers": [
+          {
+            "answer": "Ir al campo de tiro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limpiar su arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar manipular armas de fuego",
+            "isCorrect": true
+          },
+          {
+            "answer": "Llevarla oculta por seguridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La somnolencia afecta la consciencia y el control; espere hasta estar alerta."
+      },
+      {
+        "question": "¿Cuál es la mejor práctica antes de manipular un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Tomar una bebida para calmar los nervios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asegurarse de estar sobrio y alerta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar pastillas energéticas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguna de las anteriores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener siempre la mente lúcida y el control total."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Violencia Doméstica y Restricciones de Armas de Fuego",
+    "description": "<p>Las armas de fuego en el contexto de la violencia doméstica representan un grave riesgo para la seguridad pública. Las estadísticas muestran que la presencia de un arma de fuego en una situación de violencia doméstica aumenta drásticamente la probabilidad de desenlaces fatales. Como resultado, la ley federal prohíbe a las personas condenadas por delitos menores de violencia doméstica o sujetas a ciertas órdenes de protección poseer armas de fuego.</p><p>Estas leyes buscan prevenir daños adicionales al retirar las armas de fuego de entornos inestables. Las armas de fuego nunca deben usarse para intimidar, amenazar o ejercer control sobre otras personas. Si un tribunal ha emitido una orden de alejamiento o usted ha sido condenado por un delito de violencia doméstica, es posible que se le exija que entregue sus armas.</p><p>Los propietarios de armas deben conocer estas restricciones legales y tomarlas en serio. El incumplimiento puede resultar en cargos por delitos graves, la pérdida del derecho a poseer armas y la pena de prisión. Las armas de fuego solo deben asociarse con la seguridad, no con el control ni el daño.</p>",
+    "questions": [
+      {
+        "question": "¿Qué sucede con el derecho a poseer armas de fuego después de una condena por violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Nada cambia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podría tener prohibido legalmente poseer armas de fuego",
+            "isCorrect": true
+          },
+          {
+            "answer": "Todavía puede comprar armas en línea",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se le recomienda que obtenga más capacitación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las condenas por violencia doméstica a menudo dan lugar a prohibiciones de armas a nivel federal y estatal."
+      },
+      {
+        "question": "¿Qué exige una orden de protección/restricción con respecto a las armas de fuego?",
+        "answers": [
+          {
+            "answer": "Compra de nuevas cajas fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor práctica de tiro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Entrega o restricción del acceso a armas de fuego",
+            "isCorrect": true
+          },
+          {
+            "answer": "Publicación pública de la propiedad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales pueden ordenar la retirada temporal o permanente de armas de fuego."
+      },
+      {
+        "question": "¿Por qué son las armas de fuego particularmente peligrosas en casos de violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Son difíciles de almacenar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumentan el riesgo de muerte",
+            "isCorrect": true
+          },
+          {
+            "answer": "Requieren mantenimiento frecuente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducen los gastos del hogar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las armas de fuego aumentan el peligro en situaciones con alta carga emocional."
+      },
+      {
+        "question": "¿Puede una persona con una orden de restricción por violencia doméstica poseer legalmente un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Sí, con permiso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si no ha sido condenada",
+            "isCorrect": false
+          },
+          {
+            "answer": "No según la ley federal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sí, si vive sola",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ley federal restringe la posesión de armas de fuego en estos casos."
+      },
+      {
+        "question": "¿Cuál es una señal de advertencia de que se están utilizando indebidamente armas de fuego en un entorno doméstico?",
+        "answers": [
+          {
+            "answer": "Prácticas de tiro regulares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Exhibir armas para amenazar o intimidar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar cursos de seguridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar cajas fuertes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las armas de fuego nunca deben usarse para intimidar o controlar las relaciones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Viajar con armas de fuego de forma legal y segura",
+    "description": "<p>Viajar con un arma de fuego, ya sea en coche, avión o a través de fronteras estatales, requiere una planificación cuidadosa y el conocimiento de las leyes locales, estatales y federales. Lo que es legal en un estado puede ser ilegal en otro. Las armas de fuego deben transportarse descargadas, en un estuche seguro y, en la mayoría de los casos, separadas de las municiones.</p><p>Al volar, la TSA permite armas de fuego solo en el equipaje facturado, no en el equipaje de mano. Los viajeros deben declarar el arma a la aerolínea y seguir estrictas normas de embalaje. El incumplimiento puede resultar en multas cuantiosas, confiscación o arresto.</p><p>Incluso dentro de su propio estado, transportar un arma a través de zonas escolares, edificios gubernamentales o propiedades privadas puede tener graves consecuencias legales. Siempre investigue las leyes antes de viajar, utilice contenedores con cerradura y nunca dé por sentado que una sola norma es válida para todos.</p>",
+    "questions": [
+      {
+        "question": "¿Se puede llevar un arma de fuego cargada en el equipaje de mano en un avión?",
+        "answers": [
+          {
+            "answer": "Sí, si tiene licencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si el arma es pequeña",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, debe estar en el equipaje facturado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sí, en la mayoría de los aeropuertos de EE. UU.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las armas de fuego deben declararse y facturarse según las normas de la TSA."
+      },
+      {
+        "question": "Al viajar entre estados, debe:",
+        "answers": [
+          {
+            "answer": "Consultar las leyes de armas de fuego en cada estado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Asumir que su permiso es válido en todas partes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llevar el arma a la vista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar asegurar el arma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de armas de fuego difieren según la jurisdicción; la investigación es fundamental."
+      },
+      {
+        "question": "Las armas de fuego durante un viaje en coche deben estar:",
+        "answers": [
+          {
+            "answer": "Cargadas y listas en la guantera",
+            "isCorrect": false
+          },
+          {
+            "answer": "Descargadas y guardadas bajo llave en un contenedor seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardadas con la munición debajo del asiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Colocadas en su regazo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Para viajar de forma segura y legal, las armas de fuego deben estar descargadas y guardadas bajo llave."
+      },
+      {
+        "question": "¿Qué ocurre si olvida declarar un arma de fuego en su equipaje en el aeropuerto?",
+        "answers": [
+          {
+            "answer": "Recibirá una advertencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podría ser multado o arrestado",
+            "isCorrect": true
+          },
+          {
+            "answer": "La aerolínea se la devolverá",
+            "isCorrect": false
+          },
+          {
+            "answer": "El arma se le enviará por correo a su domicilio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Incumplir las normas de la aerolínea puede resultar en sanciones graves."
+      },
+      {
+        "question": "¿Por qué se debe almacenar la munición por separado durante el viaje?",
+        "answers": [
+          {
+            "answer": "Para hacer espacio para el equipaje",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es un requisito legal en muchos lugares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la potencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la puntería",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El almacenamiento separado mejora la seguridad y garantiza el cumplimiento legal."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocimiento y prevención de disparos accidentales",
+    "description": "<p>Un disparo accidental se refiere al disparo involuntario de un arma, a menudo debido a negligencia o falta de atención. Esta es una de las causas más prevenibles de lesiones y muertes por armas de fuego. La mayoría de los disparos accidentales ocurren cuando se ignoran las normas de seguridad, como mantener el dedo en el gatillo antes de estar listo para disparar, no activar el seguro o almacenar o manipular incorrectamente el arma.</p><p>Un entrenamiento adecuado y una disciplina constante son esenciales. Asuma siempre que todas las armas están cargadas, mantenga el dedo alejado del gatillo hasta que esté listo para disparar y nunca apunte el cañón a nada que no desee destruir. Las revisiones de seguridad frecuentes, el uso de la munición correcta y la comprensión del funcionamiento del arma también son clave para prevenir accidentes.</p><p>La responsabilidad de poseer un arma de fuego incluye prevenir una tragedia antes de que ocurra: la conciencia y la precaución siempre son mejores que el arrepentimiento.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es un disparo accidental?",
+        "answers": [
+          {
+            "answer": "Un arma que se dispara accidentalmente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un arma que funciona mal mientras está guardada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un arma que se dispara a propósito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alguien que limpia su arma correctamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un disparo accidental es el disparo involuntario de un arma, a menudo debido a una negligencia en la seguridad."
+      },
+      {
+        "question": "¿Cuál es una regla clave para prevenir un disparo accidental?",
+        "answers": [
+          {
+            "answer": "Mantenga siempre el seguro quitado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apunte el arma a sus pies",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantenga el dedo alejado del gatillo hasta que esté listo para disparar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cargue el arma antes de inspeccionarla",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener el dedo alejado del gatillo hasta que esté listo para disparar ayuda a evitar disparos involuntarios."
+      },
+      {
+        "question": "¿Por qué debe asumir siempre que un arma de fuego está cargada?",
+        "answers": [
+          {
+            "answer": "Para facilitar la limpieza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrolla la memoria muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Refuerza la precaución y el respeto por el arma",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque todas las armas vienen cargadas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Asumir que está cargada evita la complacencia y garantiza un manejo seguro en todo momento."
+      },
+      {
+        "question": "Al guardar un arma de fuego, ¿qué se debe hacer para evitar disparos accidentales?",
+        "answers": [
+          {
+            "answer": "Mantenerla cargada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejarla sobre la cama",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardarla descargada y bajo llave",
+            "isCorrect": true
+          },
+          {
+            "answer": "Envolverla en papel",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Descargar y asegurar un arma previene el uso no autorizado o accidental."
+      },
+      {
+        "question": "¿Cuál es una causa común de disparos accidentales?",
+        "answers": [
+          {
+            "answer": "Limpieza excesiva",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mal manejo o incumplimiento de las normas de seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Uso de silenciadores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Almacenamiento con el cañón hacia abajo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mayoría de los disparos accidentales se deben al uso descuidado o inadecuado de las armas de fuego."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conciencia Situacional y Evaluación de Riesgos",
+    "description": "<p>La conciencia situacional implica estar alerta al entorno, a las posibles amenazas y al comportamiento de las personas cercanas. Para los propietarios de armas de fuego, esta habilidad es fundamental, especialmente al portar o usar un arma en entornos públicos o inciertos. La evaluación de riesgos implica evaluar el entorno y tomar decisiones informadas para evitar que el peligro se agrave.</p><p>La conciencia situacional puede evitar situaciones inseguras o ayudarle a responder adecuadamente bajo presión. Por ejemplo, reconocer comportamientos erráticos, posibles amenazas o entornos peligrosos le da tiempo para actuar con responsabilidad, como abandonar el área o asegurar su arma.</p><p>La evaluación de riesgos no se trata de paranoia, sino de preparación y responsabilidad. Un arma nunca debe ser el primer recurso, y la conciencia situacional a menudo permite evitar el uso de la fuerza por completo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la conciencia situacional?",
+        "answers": [
+          {
+            "answer": "Memorizar técnicas de tiro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reconocer y evaluar el entorno para detectar posibles amenazas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar a las personas en público",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar equipo táctico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La conciencia situacional ayuda a prevenir el peligro al estar atento al entorno."
+      },
+      {
+        "question": "¿Cómo contribuye la evaluación de riesgos a la seguridad con armas de fuego?",
+        "answers": [
+          {
+            "answer": "Ayuda a seleccionar la mejor posición de disparo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta el comportamiento agresivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a evitar situaciones inseguras antes de que se agraven",
+            "isCorrect": true
+          },
+          {
+            "answer": "Permite disparar con mayor rapidez",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La evaluación de riesgos permite tomar decisiones seguras y preventivas."
+      },
+      {
+        "question": "¿Cuándo se debe utilizar la conciencia situacional?",
+        "answers": [
+          {
+            "answer": "Solo en campos de tiro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo en emergencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Siempre, especialmente al portar un arma de fuego",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuando se aburre",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La conciencia situacional es una práctica constante para los propietarios responsables de armas de fuego."
+      },
+      {
+        "question": "¿Cuál es el beneficio de detectar las primeras señales de un conflicto?",
+        "answers": [
+          {
+            "answer": "Puedes sacar tu arma más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puedes reducir la tensión o irte de forma segura",
+            "isCorrect": true
+          },
+          {
+            "answer": "Puedes grabarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puedes gritar para llamar la atención",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El reconocimiento temprano te permite evitar o calmar la situación sin violencia."
+      },
+      {
+        "question": "Una persona que observa las salidas, presta atención al lenguaje corporal y escucha atentamente demuestra:",
+        "answers": [
+          {
+            "answer": "Ansiedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conciencia situacional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Paranoia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Agresión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos comportamientos reflejan alerta y preparación, no miedo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tácticas de Desescalada y Resolución de Conflictos",
+    "description": "<p>Desescalar implica usar técnicas verbales y conductuales para calmar una situación tensa y prevenir la violencia. Para los propietarios de armas, saber cómo desactivar conflictos es fundamental para el manejo responsable de armas de fuego. Desenfundar o usar un arma de fuego debe ser el último recurso; el objetivo principal es evitar la confrontación por completo, si es posible.</p><p>Las tácticas incluyen hablar con calma, mantener un lenguaje corporal no amenazante, dar espacio, escuchar activamente y evitar un lenguaje provocador. A veces, simplemente alejarse o llamar a las autoridades es la opción más segura e inteligente.</p><p>Portar un arma implica responsabilidad legal y moral en cada decisión que toma. Si tiene la capacidad de desescalar, también tiene el poder de prevenir tragedias. Nunca deje que el orgullo o la ira lo guíen; use la cabeza, no el arma.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo de desescalar?",
+        "answers": [
+          {
+            "answer": "Para ganar una discusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para calmar una situación y prevenir la violencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para demostrar que tienes razón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para demostrar dominio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La desescalada consiste en reducir la tensión para evitar el uso de la fuerza."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una técnica de desescalada?",
+        "answers": [
+          {
+            "answer": "Alzar la voz",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener una actitud agresiva",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuchar y hablar con calma",
+            "isCorrect": true
+          },
+          {
+            "answer": "Buscar tu arma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comunicación tranquila es esencial para desactivar el conflicto."
+      },
+      {
+        "question": "¿Por qué a veces es mejor alejarse de una confrontación?",
+        "answers": [
+          {
+            "answer": "Te hace parecer débil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Previene más tensión o violencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Demuestra tu punto de vista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te da una excusa para volver más tarde",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Alejarse del conflicto puede evitar que se vuelva peligroso."
+      },
+      {
+        "question": "¿Qué se debe evitar en una situación tensa?",
+        "answers": [
+          {
+            "answer": "Hablar con calma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuchar atentamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Insultos o amenazas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Abandonar el lugar de los hechos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El lenguaje agresivo intensifica el conflicto y aumenta el riesgo."
+      },
+      {
+        "question": "¿Por qué es especialmente importante la desescalada para las personas armadas?",
+        "answers": [
+          {
+            "answer": "Impresiona a la gente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a vender el arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita el uso innecesario de la fuerza",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Portar un arma de fuego exige moderación y una resolución pacífica de los problemas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Seguridad con armas de fuego en situaciones de alto estrés",
+    "description": "<p>En situaciones de alto estrés, como intrusiones en el hogar, amenazas públicas o enfrentamientos intensos, su capacidad para mantener la calma y actuar con responsabilidad es crucial. El estrés puede afectar su juicio, habilidades motoras y toma de decisiones. Para los propietarios de armas de fuego, esto significa estar mental y físicamente preparado para responder sin pánico.</p><p>Entrenar en condiciones realistas, practicar los procedimientos de seguridad con regularidad y mantener un plan de acción claro puede ayudarle a mantener la calma. También es importante evaluar si el uso de su arma de fuego está legalmente justificado y si podría agravar la situación.</p><p>Las técnicas de manejo del estrés, como la respiración profunda, el ensayo mental y los simulacros situacionales, mejoran su rendimiento y reducen el riesgo. Estar armado no solo significa tener un arma, sino tener la mentalidad para usarla con seguridad, incluso bajo presión.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es peligroso el estrés durante el uso de armas de fuego?",
+        "answers": [
+          {
+            "answer": "Aumenta la potencia del arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Agudiza la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la puntería",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede afectar el juicio y el control",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El estrés elevado suele provocar errores o reacciones exageradas."
+      },
+      {
+        "question": "¿Qué puede ayudarte a prepararte para situaciones de mucho estrés?",
+        "answers": [
+          {
+            "answer": "Ignorarlas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ver películas de acción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Entrenamiento y ensayo mental regulares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mantener el arma cargada todo el tiempo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La preparación mejora la respuesta y reduce el pánico."
+      },
+      {
+        "question": "¿Cuál es un buen primer paso si te sientes abrumado en una situación estresante?",
+        "answers": [
+          {
+            "answer": "Disparar un tiro de advertencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gritar ante la amenaza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar hondo y evaluar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Llamar a un amigo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Calmar la mente te ayuda a recuperar el control y a tomar decisiones acertadas."
+      },
+      {
+        "question": "¿Qué sucede con las habilidades motoras finas bajo estrés extremo?",
+        "answers": [
+          {
+            "answer": "Suelen deteriorarse",
+            "isCorrect": true
+          },
+          {
+            "answer": "No se ven afectadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejoran",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se vuelven más rápidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El estrés puede causar temblor en las manos y falta de coordinación."
+      },
+      {
+        "question": "¿Qué debería guiar tu decisión en una situación de alta presión con un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Tu miedo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tu ira",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguridad, legalidad y necesidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Presión de grupo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El uso responsable de armas requiere una toma de decisiones legal y lógica."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Prácticas seguras en el campo de tiro",
+    "description": "<p>El campo de tiro es un entorno controlado donde los usuarios de armas de fuego pueden practicar sus habilidades de tiro, pero la seguridad siempre debe ser la máxima prioridad. Las prácticas seguras en el campo de tiro incluyen seguir todas las normas publicadas, usar equipo de protección personal (como protección para ojos y oídos) y estar siempre atento a la dirección del cañón. Las armas de fuego siempre deben manipularse como si estuvieran cargadas y los dedos deben mantenerse alejados del gatillo hasta que estén listos para disparar.</p><p>La comunicación con los oficiales del campo de tiro es fundamental, ya que son responsables de supervisar la seguridad del campo. Además, todos los tiradores deben seguir las órdenes del campo de tiro sin dudarlo y nunca manipular armas durante un alto el fuego. El manejo adecuado de las armas de fuego, el uso apropiado de la munición y el respeto por los demás en el campo de tiro crean un entorno seguro y productivo para todos los participantes.</p>",
+    "questions": [
+      {
+        "question": "¿Qué debe usar en un campo de tiro para protegerse?",
+        "answers": [
+          {
+            "answer": "Guantes y botas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Casco y chaleco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gafas de sol y sombrero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Protección para ojos y oídos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La protección para ojos y oídos protege del ruido y de los objetos que salen volando."
+      },
+      {
+        "question": "¿Cuándo debe manipular su arma de fuego durante un alto al fuego?",
+        "answers": [
+          {
+            "answer": "Solo para cargarla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando nadie esté observando",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nunca",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para limpiarla",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Por seguridad, está estrictamente prohibido manipular armas de fuego durante un alto al fuego."
+      },
+      {
+        "question": "¿Quién es responsable de la seguridad en el campo de tiro?",
+        "answers": [
+          {
+            "answer": "Solo el oficial de tiro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo la persona que dispara",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todos los presentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "El propietario del arma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Toda persona en el campo de tiro debe contribuir a la seguridad general."
+      },
+      {
+        "question": "¿Cuál es una orden crucial a seguir en un campo de tiro?",
+        "answers": [
+          {
+            "answer": "\"Dispare libremente\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"Ignore y proceda\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"Alto al fuego\"",
+            "isCorrect": true
+          },
+          {
+            "answer": "\"Comience la inspección\"",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "\"Alto al fuego\" significa detener todos los disparos y esperar nuevas instrucciones."
+      },
+      {
+        "question": "¿Cómo deben tratarse las armas de fuego en todo momento?",
+        "answers": [
+          {
+            "answer": "Como si estuvieran cargadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Como si estuvieran descargadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como si fueran juguetes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Como si no funcionaran",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tratar todas las armas de fuego como si estuvieran cargadas previene disparos accidentales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Fallas en las armas: Tipos y respuestas de emergencia",
+    "description": "<p>Las armas de fuego, como cualquier herramienta mecánica, pueden fallar. Las fallas más comunes incluyen fallas de disparo, problemas de expulsión de casquillos, fallas de alimentación y doble alimentación. Saber cómo identificar y resolver estos problemas de forma segura es esencial para cualquier propietario responsable de armas.</p><p>Cuando ocurre una falla, el primer paso es mantener la boca del cañón apuntando en una dirección segura. Luego, active el seguro (si está disponible), retire el cargador y vacíe la recámara. Es importante conocer el procedimiento correcto de golpeteo, descarga y disparo para pistolas semiautomáticas y seguir las recomendaciones del fabricante del arma.</p><p>Bajo ninguna circunstancia mire por el cañón ni intente solucionar el problema apresuradamente. La seguridad es lo primero: una respuesta lenta y metódica puede prevenir lesiones o daños graves.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es lo primero que debe hacer cuando ocurre una falla?",
+        "answers": [
+          {
+            "answer": "Revisar el objetivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mirar por el cañón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener la boca del cañón apuntando hacia una dirección segura",
+            "isCorrect": true
+          },
+          {
+            "answer": "Soltar el arma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Siempre mantenga la boca del cañón apuntando hacia una dirección segura ante cualquier problema."
+      },
+      {
+        "question": "¿Qué es una falla de tubo de estufa?",
+        "answers": [
+          {
+            "answer": "Fallo del gatillo",
+            "isCorrect": false
+          },
+          {
+            "answer": "El cargador no se bloquea",
+            "isCorrect": false
+          },
+          {
+            "answer": "El casquillo se atasca durante la expulsión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sobrecalentamiento del arma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una falla de tubo de estufa se produce cuando un casquillo sobresale de la ventana de expulsión."
+      },
+      {
+        "question": "¿Para qué se utiliza el método \"tap-rack-bang\"?",
+        "answers": [
+          {
+            "answer": "Limpiar el arma de fuego",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solucionar una falla",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cargar un revólver",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ajustar las miras",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Es un método estándar para corregir fallas de disparo en pistolas semiautomáticas."
+      },
+      {
+        "question": "¿Cuándo se debe intentar desmontar un arma averiada?",
+        "answers": [
+          {
+            "answer": "Inmediatamente después de la avería",
+            "isCorrect": false
+          },
+          {
+            "answer": "Después de comprobar que esté descargada y segura",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mientras apunta al suelo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mientras sigue apuntando al objetivo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Asegúrese de que el arma esté descargada y segura antes de desmontarla."
+      },
+      {
+        "question": "¿Qué no se debe hacer nunca durante una avería?",
+        "answers": [
+          {
+            "answer": "Usar una linterna",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguir los procedimientos de limpieza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mirar por el cañón",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usar guantes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mirar por el cañón es extremadamente peligroso y no se recomienda."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Educación sobre armas de fuego y niños",
+    "description": "<p>Los niños nunca deben interactuar con armas de fuego sin una educación adecuada sobre seguridad y una supervisión estricta. Una de las maneras más efectivas de prevenir accidentes es hablar con los niños sobre la seguridad de las armas desde pequeños y con frecuencia. Una educación adecuada a su edad les ayuda a comprender que las armas de fuego no son juguetes y que nunca deben tocarse sin la supervisión de un adulto.</p><p>En hogares con niños, las armas de fuego siempre deben guardarse descargadas, bajo llave y fuera del alcance, y las municiones deben guardarse por separado. Enseñar a los niños qué hacer si encuentran un arma (Detenerse, No tocar, Abandonar el área, Avisar a un adulto) es una regla fundamental de seguridad promovida por organizaciones como el Programa Eddie Eagle de la NRA.</p><p>La tenencia responsable de armas incluye protegerse no solo a sí mismo, sino también a los más vulnerables: sus hijos y quienes los rodean.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es lo primero que debe hacer un niño si encuentra un arma?",
+        "answers": [
+          {
+            "answer": "Juega con ella",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enséñasela a un amigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aléjate del área",
+            "isCorrect": false
+          },
+          {
+            "answer": "Detente y no la toques",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los niños deben detenerse y no tocar el arma de fuego bajo ninguna circunstancia."
+      },
+      {
+        "question": "¿Dónde se deben guardar las armas de fuego en hogares con niños?",
+        "answers": [
+          {
+            "answer": "Debajo de la cama",
+            "isCorrect": false
+          },
+          {
+            "answer": "En un estante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bajo llave y descargadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "En una caja de juguetes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un almacenamiento adecuado implica que estén tanto bajo llave como descargadas."
+      },
+      {
+        "question": "¿Qué se debe guardar aparte de las armas de fuego?",
+        "answers": [
+          {
+            "answer": "Guantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Protección auditiva",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aceite para armas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Municiones",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Mantener las municiones separadas evita el uso no autorizado o accidental."
+      },
+      {
+        "question": "¿Qué mensaje enseña el Programa Eddie Eagle de la NRA a los niños?",
+        "answers": [
+          {
+            "answer": "Apunta y dispara",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esconde el arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Detente, no toques, abandona el área, avísale a un adulto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pide ayuda para disparar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Este mantra de seguridad ayuda a los niños a recordar cómo mantenerse seguros."
+      },
+      {
+        "question": "¿Por qué es importante hablar con los niños sobre las armas?",
+        "answers": [
+          {
+            "answer": "Para asustarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que les gusten las armas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir la curiosidad y fomentar la seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar tener que esconderlas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las conversaciones abiertas previenen accidentes al reducir el misterio y aumentar la comprensión."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Función de la Verificación de Antecedentes en la Compra de Armas",
+    "description": "<p>La verificación de antecedentes es un requisito legal en muchas regiones para comprar armas de fuego a distribuidores autorizados. Estas verificaciones examinan a los compradores potenciales en busca de antecedentes penales, antecedentes de violencia doméstica, problemas de salud mental y otros factores que podrían prohibir legalmente la posesión de armas de fuego.</p><p>El objetivo de la verificación de antecedentes es garantizar que las armas se vendan a personas responsables que puedan poseerlas de forma segura y legal. Se realiza a través de sistemas como el Sistema Nacional de Verificación Instantánea de Antecedentes Penales (NICS) en EE. UU., que suele arrojar resultados en minutos.</p><p>La verificación de antecedentes no constituye una violación de derechos; es una medida de protección para evitar que las armas de fuego caigan en manos peligrosas. Comprender cómo funcionan y por qué son importantes es clave para ser un propietario de armas legal e informado.</p>",
+    "questions": [
+      {
+        "question": "¿Qué evalúa una verificación de antecedentes?",
+        "answers": [
+          {
+            "answer": "Precisión de tiro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Historial de conducción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antecedentes penales y de salud mental",
+            "isCorrect": true
+          },
+          {
+            "answer": "Opiniones políticas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La verificación revisa la elegibilidad legal para la posesión de armas de fuego."
+      },
+      {
+        "question": "¿Qué sistema se utiliza en EE. UU. para realizar verificaciones de antecedentes?",
+        "answers": [
+          {
+            "answer": "Búsqueda privada del FBI",
+            "isCorrect": false
+          },
+          {
+            "answer": "NICS",
+            "isCorrect": true
+          },
+          {
+            "answer": "Registro Nacional de Armas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Línea ATF",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El NICS (Sistema Nacional de Verificación Instantánea de Antecedentes Penales) es estándar."
+      },
+      {
+        "question": "¿Por qué son importantes las verificaciones de antecedentes?",
+        "answers": [
+          {
+            "answer": "Para ralentizar las compras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar la venta de armas por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para garantizar que las armas de fuego se vendan a personas responsables y elegibles",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para supervisar las ventas privadas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Son una herramienta de evaluación protectora, no una prohibición."
+      },
+      {
+        "question": "¿Quién realiza las verificaciones de antecedentes para la venta de armas de fuego?",
+        "answers": [
+          {
+            "answer": "Compradores de armas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Departamentos de policía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Distribuidores de armas de fuego con licencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Amigos o familiares",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los distribuidores con licencia inician y procesan las verificaciones de antecedentes."
+      },
+      {
+        "question": "¿Puede alguien con un delito grave comprar legalmente un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Sí, siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo con permiso judicial",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si paga un extra",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, normalmente están prohibidas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las condenas por delitos graves a menudo impiden la posesión de armas según la ley federal."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Armas de Fuego Robadas o Perdidas: Denuncias y Protocolo",
+    "description": "<p>Perder un arma de fuego o que le roben es un suceso grave que debe abordarse de inmediato. Un arma perdida o robada representa una amenaza para la seguridad pública, ya que puede terminar utilizándose en un delito. La mayoría de las jurisdicciones exigen legalmente que los propietarios de armas denuncien la pérdida o el robo de un arma de fuego a las autoridades locales dentro de un plazo específico, generalmente de 24 a 72 horas. Denunciar a tiempo no solo ayuda a las autoridades a localizar el arma, sino que también lo protege de responsabilidades si posteriormente se utiliza indebidamente.</p><p>Al denunciar, esté preparado para proporcionar detalles clave como la marca, el modelo, el número de serie y las circunstancias de la pérdida o el robo. También puede ser necesario presentar una denuncia ante la Oficina de Alcohol, Tabaco, Armas de Fuego y Explosivos (ATF). Documente todo y conserve una copia de la denuncia. La responsabilidad proactiva en estos casos es fundamental para la tenencia legal de armas de fuego.</p>",
+    "questions": [
+      {
+        "question": "¿Qué se debe hacer primero cuando se descubre la pérdida de un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Esperar a ver si aparece",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llamar a tus amigos para que te ayuden a buscar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Publicarlo en redes sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Denunciarlo a la policía local",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Denunciar de inmediato a la policía es esencial y, a menudo, un requisito legal."
+      },
+      {
+        "question": "¿Qué información es útil al denunciar un arma perdida o robada?",
+        "answers": [
+          {
+            "answer": "Marca, modelo y número de serie",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ubicación de la tienda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Precio de compra",
+            "isCorrect": false
+          },
+          {
+            "answer": "Color y textura de la empuñadura",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos datos ayudan a la policía a rastrear e identificar el arma de fuego."
+      },
+      {
+        "question": "¿Por qué es importante denunciar rápidamente un arma robada?",
+        "answers": [
+          {
+            "answer": "Para evitar futuros problemas de mantenimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar gastos innecesarios de almacenamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para protegerse de responsabilidades legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para reclamar el seguro",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Denunciar con prontitud puede evitar ser considerado responsable si el arma se usa indebidamente."
+      },
+      {
+        "question": "¿Cómo puede proteger su arma de fuego del robo?",
+        "answers": [
+          {
+            "answer": "Manténgala en la encimera de la cocina.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guárdela sin llave para acceder fácilmente a ella.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Use una caja fuerte o una caja de seguridad.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Escóndala a la vista.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El almacenamiento seguro reduce el riesgo de robo y acceso no autorizado."
+      },
+      {
+        "question": "¿A quién más podría reportar la pérdida o el robo de un arma de fuego, además de a la policía?",
+        "answers": [
+          {
+            "answer": "Al alcalde de la ciudad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "ATF (Oficina de Alcohol, Tabaco, Armas de Fuego y Explosivos).",
+            "isCorrect": true
+          },
+          {
+            "answer": "Medios de comunicación locales.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Su agente de seguros.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ATF mantiene registros y facilita el rastreo de armas de fuego robadas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Modificaciones de Armas de Fuego y Riesgos Legales",
+    "description": "<p>Modificar un arma de fuego puede parecer una forma de mejorar su rendimiento, pero puede conllevar graves riesgos legales y de seguridad. Ciertas modificaciones, como alterar el mecanismo del gatillo, convertir una semiautomática en automática o acortar el cañón, pueden ser ilegales según las leyes federales o estatales. Incluso los cambios estéticos pueden hacer que un arma incumpla con ciertas regulaciones de armas de fuego.</p><p>Las modificaciones inadecuadas pueden provocar disparos accidentales o fallos de funcionamiento que ponen en riesgo al usuario y a otras personas. Además, el uso de un arma de fuego modificada en defensa propia puede plantear dudas legales sobre intención, negligencia o imprudencia. Antes de realizar cualquier cambio en un arma de fuego, consulte siempre las leyes locales y a un armero certificado. Un ajuste aparentemente menor puede convertir un arma de fuego legal en ilegal, lo que puede resultar en fuertes sanciones o cargos penales.</p>",
+    "questions": [
+      {
+        "question": "¿Cuáles pueden ser las consecuencias de las modificaciones ilegales en armas de fuego?",
+        "answers": [
+          {
+            "answer": "Mayor cobertura de seguro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor valor de reventa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiempos de recarga más rápidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cargos penales",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las modificaciones ilegales pueden resultar en multas o prisión."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de modificación ilegal de un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Añadir una empuñadura de goma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pintar el arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Convertirla a fuego automático",
+            "isCorrect": true
+          },
+          {
+            "answer": "Instalar una linterna",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Convertir un arma a fuego automático es ilegal sin la licencia correspondiente."
+      },
+      {
+        "question": "¿Por qué son riesgosas las modificaciones en los mecanismos del gatillo?",
+        "answers": [
+          {
+            "answer": "Reducen la vida útil del arma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden hacer que el arma sea más silenciosa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son estéticamente poco atractivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden causar disparos accidentales",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las modificaciones del gatillo pueden hacer que las armas de fuego sean más propensas a fallas de disparo."
+      },
+      {
+        "question": "¿A quién debería consultar antes de modificar un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Un familiar",
+            "isCorrect": false
+          },
+          {
+            "answer": "El cajero de una armería",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un armero certificado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un grupo de redes sociales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los armeros certificados están capacitados para realizar modificaciones legales y seguras."
+      },
+      {
+        "question": "¿Qué debería verificar siempre antes de modificar su arma de fuego?",
+        "answers": [
+          {
+            "answer": "El valor de reventa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las leyes locales y federales",
+            "isCorrect": true
+          },
+          {
+            "answer": "La paleta de colores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las opiniones de los clientes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes varían según la región y pueden determinar qué es legal o no."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este Curso de Seguridad con Armas, esperamos que se lleve algo más que conocimientos prácticos: habrá adquirido un renovado respeto por la responsabilidad que conlleva el manejo y la posesión de un arma de fuego. Ya sea que la use por primera vez o que esté repasando principios importantes, este curso está diseñado para reforzar los valores fundamentales de concienciación, responsabilidad y preparación.</p><p>Hemos explorado temas esenciales como las reglas básicas de seguridad con armas de fuego, los procedimientos de manejo seguro, el almacenamiento responsable, los tipos y funciones de las armas de fuego, y la importancia del mantenimiento regular. Estas no son solo pautas, sino hábitos que salvan vidas y que lo protegen a usted, a sus seres queridos y a su comunidad.</p><p>La seguridad con armas de fuego no es una lección de una sola vez; es un compromiso continuo. Cada acción que realice con un arma de fuego (cargarla, portarla, guardarla, limpiarla) debe estar guiada por el conocimiento y la disciplina. Los errores con las armas pueden ser irreversibles, por eso su dedicación a la seguridad marca la diferencia.</p><p>Gracias por dar este importante paso para convertirse en un propietario de armas de fuego más seguro y responsable. Tu esfuerzo de hoy es una inversión en un futuro más seguro, para ti y para quienes te rodean. Mantente alerta, infórmate y trata siempre cada arma de fuego con el respeto que merece.</p>",
+    "questions": []
+  }
+]

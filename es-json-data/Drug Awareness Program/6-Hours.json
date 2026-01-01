@@ -1,0 +1,708 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Da el primer paso hacia la concientización y el empoderamiento!</p><p>Bienvenido al cuestionario del Programa de Concientización sobre Drogas: un paso esencial para comprender el impacto del consumo de sustancias y tomar decisiones de vida más saludables e informadas.</p><p>Este programa está diseñado para guiarte a través de los hechos, los riesgos y la realidad del consumo de drogas, ya sea alcohol, medicamentos recetados o sustancias ilícitas. Explorarás cómo las drogas afectan la mente y el cuerpo, influyen en la toma de decisiones y alteran el rumbo de tu vida personal y social.</p><p>A través de una serie de cuestionarios interactivos y preguntas de reflexión, adquirirás conocimientos valiosos, desafiarás ideas erróneas y descubrirás herramientas prácticas para resistir la presión social, afrontar el estrés y establecer metas significativas.</p><p>Al participar activamente, no solo aprendes, sino que inviertes en tu seguridad, tu futuro y tu capacidad para tomar decisiones responsables y seguras. Comencemos juntos este camino y construyamos una base sólida para una vida libre de drogas y empoderada.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender los efectos de las drogas en el cuerpo y el cerebro",
+    "description": "<p>Las drogas, ya sean legales o ilegales, tienen profundos efectos en el cuerpo y el cerebro humanos. Sustancias como el alcohol, la nicotina, la marihuana y los opioides interactúan con el sistema nervioso central y alteran la función cerebral. Estos cambios pueden afectar el estado de ánimo, la percepción, el comportamiento y la toma de decisiones. Con el tiempo, el consumo de drogas puede generar tolerancia (necesitar una mayor cantidad de la droga para lograr el mismo efecto), dependencia (sentir que se necesita la droga para funcionar) y adicción (búsqueda y consumo compulsivo de la droga a pesar de las consecuencias perjudiciales).</p><p>El consumo prolongado de drogas puede dañar órganos vitales como el hígado, el corazón y el cerebro. Puede afectar la memoria, la concentración y la regulación emocional, lo que dificulta realizar las tareas cotidianas o mantener relaciones. Además, las drogas pueden aumentar el riesgo de problemas de salud mental como ansiedad, depresión y psicosis. Comprender cómo actúan las drogas en el cuerpo nos ayuda a tomar decisiones más informadas y saludables sobre su consumo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué parte del cuerpo se ve más directamente afectada por el consumo de drogas?",
+        "answers": [
+          {
+            "answer": "El estómago",
+            "isCorrect": false
+          },
+          {
+            "answer": "El sistema nervioso central",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los huesos",
+            "isCorrect": false
+          },
+          {
+            "answer": "La piel",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las drogas afectan principalmente al cerebro y la médula espinal, que conforman el sistema nervioso central."
+      },
+      {
+        "question": "¿Qué es la tolerancia a las drogas?",
+        "answers": [
+          {
+            "answer": "Sensación de malestar después del consumo de drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "No sentir ningún efecto de la droga",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesitar una mayor cantidad de la droga para obtener el mismo efecto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Negarse a consumir drogas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La tolerancia se produce cuando el cuerpo se acostumbra a una droga y requiere una mayor cantidad para sentir el mismo efecto."
+      },
+      {
+        "question": "¿Qué problemas de salud mental se asocian comúnmente con el consumo prolongado de drogas?",
+        "answers": [
+          {
+            "answer": "Ansiedad y depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor regulación emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor felicidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de drogas puede alterar la química cerebral, lo que puede provocar ansiedad, depresión y otros problemas de salud mental."
+      },
+      {
+        "question": "¿Qué significa adicción?",
+        "answers": [
+          {
+            "answer": "Consumir drogas ocasionalmente",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tener interés en las drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumo compulsivo a pesar del daño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar las drogas por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción es una enfermedad crónica caracterizada por la búsqueda y el consumo compulsivo de drogas, incluso cuando causa daño."
+      },
+      {
+        "question": "¿Por qué es importante comprender cómo afectan las drogas al cuerpo y al cerebro?",
+        "answers": [
+          {
+            "answer": "Para tomar mejores decisiones sobre la salud",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para aprender a cultivar drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para incitar a otros a consumir drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ganar discusiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los efectos de las drogas ayuda a las personas a tomar decisiones más seguras e informadas sobre su salud."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel de la presión de grupo en el consumo de drogas",
+    "description": "<p>La presión de grupo es uno de los factores más influyentes en la decisión de una persona de consumir drogas, especialmente entre adolescentes y jóvenes adultos. Se refiere a la influencia de amigos, compañeros de clase o grupos sociales que animan o presionan a alguien para que actúe de cierta manera con el fin de ser aceptado o evitar el rechazo. El deseo de encajar o formar parte del grupo puede llevar a las personas a tomar decisiones arriesgadas, como experimentar con drogas.</p><p>Es importante reconocer que la presión de grupo puede ser tanto directa como indirecta. La presión de grupo directa implica ser incitado abiertamente a consumir drogas, mientras que la presión indirecta es más sutil, como estar cerca de personas que consumen drogas o creer que su consumo es común o aceptable. Desarrollar la confianza en uno mismo, establecer límites personales claros y aprender a decir \"no\" puede ayudar a las personas a resistir las influencias negativas y mantener el control sobre sus decisiones.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la presión de grupo?",
+        "answers": [
+          {
+            "answer": "La presión por obtener buenos resultados en la escuela",
+            "isCorrect": false
+          },
+          {
+            "answer": "La influencia de amigos o grupos sociales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las expectativas familiares",
+            "isCorrect": false
+          },
+          {
+            "answer": "La influencia de los medios de comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo proviene de amigos o grupos sociales que influyen en las decisiones y comportamientos."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de presión de grupo indirecta?",
+        "answers": [
+          {
+            "answer": "Ver a amigos consumir drogas y sentir el impulso de unirse",
+            "isCorrect": true
+          },
+          {
+            "answer": "Que te ofrezcan drogas directamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que un profesor te recomiende probar algo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ver un anuncio antidrogas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión indirecta puede surgir simplemente al observar a otros consumir drogas y querer encajar."
+      },
+      {
+        "question": "¿Por qué la gente suele ceder ante la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Están bien informados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quieren sentirse aceptados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Les desagradan sus compañeros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confían en sus decisiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas personas consumen drogas para encajar o evitar ser excluidas."
+      },
+      {
+        "question": "¿Cómo se puede resistir la presión de grupo eficazmente?",
+        "answers": [
+          {
+            "answer": "Evitar establecer límites",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardar silencio e ignorarla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollar autoconfianza y decir no con firmeza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Unirse temporalmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La confianza y la asertividad ayudan a las personas a tomar decisiones independientes y saludables."
+      },
+      {
+        "question": "¿Cuál es una estrategia útil para evitar situaciones donde podría ocurrir el consumo de drogas?",
+        "answers": [
+          {
+            "answer": "Aislarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elegir amigos que compartan tus valores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir siempre a la multitud",
+            "isCorrect": false
+          },
+          {
+            "answer": "No salir nunca de casa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Rodearte de personas con ideas afines ayuda a mantener límites saludables y a evitar la presión."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Medicamentos con y sin receta: Riesgos ocultos",
+    "description": "<p>Si bien los medicamentos con y sin receta son legales y se utilizan con frecuencia con fines médicos, no están exentos de riesgos. Cuando se toman de forma incorrecta (por ejemplo, en dosis más altas, con mayor frecuencia de la prescrita o mezclados con otras sustancias), estos medicamentos pueden ser tan peligrosos como las drogas ilegales. Algunos medicamentos comunes con receta que se suelen usar indebidamente son los opioides (analgésicos), los estimulantes (para el TDAH) y los depresores (para la ansiedad o el sueño).</p><p>Muchas personas creen erróneamente que, por el simple hecho de que un medicamento sea recetado por un médico o vendido en una farmacia, es automáticamente seguro. Sin embargo, el uso indebido puede provocar adicción, sobredosis y graves problemas de salud. También es ilegal compartir o tomar medicamentos recetados que no le hayan sido prescritos. Comprender cómo usar los medicamentos de forma responsable y reconocer su potencial dañino es fundamental para prevenir el uso indebido accidental.</p>",
+    "questions": [
+      {
+        "question": "¿Qué hace que los medicamentos con receta sean potencialmente peligrosos?",
+        "answers": [
+          {
+            "answer": "Solo se administran en hospitales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son completamente seguras en cualquier dosis",
+            "isCorrect": false
+          },
+          {
+            "answer": "El mal uso puede provocar adicción o sobredosis",
+            "isCorrect": true
+          },
+          {
+            "answer": "Son solo para adultos mayores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomar medicamentos recetados de forma incorrecta puede conllevar graves riesgos para la salud, incluyendo la adicción."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de mal uso de un medicamento recetado?",
+        "answers": [
+          {
+            "answer": "Tomarlo en el horario prescrito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar la medicación de otra persona",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir las instrucciones del médico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer preguntas al farmacéutico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Usar una receta que no te ha sido prescrita es un mal uso y puede ser ilegal."
+      },
+      {
+        "question": "¿Cuál es una idea errónea común sobre los medicamentos de venta libre?",
+        "answers": [
+          {
+            "answer": "Siempre son inseguros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo están disponibles en hospitales",
+            "isCorrect": false
+          },
+          {
+            "answer": "No se pueden usar indebidamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Son solo para niños",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A menudo se cree que los medicamentos de venta libre son inofensivos, pero su uso indebido puede causar graves problemas de salud."
+      },
+      {
+        "question": "¿Por qué es peligroso mezclar medicamentos recetados con alcohol?",
+        "answers": [
+          {
+            "answer": "Aumenta el costo de los medicamentos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que los medicamentos actúen más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es divertido y seguro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede causar interacciones dañinas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Mezclar sustancias como el alcohol con medicamentos puede provocar efectos secundarios que ponen en riesgo la vida."
+      },
+      {
+        "question": "¿Cuál es una manera de prevenir el uso indebido de medicamentos recetados?",
+        "answers": [
+          {
+            "answer": "Evitar leer la etiqueta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Compartir con un amigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguir siempre la dosis prescrita",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mezclar con medicamentos de venta libre",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Seguir la dosis y las instrucciones es esencial para el uso seguro de cualquier medicamento."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer los desencadenantes y los patrones de conducta de riesgo",
+    "description": "<p>Comprender qué lleva a una persona a consumir drogas es fundamental para la prevención y la recuperación. Los desencadenantes son señales internas o externas que pueden provocar antojos o consumo de sustancias. Estos pueden incluir estrés, situaciones sociales, angustia emocional, aburrimiento o incluso personas y lugares específicos. Reconocer los desencadenantes personales y desarrollar mecanismos de afrontamiento saludables es crucial para mantenerse libre de drogas.</p><p>Los patrones de conducta de riesgo suelen surgir cuando las personas no son conscientes de cómo su entorno, pensamientos y hábitos contribuyen al consumo de sustancias. Aprender a identificar estos patrones permite realizar cambios proactivos, como evitar situaciones de alto riesgo, practicar el manejo del estrés y buscar apoyo social. Ser consciente de uno mismo y practicar la atención plena ayuda a crear una rutina más saludable y a reducir el riesgo de recaída.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es un desencadenante en el contexto del consumo de sustancias?",
+        "answers": [
+          {
+            "answer": "Un tipo de droga",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una persona que consume drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un estímulo que provoca el deseo o el consumo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un lugar donde se fabrican drogas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los desencadenantes son estímulos —emocionales o ambientales— que aumentan el deseo de consumir sustancias."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones puede ser un desencadenante?",
+        "answers": [
+          {
+            "answer": "Estudiar para un examen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ver una película en casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Salir a caminar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ver a alguien consumir drogas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La exposición al consumo de drogas puede desencadenar el deseo y aumentar el riesgo de recaída."
+      },
+      {
+        "question": "¿Cómo se pueden evitar los patrones de conducta de riesgo?",
+        "answers": [
+          {
+            "answer": "Ignorar sus hábitos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar a que ocurra una crisis",
+            "isCorrect": false
+          },
+          {
+            "answer": "Identificar y cambiar las rutinas dañinas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Repetir el mismo comportamiento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer y modificar las conductas de riesgo puede prevenir el consumo de sustancias."
+      },
+      {
+        "question": "¿Cuál es una manera saludable de afrontar el estrés sin consumir drogas?",
+        "answers": [
+          {
+            "answer": "Aislarse de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer ejercicio o meditar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar pastillas al azar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar hacer cualquier cosa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las estrategias saludables para afrontar el estrés lo reducen y disminuyen la tentación de consumir sustancias."
+      },
+      {
+        "question": "¿Por qué es importante la autoconciencia para prevenir el consumo de drogas?",
+        "answers": [
+          {
+            "answer": "Ayuda a ignorar los problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Provoca tristeza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite comprender mejor los desencadenantes y los hábitos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta la negación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de las propias emociones y acciones ayuda a prevenir conductas de riesgo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Estableciendo metas para un futuro libre de drogas",
+    "description": "<p>Crear metas personales es una herramienta poderosa para mantener el compromiso con un estilo de vida libre de drogas. Ya sea enfocarse en la educación, construir una carrera, mejorar la salud o fortalecer las relaciones, tener una visión del futuro proporciona motivación y dirección. Las metas dan a las personas una razón para resistir la tentación y superar los desafíos sin recurrir a las drogas.</p><p>Establecer metas realistas, medibles y significativas es clave. Los pequeños pasos alcanzables generan confianza e impulso. Además, los sistemas de apoyo, como la familia, los mentores o los grupos de apoyo, desempeñan un papel vital para ayudar a las personas a ser responsables. Con metas claras y el apoyo adecuado, cualquiera puede construir un futuro basado en el propósito, la realización y la resiliencia.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué son importantes las metas personales en la recuperación y la prevención?",
+        "answers": [
+          {
+            "answer": "Crean más estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecen dirección y motivación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Distraen de la realidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son innecesarias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas ayudan a las personas a mantenerse enfocadas y a resistir el consumo de drogas al darles un propósito."
+      },
+      {
+        "question": "¿Qué tipo de metas se deben establecer?",
+        "answers": [
+          {
+            "answer": "Vagas y distantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Poco realistas y difíciles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Realistas y medibles",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aleatorias y no planificadas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas alcanzables son más efectivas y motivadoras a largo plazo."
+      },
+      {
+        "question": "¿Qué puede ayudar a alguien a mantenerse comprometido con sus metas?",
+        "answers": [
+          {
+            "answer": "Mantenerlas en secreto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el progreso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Compartirlas con una red de apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "No establecer plazos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas de confianza pueden brindar apoyo, recordatorios y ánimo."
+      },
+      {
+        "question": "¿Cómo previenen las metas las recaídas?",
+        "answers": [
+          {
+            "answer": "Distrayendo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Centrando la atención en el crecimiento personal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aislando a la persona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Eliminando toda presión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las metas desvían la atención de las drogas hacia actividades constructivas y significativas."
+      },
+      {
+        "question": "¿Cuál es el primer paso para fijar una meta?",
+        "answers": [
+          {
+            "answer": "Rendirse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Identificar qué se quiere lograr",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar la motivación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Establecer un objetivo claro es la base de cualquier proceso de fijación de metas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tipos de drogas de abuso común",
+    "description": "<p>Comprender los distintos tipos de drogas de abuso común es fundamental para reconocer los riesgos y tomar decisiones informadas. Las drogas se pueden clasificar en categorías según sus efectos en el cuerpo y la mente. Algunas sustancias de abuso común incluyen estimulantes (como la cocaína y la metanfetamina), depresores (como el alcohol y las benzodiazepinas), opioides (como la heroína y los analgésicos recetados), alucinógenos (como el LSD y el PCP) y cannabis. Cada tipo afecta al cerebro de manera diferente, alterando el estado de ánimo, la percepción y el comportamiento. Reconocer estas categorías ayuda a identificar patrones de abuso y a buscar la ayuda adecuada. Estar informado te da el poder de evitar sustancias peligrosas y apoyar a quienes puedan estar pasando por dificultades.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de las siguientes sustancias se clasifica como estimulante?",
+        "answers": [
+          {
+            "answer": "Heroína",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cocaína",
+            "isCorrect": true
+          },
+          {
+            "answer": "Alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "LSD",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La cocaína es un estimulante que aumenta el estado de alerta y los niveles de energía."
+      },
+      {
+        "question": "¿Qué tipo de droga es la heroína?",
+        "answers": [
+          {
+            "answer": "Depresor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alucinógeno",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estimulante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Opioide",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La heroína es un opioide que deprime el sistema nervioso central y alivia el dolor."
+      },
+      {
+        "question": "¿Qué categoría de drogas se sabe que altera la percepción y causa alucinaciones?",
+        "answers": [
+          {
+            "answer": "Depresores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alucinógenos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Estimulantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Opioides",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los alucinógenos afectan al cerebro distorsionando la realidad y provocando alucinaciones."
+      },
+      {
+        "question": "¿A qué clasificación de drogas pertenece el alcohol?",
+        "answers": [
+          {
+            "answer": "Estimulante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Opioide",
+            "isCorrect": false
+          },
+          {
+            "answer": "Depresor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Alucinógeno",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol ralentiza la actividad cerebral y se clasifica como depresor."
+      },
+      {
+        "question": "¿Cómo se clasifica mejor el cannabis?",
+        "answers": [
+          {
+            "answer": "Alucinógeno",
+            "isCorrect": true
+          },
+          {
+            "answer": "Opioide",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estimulante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Depresor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El cannabis puede tener efectos alucinógenos, aunque también posee propiedades depresoras."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este Programa de Concientización sobre Drogas, esperamos que haya obtenido mucho más que información: ha adquirido comprensión, conciencia y un mayor sentido de responsabilidad por su salud y bienestar. Entender los efectos, riesgos y consecuencias del consumo de drogas es un paso crucial para tomar decisiones más seguras y saludables para usted y quienes le rodean.</p><p>A lo largo de este programa, hemos abordado temas importantes como el impacto de las drogas en el cuerpo y la mente, el reconocimiento de los desencadenantes, el desarrollo de estrategias de afrontamiento y el valor de las redes de apoyo. Estas lecciones tienen como objetivo empoderarlo para resistir las presiones, identificar los riesgos a tiempo y tomar el control de su futuro con confianza.</p><p>Recuerde: la concientización es la base de la prevención y la recuperación. Tomar decisiones conscientes sobre las drogas no se trata de perfección, sino de estar informado, ser resiliente y comprometerse con una vida de bienestar y propósito.</p><p>Gracias por dedicar su tiempo y esfuerzo a este programa. Que el conocimiento y las habilidades que ha desarrollado aquí lo guíen hacia decisiones más saludables y un futuro más brillante y libre de drogas. Sigue creciendo, mantente fuerte y cree en tu capacidad para realizar cambios positivos.</p>",
+    "questions": []
+  }
+]

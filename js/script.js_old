@@ -1,0 +1,691 @@
+jQuery(document).ready(function(){
+    
+    jQuery(document).on('click', '#disclaimer_link span', function(){
+
+       jQuery('.disclaim-column').fadeIn();
+
+    });
+
+    jQuery(document).on('click', '#close_disclaimer', function(){
+
+       jQuery('.disclaim-column').fadeOut();
+
+    });
+
+    jQuery(document).on('click', '#reattempt_link span', function(){
+
+       jQuery('.reattempt-column').fadeIn();
+
+    });
+
+    jQuery(document).on('click', '#close_reattempt', function(){
+
+       jQuery('.reattempt-column').fadeOut();
+
+    });
+
+    jQuery(document).on('submit',".next_quiz",function(event){
+
+        event.preventDefault();
+
+        var self = jQuery(this);
+
+        jQuery.ajax({
+
+            type: "POST",
+
+            url: self.attr('action'),
+
+            data: self.serialize(),
+
+            beforeSend: function(xhr){
+
+                self.find('input[type="submit"]').attr("disabled",true);
+
+                //xhr.setRequestHeader('X-WP-Nonce', ajax.nonce);
+
+            },
+
+            success: function (response) { 
+
+                self.find('input[type="submit"]').attr("disabled",false);
+
+                if(response.downloaded==1){
+
+                    // Create a new link element
+
+                    var link = document.createElement('a');
+
+                    // Set the href attribute to the PHP script URL
+
+                    link.href = response.url;
+
+                    link.download = response.name; // Adjust file name as necessary
+
+                    // Append the link to the body (necessary for Firefox)
+
+                    document.body.appendChild(link);
+
+                    // Trigger a click on the link to start the download
+
+                    link.click();
+
+                    // Remove the link from the document
+
+                    document.body.removeChild(link);
+
+                }
+
+                else{
+
+                    window.location.reload();
+
+                }
+
+            }
+
+        });
+
+    })
+
+    jQuery(document).on('click',"#print_certicficate",function(event){
+
+        event.preventDefault();
+
+        var image = document.getElementById('certicficate_image');
+
+        var printWindow = window.open('', 'Print Window','height=600,width=800');
+
+        printWindow.document.write('<html><head><title>Print Window</title>');
+
+        printWindow.document.write('</head><body ><img style="width:100%;" src=\'');
+
+        printWindow.document.write(image.src);
+
+        printWindow.document.write('\' /></body></html>');
+
+        printWindow.document.close();
+
+        printWindow.print();
+
+    });
+
+    var step = jQuery("#step").val()
+
+    if(step=="conclusion"){
+
+        jQuery("#conclusion").show();
+
+        jQuery('.holder_name_form').show();
+
+		jQuery(`#certificate-holder-label`).show();
+
+        jQuery(`.disclaimer-check`).show();
+
+        jQuery(`#next_quiz input[name="certificate_holder"]`).show();
+
+        setTimeout(function(){
+
+            jQuery(".disclaim-column").fadeIn();
+
+        }, 500);
+
+    }
+
+    else{
+
+        jQuery("#next").show();
+
+        if(document.getElementsByClassName('quiz').length>1 ){ 
+
+            jQuery("#back").show();
+
+        }
+
+    }
+
+    jQuery('.quiz').last().addClass('active_quiz');
+
+    jQuery(".active_quiz").show();
+
+
+
+    var correctAnswer = "";
+
+    var explanation = "";
+
+    var $id = 1;
+
+    var answersIndex = ["A","B","C","D","E","F"];
+
+    jQuery(document).on('change',".active_quiz input[type='radio']",function(){
+
+        var answer = '';
+
+        if(jQuery(this).is(":checked")){
+
+            answer = jQuery(this).val()
+
+            jQuery(".active_quiz .warning").remove();
+
+            if(jQuery(this).data('correct')!=1){
+
+                jQuery(".active_quiz .explanation .explanation_inner").show();
+
+            }
+
+        }
+
+        jQuery(".active_quiz input[type='radio']").attr("disabled",true)
+
+        var quiz_number = jQuery("#quiz_number").val();
+
+        var question_number = jQuery("#question_number").val();
+
+
+
+        jQuery.ajax({
+
+            type: "post",
+
+            url: ajax.ajaxurl,
+
+            data:`action=updateResult&quiz_number=${quiz_number}&question_number=${question_number}&answer=${answer}&id=${jQuery("#id").val()}`,
+
+            dataType: "json",
+
+            success: function (response) {
+
+
+
+            }
+
+        });
+
+    });
+
+    jQuery("#back").on('click', function(event) {
+
+        event.preventDefault();
+
+        jQuery('.active_quiz').prev().addClass('active_quiz')
+
+        jQuery('.active_quiz').last().hide()
+
+        jQuery('.active_quiz').last().removeClass('active_quiz');
+
+        jQuery('.active_quiz').show();
+
+
+
+        $attrID = jQuery('.active_quiz').attr('id').split('-')[1];
+
+        if($attrID==1){ jQuery("#back").hide();}
+
+    });
+
+    jQuery(`#reattempt-form`).on('submit', function(event) {
+
+        event.preventDefault();
+
+        var self = jQuery(this);
+
+        jQuery.ajax({
+
+            type: "post",
+
+            url: ajax.ajaxurl,
+
+            data: `${self.serialize()}&action=reattempt`,
+
+            beforeSend: function(){
+
+                self.find('input[type="submit"]').attr("disabled",true);
+
+            },
+
+            success: function (response) { 
+
+                jQuery("#after_quiz").submit();
+
+            }
+
+        });
+
+    });
+
+    jQuery("#next_quiz").on('submit', function(event) {
+
+        event.preventDefault();
+
+        var data = jQuery(this).serialize();
+
+        var action = jQuery(this).attr('action');
+
+
+
+        jQuery.ajax({
+
+            type: "post",
+
+            url: action,
+
+            data: data,
+
+            dataType: "html",
+
+            success: function (response) { 
+
+                jQuery("#after_quiz").submit();
+
+            }
+
+        });
+
+    });
+
+    jQuery("#next").on('click', function(event) {
+
+        event.preventDefault();
+
+        var varition_id = jQuery("#varition_id").val();
+
+        var product_id = jQuery("#product_id").val();
+
+        var question_number = jQuery("#question_number").val();
+
+        var question_total = jQuery("#question_total").val();
+
+        var quiz_number = jQuery("#quiz_number").val();
+
+        var quiz_total = jQuery("#quiz_total").val();
+
+        var quiz_id = jQuery("#quiz_id").val();
+
+        var id = jQuery("#id").val();
+
+        var checked = false;
+
+
+
+        if(jQuery('.active_quiz').next().hasClass('quiz')){
+
+            showNext();
+
+        }
+
+        else{
+
+            if(step=="introduction"){
+
+                var data = `action=getStudyMaterial&varition_id=${varition_id}&product_id=${product_id}&id=${id}`;
+
+            }
+
+            else if(step=="studymaterial"){
+
+                var data = `action=getQuiz&varition_id=${varition_id}&product_id=${product_id}&quiz_number=${quiz_number}&id=${id}`
+
+            }
+
+            else if(step=="quiz"){
+
+                var data = `action=getQuestion&quiz_id=${quiz_id}&question_number=${question_number}&id=${id}&quiz_number=${quiz_number}`;
+
+            }
+
+            else if(step=="question"){
+
+                jQuery(".active_quiz .warning").remove();
+
+                jQuery( ".active_quiz input[type='radio']" ).each(function( i ) {
+
+                    if(jQuery(this).is(":checked")){ checked = true; }
+
+                });
+
+                if(!checked){
+
+                    jQuery(".active_quiz .answers").after("<p class='warning'>Please select an answer and then click next</p>");
+
+                    return false; 
+
+                }
+
+                if(question_total<question_number && quiz_total == quiz_number){
+
+                    step = "conclusion";
+
+                }
+
+                else if(question_total<question_number){
+
+                    quiz_number++;
+
+                    var data = `action=getQuiz&varition_id=${varition_id}&product_id=${product_id}&quiz_number=${quiz_number}&id=${id}`;
+
+                    jQuery("#quiz_number").val(quiz_number);
+
+
+
+                    step ="studymaterial";
+
+                }
+
+                else{
+
+                    var data = "action=getQuestion&quiz_id="+quiz_id+"&question_number="+question_number+"&id="+id+"&quiz_number="+quiz_number
+
+                }
+
+            }
+
+            if(step=='conclusion'){
+
+                $id++;
+
+                jQuery("#back").hide();
+
+                jQuery("#next").hide();
+
+
+
+                var conclusion_content = jQuery("#conclusion_content").html();
+
+                var qz_disclaimer = jQuery(`#qz_disclaimer`).html()
+
+                var conclusion = `<div class="quiz active_quiz" style="display:none;" id="quiz-${$id}">${conclusion_content}${qz_disclaimer}</div>`
+
+
+
+                jQuery(conclusion).insertAfter(".active_quiz");
+
+                jQuery('.active_quiz').first().hide();
+
+                jQuery('.active_quiz').first().removeClass('active_quiz');
+
+                jQuery(".active_quiz").show();
+
+                jQuery("#conclusion").show();
+
+                jQuery('.holder_name_form').show();
+
+				jQuery(`#certificate-holder-label`).show();
+
+                jQuery(`#next_quiz input[name="certificate_holder"]`).show();
+
+                jQuery(`.disclaimer-check`).show();
+
+                chageStep(1);
+
+
+
+                setTimeout(function(){
+
+                    jQuery(".disclaim-column").fadeIn();
+
+                }, 500);
+
+            }
+
+            else{
+
+                jQuery.ajax({
+
+                    type: "post",
+
+                    url: ajax.ajaxurl,
+
+                    data: data,
+
+                    dataType: "json",
+
+                    success: function (response) {
+
+                        $id++;
+
+                        if(step=="introduction"){
+
+                            var study_materials = ""; 
+
+                            study_materials += jQuery.map(response.data.study_materials, function(material) {
+
+                                var sanitizedTitle = material.material_title.replace(/\\/g, ''); // Remove backslashes
+
+                                return `<div class="disclaim-info">
+
+                                    <p>${sanitizedTitle}</p>
+
+                                    <a href="${material.material_url}" target="_blank">Click Here</a>
+
+                                </div>`;
+
+                            }).join(''); // Join the array elements into a single string without commas
+
+                            var pdfLink = '';
+
+                            if (response.data.study_materials_attach) {
+
+                                pdfLink = `<a href="${response.data.study_materials_attach}" target="_blank" class="view-pdf">View PDF</a>`;
+
+                            }
+
+                            var quiz = `<div class="quiz active_quiz" style="display:none;" id="quiz-${$id}">
+
+                                <h3>${response.data.title}</h3>
+
+                                <p>${response.data.description}</p>
+
+                                <div class="disclaim-info-wrapper">
+
+                                    <div class="disclaim-info-head">
+
+                                        <h3>Download Study Material</h3>
+
+                                        ${pdfLink}
+
+                                    </div>
+
+                                    ${study_materials}
+
+                                </div>
+
+                            </div>`
+
+
+
+                            jQuery(quiz).insertAfter(".active_quiz");
+
+                            jQuery("#back").show()
+
+                            step = 'studymaterial';
+
+                        }
+
+                        else if(step=="studymaterial"){
+
+                            var quiz = `<div class="quiz active_quiz" style="display:none;" id="quiz-${$id}">
+
+                                <h3>${response.data.name.replace(/\\/g, '')}</h3>${response.data.description.replace(/\\/g, '')}
+
+                            </div>`;
+
+
+
+                            jQuery(quiz).insertAfter(".active_quiz");
+
+                            jQuery("#back").show()
+
+                            step = 'quiz';
+
+                            jQuery("#question_total").val(response.question_total)
+
+                            jQuery("#quiz_id").val(response.data.id);
+
+                            jQuery("#question_number").val(1);
+
+                        }
+
+                        else if(step=="quiz" || step=="question"){
+
+                            var answers = ""; 
+
+                            jQuery.each(response.data.answers, function( key, value) {
+
+                                var answer = value.answer
+
+                                answer = answer.replace("\'", "'");
+
+                                answer = answer.replace('\"', '"');
+
+                                answers += `<label>
+
+                                    <div class="custom-chekbox radio">
+
+                                        <input type="radio" name="answers${response.data.id}" class="answers" value="${key}" data-correct="${value.isCorrect}" ><span></span>
+
+                                    </div>
+
+                                    ${answersIndex[key]}. ${answer.replace(/\\/g, '')}
+
+                                </label>`;
+
+                                if(value.isCorrect==1){ correctAnswer = `${answersIndex[key]}. ${answer}`;}
+
+                            })
+
+                            explanation = response.data.explanation;
+
+                            explanation_content = `<h5><span>Correct Answer: </span>${correctAnswer.replace(/\\/g, '')}</h5>`;
+
+
+
+                            if(explanation!=""){
+
+                                explanation_content += `<h5><span>Response To Correct Answer: </span>${explanation.replace(/\\/g, '')}</h5>`;
+
+                            }
+
+
+
+                            var question = `<div class="quiz active_quiz" style="display:none;" id="quiz-`+$id+`">
+
+                                <div id="question"><p>`+response.data.question.replace(/\\/g, '')+`</p></div><ol class="answers" >`+answers+`</ol>
+
+                                <div class="explanation" ><div class="explanation_inner" style="display:none">`+explanation_content+`</div></div>
+
+                            </div>`;
+
+
+
+                            jQuery(question).insertAfter(".active_quiz");
+
+                            var question_number = jQuery("#question_number").val()
+
+                            question_number++;
+
+                            jQuery("#question_number").val(question_number)
+
+                            step = 'question';
+
+                        }
+
+                        jQuery('.active_quiz').first().hide();
+
+                        jQuery('.active_quiz').first().removeClass('active_quiz');;
+
+                        jQuery(".active_quiz").show();
+
+                        jQuery("#step").val(step)
+
+                    },
+
+                    complete: function () {
+
+
+
+                    },
+
+                });
+
+            }
+
+        }
+
+    });
+
+});
+
+function showNext(){
+
+    jQuery("#back").show();
+
+    jQuery('.active_quiz').next().addClass('active_quiz')
+
+    jQuery('.active_quiz').first().hide();
+
+    jQuery('.active_quiz').first().removeClass('active_quiz');
+
+    jQuery(".active_quiz").show();
+
+}
+
+function chageStep(step){
+
+    jQuery.ajax({
+
+        type: "post",
+
+        url: ajax.ajaxurl,
+
+        data : `action=chageStep&step=${step}&id=${jQuery("#id").val()}`,
+
+        dataType: "json",
+
+        success: function (response) {
+
+
+
+        },
+
+        complete: function () {
+
+
+
+        },
+
+    });
+
+}
+
+const checkbox = document.getElementById('disclaimer-check');
+
+const submitButton = document.getElementById('conclusion');
+
+
+
+if(checkbox){
+
+   // Enable or disable submit button based on checkbox state
+
+    checkbox.addEventListener('change', function() {
+
+        if (checkbox.checked) {
+
+            submitButton.disabled = false; // Enable the submit button
+
+        } else {
+
+            submitButton.disabled = true; // Disable the submit button
+
+        }
+
+    }); 
+
+}
+
+window.onload = function() {
+
+    window.onbeforeunload = null;
+
+};

@@ -1,0 +1,1172 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comencemos tu camino hacia la concientización, la responsabilidad y el cambio!</p><p>Cada decisión que tomamos influye no solo en nuestro propio camino, sino también en la vida de quienes nos rodean. Para quienes han enfrentado dificultades relacionadas con el consumo de drogas, comprender el impacto de estas decisiones se vuelve aún más crucial. Ese es el propósito de este Programa de Educación para Delincuentes por Drogas.</p><p>En las siguientes secciones, explorarás los efectos del consumo de sustancias, comprenderás las consecuencias legales y personales, y aprenderás estrategias más saludables para manejar las emociones, el estrés y los desafíos cotidianos. Este cuestionario está diseñado para reforzar tu comprensión y ayudarte a aplicar lo aprendido en situaciones de la vida real.</p><p>Al participar activamente, no solo completas un curso, sino que das pasos significativos hacia el crecimiento personal, un mejor juicio y un futuro más positivo. ¡Comencemos y hagamos de esto el inicio de una transformación duradera!</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender el abuso de sustancias y sus efectos",
+    "description": "<p>El abuso de sustancias no solo afecta a la persona que las consume; afecta a familias, lugares de trabajo y comunidades enteras. Las consecuencias físicas pueden ser graves, desde daños en los órganos y debilitamiento del sistema inmunitario hasta problemas de salud mental como ansiedad, depresión y psicosis. Socialmente, el consumo de drogas puede provocar relaciones tensas, pérdida del empleo, problemas legales y dificultades económicas.</p><p>Además, la dependencia de sustancias altera la química cerebral, lo que dificulta cada vez más que las personas tomen decisiones acertadas. Comprender cómo las sustancias alteran el sistema de recompensa del cerebro es fundamental para entender por qué el abuso de drogas no es simplemente una cuestión de fuerza de voluntad. La educación sobre estos efectos es un primer paso crucial hacia una recuperación duradera.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una de las principales formas en que el abuso de sustancias afecta al cerebro?",
+        "answers": [
+          {
+            "answer": "Altera el sistema de recompensa del cerebro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Equilibra los niveles hormonales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la función de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Potencia el razonamiento lógico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso de drogas altera el sistema de recompensa natural del cerebro, lo que dificulta que las personas disfruten de las actividades cotidianas."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un efecto social del abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Mejora de los patrones de sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalecimiento de los lazos familiares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida del empleo y problemas de pareja",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor estabilidad financiera",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de drogas puede perjudicar la carrera profesional y las relaciones personales, lo que conlleva inestabilidad social."
+      },
+      {
+        "question": "¿Por qué es difícil para las personas con dependencia a las sustancias tomar decisiones acertadas?",
+        "answers": [
+          {
+            "answer": "No les interesa tomar decisiones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las drogas dañan su capacidad auditiva.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tienen demasiada información.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El consumo de sustancias altera la química cerebral.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las drogas interfieren con la función cerebral, lo que puede afectar el juicio y la toma de decisiones."
+      },
+      {
+        "question": "¿Qué problemas de salud mental puede provocar el abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Mayor concentración.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor estado de ánimo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad y depresión.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ninguno.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de drogas está estrechamente relacionado con diversos trastornos de salud mental."
+      },
+      {
+        "question": "¿Cuál es una razón por la que el abuso de sustancias es más que un simple problema de fuerza de voluntad?",
+        "answers": [
+          {
+            "answer": "Las personas disfrutan de la dependencia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Causa cambios físicos y químicos en el cerebro.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta el tamaño del cerebro.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que las personas sean más inteligentes.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción implica cambios en el cerebro que hacen que dejar las drogas sea extremadamente difícil sin ayuda."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias legales de los delitos relacionados con las drogas",
+    "description": "<p>Los delitos relacionados con las drogas conllevan graves consecuencias legales. Dependiendo de la sustancia, la cantidad y la jurisdicción, las personas pueden enfrentarse a multas, servicio comunitario, libertad condicional y largas penas de prisión. Los antecedentes penales por delitos de drogas también pueden afectar a la capacidad de una persona para obtener empleo, vivienda o acceso a la educación.</p><p>Es importante comprender cómo el sistema legal trata los delitos de drogas y por qué existen leyes para prevenir la distribución y el uso indebido de sustancias controladas. Conocer las consecuencias suele ser un fuerte elemento disuasorio y motiva a las personas a evitar futuros problemas legales.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una posible consecuencia de ser condenado por un delito de drogas?",
+        "answers": [
+          {
+            "answer": "Recibir una deducción fiscal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obtener días de vacaciones adicionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejores oportunidades laborales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Libertad condicional o prisión",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las condenas por drogas suelen conllevar sanciones legales, incluyendo penas de cárcel o libertad condicional supervisada."
+      },
+      {
+        "question": "¿Cómo puede afectar tu futuro una condena relacionada con drogas?",
+        "answers": [
+          {
+            "answer": "Garantiza un ascenso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a obtener préstamos estudiantiles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede limitar las oportunidades de empleo y vivienda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora tu historial crediticio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los antecedentes penales pueden dificultar la búsqueda de empleo, vivienda o el acceso a ciertos beneficios públicos."
+      },
+      {
+        "question": "¿Por qué las leyes regulan las sustancias controladas?",
+        "answers": [
+          {
+            "answer": "Para mejorar el turismo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir el abuso y proteger la salud pública",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para promover la alimentación saludable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para fomentar la experimentación con drogas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes sobre drogas están diseñadas para reducir el daño a las personas y a la sociedad."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de una pena no privativa de libertad por delitos relacionados con drogas?",
+        "answers": [
+          {
+            "answer": "Recibir una beca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicio comunitario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Viajes gratis",
+            "isCorrect": false
+          },
+          {
+            "answer": "Licencia para vender drogas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales pueden asignar servicio comunitario como alternativa a la cárcel para algunos delincuentes."
+      },
+      {
+        "question": "¿Cómo puede el conocimiento de las consecuencias legales ayudar a disuadir el consumo de drogas?",
+        "answers": [
+          {
+            "answer": "Reduce el hambre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea temor a tomar mejores decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la conciencia sobre las graves consecuencias del consumo de drogas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta el comportamiento impulsivo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los riesgos legales ayuda a las personas a pensarlo dos veces antes de consumir drogas ilegales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Mecanismos de afrontamiento saludables para evitar el consumo de drogas",
+    "description": "<p>Una de las principales razones por las que las personas recurren a las drogas es para escapar del estrés, el dolor emocional o los problemas de salud mental. Aprender mecanismos de afrontamiento saludables es fundamental para la recuperación y la prevención de recaídas. Estas estrategias incluyen hacer ejercicio con regularidad, hablar con amigos o terapeutas que brinden apoyo, practicar la atención plena, dedicarse a pasatiempos y desarrollar una rutina diaria estructurada.</p><p>Al reemplazar el consumo de drogas con comportamientos más saludables, las personas pueden reducir las ansias y mejorar su calidad de vida en general. Las habilidades de afrontamiento no solo ayudan a evitar las recaídas, sino que también empoderan a las personas para enfrentar los desafíos de la vida con resiliencia y confianza.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué muchas personas comienzan a consumir drogas?",
+        "answers": [
+          {
+            "answer": "Para ser más productivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para manejar el dolor emocional o el estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para mejorar su alimentación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mejorar su rendimiento académico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los problemas emocionales son un desencadenante común del consumo de drogas."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un mecanismo de afrontamiento saludable?",
+        "answers": [
+          {
+            "answer": "Aislarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar drogas para relajarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar con un terapeuta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Saltarse comidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar apoyo profesional es una manera constructiva de manejar las emociones."
+      },
+      {
+        "question": "¿Qué papel juega el ejercicio regular en la recuperación?",
+        "answers": [
+          {
+            "answer": "Aumenta las ansias de consumir drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminuye el estado de ánimo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el estrés y mejora el bienestar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Causa fatiga",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La actividad física puede ayudar a regular el estado de ánimo y reducir las ganas de consumir sustancias."
+      },
+      {
+        "question": "¿Cómo puede una rutina estructurada ayudar en la recuperación?",
+        "answers": [
+          {
+            "answer": "Proporciona estabilidad y propósito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Limita las oportunidades para comportamientos positivos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea aburrimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promueve la pereza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una rutina constante puede mantener a las personas enfocadas y reducir la tentación de recaer."
+      },
+      {
+        "question": "¿Por qué es importante practicar pasatiempos durante la recuperación?",
+        "answers": [
+          {
+            "answer": "Distraen de las responsabilidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentan el aislamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ocupan el tiempo con actividades significativas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Promueven conductas de riesgo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los pasatiempos ofrecen una forma sana de desahogarse y reducen el aburrimiento, que puede ser un factor desencadenante de una recaída."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender la recaída y la recuperación",
+    "description": "<p>La recuperación de la adicción a las sustancias no es un camino recto; a menudo implica contratiempos. Una recaída ocurre cuando una persona vuelve a consumir sustancias después de un período de mejoría. No significa un fracaso, sino una señal de que se necesitan ajustes en el plan de recuperación.</p><p>Comprender qué desencadena una recaída, como el estrés, el aburrimiento, ciertos entornos o la angustia emocional, puede ayudar a las personas a prepararse mejor. La recuperación es un proceso de por vida que requiere apoyo continuo, autoconocimiento y compromiso. Cada recaída puede servir como una oportunidad de aprendizaje para desarrollar estrategias de afrontamiento más sólidas y efectivas.</p>",
+    "questions": [
+      {
+        "question": "¿Qué indica una recaída?",
+        "answers": [
+          {
+            "answer": "Fracaso total",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que la recuperación es imposible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que la persona está curada",
+            "isCorrect": false
+          },
+          {
+            "answer": "La necesidad de ajustar el plan de recuperación",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Una recaída muestra que algo en el proceso de recuperación puede necesitar revisarse o reforzarse."
+      },
+      {
+        "question": "¿Cuál es un desencadenante común de las recaídas?",
+        "answers": [
+          {
+            "answer": "Beber agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ver televisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés o angustia emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomar vitaminas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los problemas emocionales son un factor importante que puede provocar una recaída si no se gestionan adecuadamente."
+      },
+      {
+        "question": "¿Por qué se considera la recaída parte de la recuperación?",
+        "answers": [
+          {
+            "answer": "Demuestra que la persona no se lo toma en serio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enseña nuevas lecciones para la sobriedad a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Significa que la persona es débil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que dejar de consumir sea imposible",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas personas aprenden de sus recaídas y salen fortalecidas de su proceso de recuperación."
+      },
+      {
+        "question": "¿Qué debe hacer una persona después de una recaída?",
+        "answers": [
+          {
+            "answer": "Rendirse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar buscar ayuda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflexionar y buscar apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Volver a consumir regularmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Buscar ayuda y comprender la causa de la recaída es fundamental para seguir adelante."
+      },
+      {
+        "question": "¿Cómo puede la autoconciencia ayudar a prevenir las recaídas?",
+        "answers": [
+          {
+            "answer": "Reconociendo las señales de alerta temprana",
+            "isCorrect": true
+          },
+          {
+            "answer": "Negándolo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorando los desencadenantes personales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitando los programas de recuperación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de los desencadenantes y los patrones emocionales ayuda a las personas a tomar medidas proactivas para mantenerse sobrias."
+      }
+    ]
+  },
+  {
+    "quiz_name": "La ciencia de la adicción y la formación de hábitos",
+    "description": "<p>La adicción es un trastorno cerebral crónico que afecta la motivación, el comportamiento y el autocontrol. Se desarrolla mediante el uso repetido de una sustancia que sobreestimula el sistema de recompensa del cerebro. Con el tiempo, el cerebro empieza a ansiar la sustancia, incluso cuando causa daño.</p><p>Los hábitos se forman a través de un ciclo de estímulo, rutina y recompensa. Cuando las drogas se convierten en parte de este ciclo, el cerebro aprende a asociar la droga con alivio o placer. Comprender este proceso es clave para romper el ciclo de la adicción. Reemplazar las rutinas dañinas por otras más saludables, con el tiempo, reconfigura el cerebro para favorecer la recuperación.</p>",
+    "questions": [
+      {
+        "question": "¿Qué parte del cerebro se sobreestimula con el consumo de drogas?",
+        "answers": [
+          {
+            "answer": "Sistema digestivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Músculos esqueléticos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema de recompensa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sistema inmunitario",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las drogas alteran el sistema de recompensa del cerebro, lo que lleva al consumo compulsivo."
+      },
+      {
+        "question": "¿De qué se compone un bucle de hábito?",
+        "answers": [
+          {
+            "answer": "Dormir, despertar, comer",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estímulo, rutina, recompensa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Acción, pensamiento, creencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Emoción, hábito, decisión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un hábito se forma cuando un estímulo específico desencadena una rutina que conduce a una recompensa."
+      },
+      {
+        "question": "¿Cómo afecta la adicción al autocontrol?",
+        "answers": [
+          {
+            "answer": "Lo aumenta",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Debilita el autocontrol con el tiempo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fortalece la disciplina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción reduce la capacidad del cerebro para tomar decisiones racionales y resistir los antojos."
+      },
+      {
+        "question": "¿Cómo puede una persona reprogramar su cerebro para recuperarse?",
+        "answers": [
+          {
+            "answer": "Repitiendo hábitos dañinos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislándose",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitando la terapia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reemplazando rutinas poco saludables por positivas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Crear nuevos hábitos saludables puede ayudar al cerebro a recuperarse y reducir la dependencia."
+      },
+      {
+        "question": "¿En qué ayuda comprender la formación de hábitos?",
+        "answers": [
+          {
+            "answer": "Ignorar la adicción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la recaída",
+            "isCorrect": false
+          },
+          {
+            "answer": "Romper el ciclo de la adicción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer cómo se forman los hábitos y cómo se pueden cambiar es fundamental para superar la adicción."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos a corto y largo plazo del consumo de drogas",
+    "description": "<p>El consumo de drogas puede afectar el cuerpo y la mente de forma inmediata y a largo plazo. A corto plazo, las drogas suelen alterar el estado de ánimo, la percepción y el comportamiento, causando euforia temporal, desinhibición o juicio alterado. Estos efectos pueden llevar a decisiones arriesgadas, como relaciones sexuales sin protección, agresividad o accidentes. Sin embargo, son los efectos a largo plazo los que suelen ser más perjudiciales. El consumo crónico de drogas puede provocar adicción, daño cerebral, enfermedades cardíacas, problemas hepáticos y debilitamiento del sistema inmunitario. Los trastornos de salud mental como la ansiedad, la depresión o la psicosis también pueden empeorar con el consumo continuado. Socialmente, el consumo prolongado suele tensar las relaciones, perjudicar la trayectoria profesional y acarrear consecuencias legales o financieras. Comprender estas consecuencias ayuda a las personas a tomar decisiones más informadas y que les permitan tener una vida más plena.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto común a corto plazo de muchas drogas?",
+        "answers": [
+          {
+            "answer": "Mejora la memoria a largo plazo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la concentración y el estado de alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalece el sistema inmunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminuye el tiempo de reacción",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Muchas drogas afectan el sistema nervioso central, lo que ralentiza los reflejos y reduce los tiempos de respuesta."
+      },
+      {
+        "question": "¿Qué órgano se ve más afectado por el consumo prolongado de alcohol?",
+        "answers": [
+          {
+            "answer": "Corazón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hígado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pulmones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Riñones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo prolongado de alcohol puede provocar enfermedades hepáticas, como hígado graso, hepatitis o cirrosis."
+      },
+      {
+        "question": "¿Qué problema de salud mental suele empeorar con el consumo prolongado de drogas?",
+        "answers": [
+          {
+            "answer": "Gripe",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad y depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fracturas óseas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida auditiva",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de drogas puede alterar la química cerebral y empeorar los problemas de salud mental preexistentes."
+      },
+      {
+        "question": "¿Cuál es un efecto a largo plazo del consumo de drogas en las relaciones sociales?",
+        "answers": [
+          {
+            "answer": "Mayor confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comunicación mejorada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Relaciones tensas o rotas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor empatía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción puede provocar traición a la confianza y conflictos en las relaciones personales."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una posible consecuencia física a largo plazo del consumo de drogas?",
+        "answers": [
+          {
+            "answer": "Mejor digestión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Visión mejorada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfermedad cardíaca",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor capacidad pulmonar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas sustancias dañan el sistema cardiovascular con el tiempo, aumentando el riesgo de problemas cardíacos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer los desencadenantes y las señales de alerta del consumo de drogas",
+    "description": "<p>Comprender los desencadenantes que llevan al consumo de drogas es esencial para la prevención y la recuperación. Los desencadenantes pueden ser internos —como el estrés, el aburrimiento o la ansiedad— o externos —como estar en ciertos lugares, con ciertas personas o en determinados momentos—. Reconocer estos patrones permite a las personas planificar con anticipación y adoptar estrategias de afrontamiento más saludables. Las señales de alerta del consumo de drogas o de una recaída pueden incluir cambios de humor, secretismo, bajo rendimiento laboral o escolar, negligencia de responsabilidades o cambios repentinos en el comportamiento. Las señales físicas pueden incluir ojos enrojecidos, olores extraños, cambios de peso o mala higiene. Conocer tanto los desencadenantes como las señales de alerta permite que las personas, sus amigos y familiares actúen a tiempo y busquen apoyo cuando lo necesiten.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es un ejemplo de desencadenante interno?",
+        "answers": [
+          {
+            "answer": "Una fiesta con consumo de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una emoción estresante como la ansiedad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un viejo amigo que consume drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un bar del barrio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los desencadenantes internos son estados emocionales o mentales que pueden provocar el consumo de drogas."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una posible señal de alerta del consumo de drogas?",
+        "answers": [
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento del apetito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cambios de humor y aislamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los cambios repentinos de humor y el aislamiento social pueden indicar consumo de drogas o una recaída."
+      },
+      {
+        "question": "¿Por qué es importante identificar los desencadenantes?",
+        "answers": [
+          {
+            "answer": "Para poner a prueba los límites personales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar buscar ayuda",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para desarrollar estrategias de afrontamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para consumir drogas de forma segura",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer los desencadenantes ayuda a las personas a planificar respuestas saludables y evitar recaídas."
+      },
+      {
+        "question": "¿Cuál de estos es un desencadenante externo?",
+        "answers": [
+          {
+            "answer": "Aburrimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés financiero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estar en una fiesta donde se consumen sustancias",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los desencadenantes externos provienen del entorno o de las personas que te rodean."
+      },
+      {
+        "question": "¿Cuál podría ser una señal de alerta conductual del consumo de drogas?",
+        "answers": [
+          {
+            "answer": "Mejor higiene",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mentir o guardar secretos con frecuencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor interacción social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expresar gratitud",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas que consumen drogas suelen ocultar su comportamiento, lo que conlleva acciones secretas o engañosas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Riesgos para la salud física asociados al consumo de drogas",
+    "description": "<p>El consumo de drogas puede tener graves consecuencias para la salud física. Diferentes sustancias afectan a diversos sistemas del cuerpo. Por ejemplo, los estimulantes como la cocaína o la metanfetamina pueden aumentar la frecuencia cardíaca y la presión arterial, lo que conlleva un esfuerzo cardiovascular y riesgo de infarto. Los opioides deprimen la respiración y pueden causar sobredosis mortales. El uso prolongado de inhalantes puede dañar órganos como el cerebro, el hígado y los riñones. El consumo de drogas también debilita el sistema inmunitario, lo que hace que el cuerpo sea más vulnerable a las infecciones. Además, las personas que se inyectan drogas tienen un mayor riesgo de contraer enfermedades como el VIH y la hepatitis debido al uso compartido de agujas. Comprender estos riesgos para la salud es fundamental para tomar decisiones más seguras y saludables en el futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto de los estimulantes en el cuerpo?",
+        "answers": [
+          {
+            "answer": "Disminución de la frecuencia cardíaca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de la somnolencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de la frecuencia cardíaca y la presión arterial",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disminución del estado de alerta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los estimulantes pueden sobreestimular el sistema cardiovascular, aumentando el riesgo de problemas cardíacos."
+      },
+      {
+        "question": "¿Qué riesgo grave se asocia con la sobredosis de opioides?",
+        "answers": [
+          {
+            "answer": "Mejora de la visión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Digestión más lenta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Depresión respiratoria",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reflejos más rápidos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los opioides ralentizan la respiración, lo que puede provocar insuficiencia respiratoria fatal."
+      },
+      {
+        "question": "¿Por qué inyectarse drogas es especialmente riesgoso para la salud física?",
+        "answers": [
+          {
+            "answer": "Aumenta el apetito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalece los huesos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta el riesgo de enfermedades transmitidas por la sangre",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cura infecciones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Compartir agujas puede transmitir virus como el VIH y la hepatitis."
+      },
+      {
+        "question": "¿Qué órgano se ve más afectado por el abuso de inhalantes?",
+        "answers": [
+          {
+            "answer": "Piel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cerebro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ojos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los inhalantes pueden causar daños permanentes al tejido cerebral y a la función cognitiva."
+      },
+      {
+        "question": "¿Qué papel desempeña el sistema inmunitario en los riesgos para la salud relacionados con las drogas?",
+        "answers": [
+          {
+            "answer": "Acelera los efectos de las drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se fortalece",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se debilita, aumentando el riesgo de infección",
+            "isCorrect": true
+          },
+          {
+            "answer": "Previene la sobredosis",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de drogas puede comprometer la función inmunitaria, dejando al cuerpo más vulnerable a las enfermedades."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias para la salud mental: Ansiedad, depresión y psicosis",
+    "description": "<p>El abuso de sustancias y la salud mental están estrechamente relacionados, creando a menudo un círculo vicioso difícil de romper. Muchas personas recurren a las drogas o al alcohol para escapar del dolor emocional, solo para descubrir que su salud mental se deteriora aún más. Sustancias como el alcohol, la cocaína, la marihuana y los alucinógenos pueden desencadenar o empeorar trastornos de salud mental, como la ansiedad, la depresión e incluso la psicosis. Estas afecciones pueden aparecer durante o después del consumo de sustancias y, a menudo, persisten mucho después de que los efectos de la droga hayan desaparecido. El consumo crónico de drogas puede alterar la química cerebral, lo que dificulta que las personas regulen su estado de ánimo o sus patrones de pensamiento. Sin tratamiento, estos problemas de salud mental pueden afectar gravemente el funcionamiento diario y la calidad de vida. Buscar ayuda adecuada y evitar el consumo de sustancias son pasos esenciales para mantener el bienestar mental.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto emocional común del consumo prolongado de drogas?",
+        "answers": [
+          {
+            "answer": "Mayor estabilidad del estado de ánimo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menores niveles de estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor riesgo de ansiedad y depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso de sustancias puede alterar la química cerebral, aumentando la vulnerabilidad a la ansiedad y la depresión."
+      },
+      {
+        "question": "¿Qué afección de salud mental se caracteriza por una pérdida de contacto con la realidad?",
+        "answers": [
+          {
+            "answer": "Ansiedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Psicosis",
+            "isCorrect": true
+          },
+          {
+            "answer": "Depresión",
+            "isCorrect": false
+          },
+          {
+            "answer": "TEPT",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La psicosis incluye síntomas como alucinaciones o delirios y puede ser desencadenada o agravada por el abuso de sustancias."
+      },
+      {
+        "question": "¿Por qué una persona con depresión podría recurrir al consumo de sustancias?",
+        "answers": [
+          {
+            "answer": "Para mejorar la capacidad cognitiva",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para sentirse con más energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para escapar del dolor emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para mejorar el aprendizaje",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunas personas abusan de las drogas para automedicarse, buscando alivio a los síntomas depresivos."
+      },
+      {
+        "question": "¿Cuál de los siguientes factores puede empeorar los problemas de salud mental con el tiempo?",
+        "answers": [
+          {
+            "answer": "Ejercicio regular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alimentación saludable",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumo crónico de drogas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hábitos de sueño adecuados",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo continuo de drogas interfiere con la capacidad del cerebro para regular las emociones y los procesos de pensamiento."
+      },
+      {
+        "question": "¿Cuál es un paso importante para abordar tanto el abuso de sustancias como los problemas de salud mental?",
+        "answers": [
+          {
+            "answer": "Ignorar los síntomas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar la terapia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar ayuda profesional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Consumir más sustancias para afrontar la situación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El tratamiento integral por parte de especialistas en salud mental y adicciones es fundamental para la recuperación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo afecta el abuso de sustancias a las relaciones personales",
+    "description": "<p>El abuso de sustancias no solo perjudica al individuo, sino que impacta profundamente sus relaciones con familiares, amigos y seres queridos. La adicción suele provocar rupturas de confianza, aumento de conflictos, dificultades económicas, distanciamiento emocional e incluso violencia doméstica. La comunicación se dificulta y la persona puede aislarse o volverse emocionalmente inaccesible. Los seres queridos pueden sentirse impotentes, traicionados o enojados. Con el tiempo, las relaciones pueden deteriorarse hasta la separación o la pérdida total de contacto. Los hijos de personas con trastornos por consumo de sustancias a menudo experimentan traumas emocionales, negligencia o inestabilidad. La recuperación implica no solo dejar de consumir drogas, sino también reconstruir las relaciones mediante la honestidad, la responsabilidad y el apoyo mutuo. Sanar las relaciones es una parte vital del proceso de recuperación.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto común del abuso de sustancias en las relaciones personales?",
+        "answers": [
+          {
+            "answer": "Vínculos emocionales más fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida de comunicación y confianza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Más tiempo de calidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción suele provocar mentiras, secretos y retraimiento emocional, lo que daña la confianza y la comunicación."
+      },
+      {
+        "question": "¿Cómo puede afectar el abuso de sustancias a la crianza de los hijos?",
+        "answers": [
+          {
+            "answer": "Hace que las personas sean más responsables",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promueve una disciplina constante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar negligencia o daño emocional a los niños",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la relación entre padres e hijos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de sustancias puede provocar que los padres no estén disponibles emocional o físicamente, lo que afecta el desarrollo del niño."
+      },
+      {
+        "question": "¿Por qué los seres queridos podrían sentir resentimiento hacia alguien con un trastorno por consumo de sustancias?",
+        "answers": [
+          {
+            "answer": "Porque no les gusta la terapia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque están desinformados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Por promesas incumplidas y dolor emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque no les importa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La confianza suele dañarse por los ciclos repetidos de consumo de sustancias y los intentos fallidos de cambio."
+      },
+      {
+        "question": "¿Cuál es una manera de empezar a reparar las relaciones dañadas durante la recuperación?",
+        "answers": [
+          {
+            "answer": "Aislarse de la familia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar conversaciones emocionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demostrar un comportamiento responsable y coherente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Negar los errores del pasado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La confianza se reconstruye mediante la honestidad, la responsabilidad y las acciones positivas constantes."
+      },
+      {
+        "question": "¿Qué tipo de sistema de apoyo es útil durante la recuperación?",
+        "answers": [
+          {
+            "answer": "Aislarse de todas las relaciones pasadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rodearme de personas que fomentan el consumo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una red de apoyo de personas sobrias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar toda comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las redes de apoyo positivas ayudan a reforzar la responsabilidad y fomentan la recuperación a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este Programa de Educación para Delincuentes por Drogas, le felicitamos por dar este importante paso hacia una mayor conciencia, responsabilidad y crecimiento personal. Este camino ha sido mucho más que cumplir con un requisito: se trata de comprender el profundo impacto del consumo de sustancias y tomar decisiones conscientes y más saludables para su futuro.</p><p>A lo largo del curso, ha explorado cómo las drogas afectan el cerebro y el cuerpo, las consecuencias legales y sociales de los delitos relacionados con las drogas y la importancia de desarrollar estrategias de afrontamiento saludables. También ha aprendido sobre las recaídas, la recuperación y la ciencia detrás de la adicción y la formación de hábitos. Cada una de estas lecciones fue diseñada para brindarle el conocimiento, las herramientas y las perspectivas que pueden conducir a un cambio real y duradero.</p><p>La recuperación y el crecimiento requieren tiempo, pero cada esfuerzo cuenta. Cada decisión informada que tome a partir de ahora es un paso hacia una mejor versión de sí mismo. Recuerde: el cambio comienza con la conciencia y el progreso continúa con la acción.</p><p>Gracias por participar en este programa y por elegir seguir adelante con determinación y valentía. Su camino no termina aquí; apenas comienza. Mantén el compromiso, mantente informado y nunca olvides: tienes el poder de moldear una vida más sana y plena.</p>",
+    "questions": []
+  }
+]

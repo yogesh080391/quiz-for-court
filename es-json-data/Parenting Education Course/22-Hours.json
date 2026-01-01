@@ -1,0 +1,2564 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comencemos tu camino hacia una crianza segura y compasiva!</p><p>La crianza es uno de los roles más gratificantes —y desafiantes— de la vida. Cada interacción, cada decisión y cada momento con tu hijo/a moldea no solo su mundo, sino también el tuyo. Por eso, este curso de educación para padres está diseñado para brindarte el conocimiento, las herramientas y la perspectiva necesarias para convertirte en el mejor padre o madre posible.</p><p>A lo largo de este curso, exploraremos estrategias esenciales para la crianza, desde la comunicación efectiva y el establecimiento de límites saludables hasta la comprensión del desarrollo infantil y el fomento de la inteligencia emocional. Descubrirás maneras de mantener la calma bajo presión, fomentar el comportamiento positivo y crear un entorno de apoyo donde tu hijo/a pueda prosperar.</p><p>Al participar en las lecciones y cuestionarios, adquirirás habilidades prácticas y una mayor autoconciencia que fortalecerán tu relación con tu hijo/a. Comencemos y demos el primer paso hacia una crianza más segura, conectada y consciente.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Desarrollando la Inteligencia Emocional en los Niños",
+    "description": "<p>Ayudar a los niños a reconocer y gestionar sus emociones es fundamental en la crianza. La inteligencia emocional (IE) se refiere a la capacidad de identificar, comprender, expresar y regular las emociones propias y ajenas. Los padres desempeñan un papel clave en el fomento de la inteligencia emocional al modelar una expresión emocional saludable, validar los sentimientos de sus hijos y enseñarles habilidades para la resolución de problemas.</p><p>Cuando los niños aprenden a nombrar sus emociones y a responder a ellas adecuadamente, están mejor preparados para afrontar los retos, desarrollar empatía y formar relaciones más sólidas. Esto no solo favorece su desarrollo social, sino que también mejora su rendimiento académico y su bienestar mental. Fomentar la comunicación abierta, practicar la escucha activa y proporcionar un entorno emocional seguro son componentes esenciales para criar niños emocionalmente inteligentes.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la inteligencia emocional?",
+        "answers": [
+          {
+            "answer": "Capacidad de aprender rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Capacidad de controlar a otras personas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Capacidad de comprender y gestionar las emociones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Capacidad de evitar las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La inteligencia emocional consiste en reconocer, comprender y regular las propias emociones y las de los demás."
+      },
+      {
+        "question": "¿Cómo pueden los padres ayudar a desarrollar la inteligencia emocional en los niños?",
+        "answers": [
+          {
+            "answer": "Ignorando las explosiones emocionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Animando a los niños a ocultar sus emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resolviendo todos sus problemas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Modelando una expresión emocional sana",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los niños aprenden habilidades emocionales observando cómo sus padres expresan y gestionan sus emociones."
+      },
+      {
+        "question": "¿Qué beneficios tiene una alta inteligencia emocional en los niños?",
+        "answers": [
+          {
+            "answer": "Habilidades sociales deficientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor confusión emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Relaciones más sólidas y mayor capacidad de afrontamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menor rendimiento académico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una alta inteligencia emocional favorece la empatía, la creación de relaciones y la resiliencia."
+      },
+      {
+        "question": "¿Por qué es importante validar las emociones de un niño?",
+        "answers": [
+          {
+            "answer": "Para controlar su comportamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para fomentar la dependencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mostrarles que las emociones son reales y aceptables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para que dejen de llorar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La validación enseña a los niños que está bien sentir y expresar las emociones de forma apropiada."
+      },
+      {
+        "question": "¿Qué implica la escucha activa?",
+        "answers": [
+          {
+            "answer": "Prestar total atención y responder con empatía",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esperar en silencio hasta que el niño termine",
+            "isCorrect": false
+          },
+          {
+            "answer": "Interrumpir para dar consejos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar preocupaciones menores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La escucha activa implica estar presente, mostrar interés y comprender."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Disciplina efectiva sin castigo",
+    "description": "<p>A menudo se confunde la disciplina con el castigo, pero en realidad significa enseñar o guiar. La disciplina positiva se centra en enseñar a los niños un comportamiento apropiado mediante la guía, la comprensión y la constancia. En lugar de usar el miedo o consecuencias severas, la disciplina positiva anima a los niños a aprender de sus errores, asumir la responsabilidad y tomar mejores decisiones.</p><p>Mediante estrategias como establecer expectativas claras, ofrecer opciones y aplicar consecuencias naturales, los padres pueden promover la responsabilidad y, al mismo tiempo, preservar la autoestima del niño. También es importante mantener la calma durante los conflictos, centrarse en las soluciones en lugar de culpar y reforzar los comportamientos positivos con elogios y ánimo. Con el tiempo, estos métodos fomentan la confianza y el respeto entre padres e hijos.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el verdadero significado de la disciplina?",
+        "answers": [
+          {
+            "answer": "Imponer castigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enseñar y guiar la conducta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Restringir la libertad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Controlar las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La disciplina proviene del latín discipulus, que significa “aprendiz”; se trata de enseñar, no de castigar."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un principio de la disciplina positiva?",
+        "answers": [
+          {
+            "answer": "Ignorar la buena conducta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar castigos severos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Brindar orientación y consecuencias naturales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esperar la perfección",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La disciplina positiva se centra en el aprendizaje a través de resultados naturales y una comunicación respetuosa."
+      },
+      {
+        "question": "¿Por qué los padres deben evitar el castigo físico?",
+        "answers": [
+          {
+            "answer": "Puede dañar la confianza y la autoestima",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrolla la inteligencia emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que los niños sean más respetuosos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El castigo físico puede generar miedo y resentimiento en lugar de un aprendizaje a largo plazo."
+      },
+      {
+        "question": "¿Qué ayuda a reforzar el comportamiento positivo en los niños?",
+        "answers": [
+          {
+            "answer": "Crítica severa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elogios y ánimo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Amenazas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reforzar el comportamiento positivo motiva a los niños a repetirlo."
+      },
+      {
+        "question": "¿Cómo debe un padre o madre manejar el mal comportamiento con calma?",
+        "answers": [
+          {
+            "answer": "Gritar para imponer autoridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar la situación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Castigar inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener la calma y centrarse en las soluciones",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La calma permite respuestas reflexivas y un aprendizaje constructivo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender las etapas del desarrollo infantil",
+    "description": "<p>Entender cómo crecen y se desarrollan los niños a diferentes edades ayuda a los padres a satisfacer sus necesidades de manera más efectiva. Cada etapa —infancia, primera infancia, preescolar, edad escolar y adolescencia— presenta hitos, desafíos y oportunidades de aprendizaje únicos. El desarrollo físico, cognitivo, emocional y social se produce a ritmos diferentes y requiere enfoques personalizados.</p><p>Por ejemplo, los niños pequeños necesitan ayuda con la regulación emocional y la exploración de la independencia, mientras que los adolescentes buscan identidad y autonomía. Al conocer lo que es típico en cada etapa, los padres pueden establecer expectativas realistas, responder con empatía y fomentar un entorno propicio para el crecimiento. La paciencia, la flexibilidad y las respuestas informadas son clave para un desarrollo saludable.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante comprender las etapas del desarrollo infantil?",
+        "answers": [
+          {
+            "answer": "Para controlar el comportamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para comparar a los niños",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para satisfacer las necesidades propias de la edad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para acelerar los hitos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender el desarrollo ayuda a los padres a conectar con sus hijos en su etapa de desarrollo y a responder en consecuencia."
+      },
+      {
+        "question": "¿Cuál es una necesidad emocional común en los niños pequeños?",
+        "answers": [
+          {
+            "answer": "Formación de la identidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyo en la regulación emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Orientación vocacional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Razonamiento complejo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños pequeños están aprendiendo a gestionar sus emociones y necesitan ayuda para expresarlas de forma constructiva."
+      },
+      {
+        "question": "Durante la adolescencia, ¿cuál es una tarea importante del desarrollo?",
+        "answers": [
+          {
+            "answer": "Aprender a caminar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Identidad y autonomía",
+            "isCorrect": true
+          },
+          {
+            "answer": "Motricidad fina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprender los colores básicos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adolescentes se centran en descubrir quiénes son y en ganar independencia."
+      },
+      {
+        "question": "¿Qué tipo de desarrollo implica habilidades de pensamiento y resolución de problemas?",
+        "answers": [
+          {
+            "answer": "Desarrollo físico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollo social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollo cognitivo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desarrollo emocional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El desarrollo cognitivo incluye habilidades de aprendizaje, razonamiento y memoria."
+      },
+      {
+        "question": "¿Cómo deben responder los padres a los diferentes ritmos de desarrollo?",
+        "answers": [
+          {
+            "answer": "Comparar a los niños con frecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar un crecimiento uniforme",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presionar a los niños para que sigan el ritmo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mostrar paciencia y flexibilidad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Cada niño se desarrolla a su propio ritmo; la crianza comprensiva se adapta a ello."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Fortalecer la comunicación entre padres e hijos",
+    "description": "<p>Una buena comunicación es la base de una relación sólida entre padres e hijos. No se trata solo de hablar, sino de escuchar, comprender y conectar. Cuando los padres crean un espacio abierto y seguro para que sus hijos se expresen, la confianza se profundiza y los conflictos disminuyen. Esto significa no solo escuchar las palabras de los niños, sino también prestar atención a sus sentimientos y lenguaje corporal.</p><p>Usar un lenguaje apropiado para su edad, ser honesto y permitir que los niños expresen sus opiniones fomenta el respeto y la autoconfianza. Evitar las críticas, practicar la empatía y usar el refuerzo positivo ayuda a los niños a sentirse escuchados y valorados. Una comunicación constante y amable los convierte en mejores comunicadores y fortalece los lazos emocionales.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un aspecto clave de la comunicación efectiva con los niños?",
+        "answers": [
+          {
+            "answer": "Hablar más que escuchar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dar órdenes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escucha activa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La escucha activa implica prestar verdadera atención y mostrar interés en los sentimientos y las palabras de los niños."
+      },
+      {
+        "question": "¿Por qué es importante la comunicación abierta en la crianza?",
+        "answers": [
+          {
+            "answer": "Les da control a los padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera confianza y conexión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Limita la expresión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños son más propensos a abrirse y compartir cuando se sienten seguros y escuchados."
+      },
+      {
+        "question": "¿Qué implica el refuerzo positivo?",
+        "answers": [
+          {
+            "answer": "Ignorar el mal comportamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elogiar los comportamientos deseados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ser crítico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dar sobornos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Fomentar el buen comportamiento ayuda a los niños a sentirse capaces y motivados."
+      },
+      {
+        "question": "¿Cómo pueden los padres ayudar a su hijo a sentirse escuchado?",
+        "answers": [
+          {
+            "answer": "Desestimando las preocupaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Haciendo varias cosas a la vez durante las conversaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Manteniendo el contacto visual y escuchando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Interrumpiendo al niño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Prestar atención plena demuestra respeto y comprensión."
+      },
+      {
+        "question": "¿Qué se debe evitar en la comunicación entre padres e hijos?",
+        "answers": [
+          {
+            "answer": "Crítica y sarcasmo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aliento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Empatía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Honestidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las palabras hirientes dañan la confianza y desalientan la expresión abierta."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Manejo del estrés y el agotamiento parental",
+    "description": "<p>La crianza de los hijos es exigente y es natural sentirse abrumado a veces. Sin embargo, el estrés crónico y el agotamiento pueden afectar tanto el bienestar de los padres como la salud emocional de los hijos. Reconocer señales como la irritabilidad, el cansancio y el distanciamiento es el primer paso para manejar el estrés parental. Es fundamental priorizar el autocuidado, establecer límites y buscar apoyo cuando sea necesario.</p><p>Tomar descansos breves, practicar la atención plena, hacer ejercicio y mantenerse en contacto con los demás puede ayudar a recuperar energías. Los padres deben recordar que pedir ayuda no significa fracasar, sino que es un paso hacia una crianza sana y sostenible. Cuando los padres están bien emocionalmente, pueden satisfacer mejor las necesidades de sus hijos con paciencia y amor.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es el agotamiento parental?",
+        "answers": [
+          {
+            "answer": "Una señal de mala crianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una parte normal de la crianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un estado de estrés y agotamiento crónicos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una sensación temporal de frustración",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El síndrome de burnout implica fatiga emocional que afecta la calidad del cuidado."
+      },
+      {
+        "question": "¿Cómo pueden los padres manejar el estrés eficazmente?",
+        "answers": [
+          {
+            "answer": "Practicar el autocuidado y buscar apoyo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar el contacto social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reprimir las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las responsabilidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuidarse a uno mismo ayuda a mantener la energía emocional y la capacidad para criar a los hijos."
+      },
+      {
+        "question": "¿Cuál es una señal de burnout parental?",
+        "answers": [
+          {
+            "answer": "Aumento de energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sensación de estar constantemente renovado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irritabilidad y distanciamiento emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sobreimplicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El burnout suele provocar retraimiento e irritabilidad."
+      },
+      {
+        "question": "¿Por qué es importante que los padres pidan ayuda?",
+        "answers": [
+          {
+            "answer": "Demuestra debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a reducir la responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conduce a malos hábitos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promueve el bienestar emocional",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Buscar apoyo ayuda a reducir el estrés y previene el agotamiento."
+      },
+      {
+        "question": "¿Cuál es un mecanismo saludable para afrontar el estrés parental?",
+        "answers": [
+          {
+            "answer": "Gritarles a los hijos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislarse de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar dormir",
+            "isCorrect": false
+          },
+          {
+            "answer": "Practicar la atención plena o la meditación",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La atención plena ayuda a manejar el estrés y fomenta una crianza tranquila y receptiva."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Disciplina vs. Castigo: Guiando con un propósito",
+    "description": "<p>Muchas personas usan los términos disciplina y castigo indistintamente, pero son muy diferentes en enfoque y resultado. La disciplina se trata de enseñar, guiar y apoyar a los niños para que aprendan el autocontrol y la conducta responsable. Se centra en el crecimiento a largo plazo, utilizando métodos respetuosos que fomentan la comprensión, la responsabilidad y la confianza.</p><p>El castigo, por otro lado, a menudo implica infligir incomodidad o consecuencias con el objetivo de detener la conducta no deseada. Si bien puede funcionar a corto plazo, el castigo rara vez enseña el porqué de la conducta o cómo tomar mejores decisiones en el futuro. La crianza efectiva utiliza la disciplina para fomentar la empatía, la reflexión y el crecimiento emocional, formando niños capaces y reflexivos.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el enfoque principal de la disciplina en la crianza?",
+        "answers": [
+          {
+            "answer": "Imponer consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enseñar y guiar la conducta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Infundir miedo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Eludir la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La disciplina busca ayudar a los niños a aprender y crecer mediante el apoyo y la guía, no mediante el miedo."
+      },
+      {
+        "question": "¿Cuál es una diferencia clave entre disciplina y castigo?",
+        "answers": [
+          {
+            "answer": "La disciplina siempre es más severa",
+            "isCorrect": false
+          },
+          {
+            "answer": "El castigo genera confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "La disciplina se centra en la enseñanza; el castigo en el control",
+            "isCorrect": true
+          },
+          {
+            "answer": "El castigo fomenta la empatía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La disciplina fomenta el aprendizaje, mientras que el castigo suele enfatizar la obediencia inmediata."
+      },
+      {
+        "question": "¿Por qué el castigo puede ser menos efectivo a largo plazo?",
+        "answers": [
+          {
+            "answer": "Puede que no les enseñe a los niños el motivo de las reglas.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fortalece la inteligencia emocional.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la independencia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea una mejor comunicación.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El castigo a menudo detiene la conducta, pero no ayuda al niño a comprender por qué estuvo mal."
+      },
+      {
+        "question": "¿Qué tipo de consecuencia se utiliza en una disciplina eficaz?",
+        "answers": [
+          {
+            "answer": "Aleatoria y severa.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Humillante.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lógica y relacionada con la conducta.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Secreta e inesperada.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las consecuencias lógicas ayudan a los niños a conectar las acciones con los resultados de manera significativa."
+      },
+      {
+        "question": "¿Qué enfoque favorece el desarrollo emocional en los niños?",
+        "answers": [
+          {
+            "answer": "Castigo frecuente.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disciplina física.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Humillación.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disciplina de apoyo.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Una disciplina positiva y respetuosa promueve la reflexión, la empatía y la autorregulación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Establecer expectativas adecuadas a la edad",
+    "description": "<p>Una de las cosas más importantes que un padre puede hacer es establecer expectativas realistas y adecuadas a la edad de sus hijos. Los niños crecen y se desarrollan por etapas, y sus habilidades —emocionales, sociales, cognitivas y físicas— varían mucho según la edad. Esperar que un niño pequeño se quede quieto durante una hora o que un adolescente tenga todas las respuestas puede generar frustración tanto en el niño como en los padres.</p><p>Al comprender las etapas del desarrollo, los padres pueden guiar el comportamiento con empatía, reducir las luchas de poder y fomentar el progreso a un ritmo saludable. Adaptar las expectativas a la edad y el nivel de madurez del niño fomenta la confianza y promueve el éxito. El crecimiento no es lineal, y la paciencia y la comprensión son fundamentales para cultivarlo.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante establecer expectativas adecuadas a la edad?",
+        "answers": [
+          {
+            "answer": "Para facilitar la crianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para asegurar la perfección",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para apoyar el desarrollo natural del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar consecuencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las expectativas realistas ayudan a los niños a tener éxito en su etapa actual de crecimiento."
+      },
+      {
+        "question": "¿Qué puede suceder si las expectativas son demasiado altas para la edad de un niño?",
+        "answers": [
+          {
+            "answer": "Mayor confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la motivación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollo más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés y frustración",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las expectativas poco realistas pueden abrumar a los niños y afectar su autoestima."
+      },
+      {
+        "question": "¿Qué factor debería guiar tus expectativas para tu hijo?",
+        "answers": [
+          {
+            "answer": "Comparación con sus hermanos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tu propia experiencia infantil",
+            "isCorrect": false
+          },
+          {
+            "answer": "La edad y la etapa de desarrollo del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las tendencias en las redes sociales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cada niño se desarrolla a un ritmo único y requiere comprensión de su propia etapa de desarrollo."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de expectativa apropiada para la edad de un niño en edad preescolar?",
+        "answers": [
+          {
+            "answer": "Identificar emociones básicas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Administrar su propio horario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escribir una oración completa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resolver problemas matemáticos complejos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños en edad preescolar están empezando a comprender y expresar sus emociones."
+      },
+      {
+        "question": "¿Cómo benefician las expectativas apropiadas para la edad la relación entre padres e hijos?",
+        "answers": [
+          {
+            "answer": "Crean una presión poco realista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentan la confianza mutua y el éxito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conducen a reglas más estrictas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitan la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Establecer metas alcanzables apoya la autoestima y la cooperación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El poder de la coherencia en la crianza",
+    "description": "<p>La coherencia es uno de los elementos más importantes, aunque a menudo se pasa por alto, de una crianza eficaz. Cuando los padres son coherentes en sus normas, rutinas y respuestas, los niños se sienten más seguros, comprenden mejor los límites y tienen más probabilidades de desarrollar autodisciplina. La incoherencia en la crianza —cambiar las normas con frecuencia o reaccionar de forma impredecible— puede generar confusión y ansiedad en los niños.</p><p>La coherencia no significa ser inflexible ni severo. Significa cumplir con lo que se dice, ser predecible en el enfoque y modelar el comportamiento que se desea ver. Fomenta la confianza, reduce el mal comportamiento y ayuda a los niños a comprender que las acciones tienen consecuencias. Con el tiempo, una crianza coherente crea un entorno tranquilo y estructurado donde los niños pueden desarrollarse plenamente.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es importante la coherencia en la crianza?",
+        "answers": [
+          {
+            "answer": "Ayuda a los niños a comprender las expectativas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce la independencia del niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea confusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limita la comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuando los padres son consistentes, los niños saben qué esperar y se sienten más seguros."
+      },
+      {
+        "question": "¿A qué puede conducir la inconsistencia en la crianza?",
+        "answers": [
+          {
+            "answer": "Reglas y estructura claras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confianza en los niños",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confusión y ansiedad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disciplina más estricta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La inconsistencia provoca que los niños se sientan inseguros sobre lo que es aceptable o seguro."
+      },
+      {
+        "question": "¿Qué implica la consistencia en la disciplina?",
+        "answers": [
+          {
+            "answer": "Aplicar las consecuencias establecidas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Establecer reglas vagas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reaccionar de manera diferente cada vez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar las reglas por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las consecuencias consistentes ayudan a los niños a relacionar el comportamiento con los resultados."
+      },
+      {
+        "question": "¿Cómo fomenta la consistencia la confianza?",
+        "answers": [
+          {
+            "answer": "Manteniendo a los niños en la incertidumbre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sorprendiéndolos con frecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mostrando predictibilidad y confiabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitando conflictos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños confían en los padres que son confiables y consistentes en sus palabras y acciones."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de crianza consistente?",
+        "answers": [
+          {
+            "answer": "Cambiar la hora de acostarse todas las noches",
+            "isCorrect": false
+          },
+          {
+            "answer": "Imponer reglas un día pero no al siguiente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el comportamiento hasta que se agrave",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener una rutina regular",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Una rutina constante les brinda a los niños una sensación de estabilidad y seguridad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Técnicas de comunicación para fomentar relaciones sanas entre padres e hijos",
+    "description": "<p>La comunicación efectiva es la base de una relación sana y sólida entre padres e hijos. Genera confianza, fomenta la apertura y garantiza que los niños se sientan escuchados y valorados. Una comunicación sana implica usar un lenguaje apropiado para la edad, mantener el contacto visual, validar las emociones y ofrecer respuestas que fomenten el diálogo en lugar de interrumpirlo.</p><p>Los padres deben esforzarse por crear un espacio emocional seguro donde los niños puedan expresarse sin temor a ser castigados o juzgados. Esto significa usar un tono alentador, hacer preguntas abiertas y mostrar interés en los pensamientos y experiencias de sus hijos. Cuando la comunicación es respetuosa y brinda apoyo, es más probable que los niños compartan sus sentimientos, busquen orientación y desarrollen sólidas habilidades interpersonales.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un elemento clave de la comunicación sana entre padres e hijos?",
+        "answers": [
+          {
+            "answer": "Dar órdenes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar preguntas abiertas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hablar con tono severo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las señales emocionales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las preguntas abiertas invitan a los niños a expresar sus pensamientos y sentimientos con mayor plenitud."
+      },
+      {
+        "question": "¿Por qué es importante validar las emociones de tu hijo?",
+        "answers": [
+          {
+            "answer": "Fomenta el comportamiento negativo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide la comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que el niño se sienta escuchado y respetado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Retrasa la disciplina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La validación ayuda a los niños a sentirse seguros y valorados, incluso cuando sus emociones son difíciles."
+      },
+      {
+        "question": "¿Cuál es un beneficio de mantener el contacto visual al hablar con un niño?",
+        "answers": [
+          {
+            "answer": "Muestra desaprobación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea conexión y atención",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pone nervioso al niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Acelera la comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El contacto visual demuestra que estás presente y atento, lo que ayuda a generar confianza."
+      },
+      {
+        "question": "¿Qué estilo de comunicación es más efectivo para fomentar una relación sólida?",
+        "answers": [
+          {
+            "answer": "Pasivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Agresivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asertivo y respetuoso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sarcástico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comunicación asertiva equilibra el respeto hacia el padre o la madre y hacia el hijo o la hija."
+      },
+      {
+        "question": "¿Qué deben evitar los padres al intentar promover una comunicación abierta?",
+        "answers": [
+          {
+            "answer": "Juzgar o desestimar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mostrar empatía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuchar activamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer preguntas de seguimiento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños y niñas pueden cerrarse o ponerse a la defensiva si se sienten juzgados."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Habilidades de escucha activa y estrategias para la resolución de conflictos",
+    "description": "<p>La escucha activa va más allá de oír palabras; se trata de estar plenamente presente y demostrarle a tu hijo que sus sentimientos y pensamientos son importantes. Implica mantener el contacto visual, asentir o responder con empatía y evitar interrupciones. Cuando los padres escuchan activamente, los niños se sienten respetados y comprendidos, lo que reduce los estallidos emocionales y fortalece el vínculo entre padres e hijos.</p><p>El conflicto es natural en cualquier relación, pero resolverlo eficazmente enseña valiosas habilidades para la vida. La resolución de conflictos implica mantener la calma, identificar el problema de raíz, permitir que ambas partes hablen y trabajar para llegar a un acuerdo o solución. Enseñar a los niños a resolver desacuerdos con empatía y resolución de problemas les ayuda a convertirse en personas emocionalmente inteligentes y resilientes.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el primer paso para escuchar activamente?",
+        "answers": [
+          {
+            "answer": "Interrumpir para dar consejos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establecer contacto visual y prestar toda la atención",
+            "isCorrect": true
+          },
+          {
+            "answer": "Preparar la respuesta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cambiar de tema",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La escucha activa comienza con estar completamente presente y atento al niño."
+      },
+      {
+        "question": "¿Cómo beneficia la escucha activa a la relación entre padres e hijos?",
+        "answers": [
+          {
+            "answer": "Limita la expresión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta conversaciones más rápidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera confianza y conexión emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evita conflictos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños se sienten valorados y seguros cuando saben que su opinión importa."
+      },
+      {
+        "question": "¿Qué deben hacer los padres durante un conflicto con su hijo?",
+        "answers": [
+          {
+            "answer": "Gritar para imponer control",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irse sin abordar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar al niño inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener la calma y escuchar para comprender",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las respuestas tranquilas y comprensivas reducen la intensidad del conflicto y promueven la resolución de problemas."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es una parte fundamental de la resolución de conflictos?",
+        "answers": [
+          {
+            "answer": "Evitar la discusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Intentar “ganar” la discusión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Encontrar una solución justa y respetuosa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar la perspectiva del niño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La resolución eficaz de conflictos implica respeto mutuo y compromiso."
+      },
+      {
+        "question": "¿A qué suele conducir interrumpir a un niño durante un conflicto?",
+        "answers": [
+          {
+            "answer": "Mejor comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resolución más rápida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Frustración y sensación de no ser escuchado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor comprensión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Interrumpir impide que los niños se expresen plenamente, lo que dificulta la resolución."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Participación de los padres y éxito académico",
+    "description": "<p>Las investigaciones demuestran consistentemente que cuando los padres participan activamente en la educación de sus hijos, el rendimiento académico mejora. Esta participación puede adoptar muchas formas: asistir a eventos escolares, ayudar con las tareas, establecer metas académicas o simplemente conversar sobre las experiencias escolares en casa. Los niños cuyos padres muestran interés en su aprendizaje tienden a obtener mejores calificaciones, mayor asistencia, mayor motivación y más confianza en sus capacidades.</p><p>La participación de los padres también les comunica a los niños que la educación es una prioridad, creando un ambiente familiar que apoya el aprendizaje permanente. Fomenta la responsabilidad, la gestión del tiempo y un sentido de colaboración entre la escuela y el hogar. Ya sea que un niño sobresalga o tenga dificultades, el apoyo constante de los padres desempeña un papel fundamental en su trayectoria académica.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es uno de los beneficios más importantes de la participación de los padres en la educación?",
+        "answers": [
+          {
+            "answer": "Mayor tiempo frente a las pantallas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor asistencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor rendimiento académico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menos tareas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños con padres involucrados suelen tener un mejor rendimiento escolar y mantenerse más motivados."
+      },
+      {
+        "question": "¿Cómo pueden los padres demostrar su implicación en la educación de sus hijos?",
+        "answers": [
+          {
+            "answer": "Ignorando las reuniones escolares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudando con las tareas y asistiendo a los eventos escolares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dejando que los niños se las arreglen solos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitando la comunicación con los profesores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La participación activa en las actividades escolares demuestra a los niños que el aprendizaje es importante."
+      },
+      {
+        "question": "¿Qué mensaje transmite la implicación de los padres a los niños?",
+        "answers": [
+          {
+            "answer": "La escuela no es importante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los padres no confían en ellos",
+            "isCorrect": false
+          },
+          {
+            "answer": "La educación es una prioridad familiar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las notas no importan",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños se sienten apoyados y se toman el aprendizaje más en serio cuando sus padres se involucran."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones NO es un beneficio de la implicación de los padres en el ámbito académico?",
+        "answers": [
+          {
+            "answer": "Mejor gestión del tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor autoconfianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor comportamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor negligencia académica",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La participación activa de los padres favorece el desarrollo académico, no la negligencia."
+      },
+      {
+        "question": "¿Cómo afecta la participación de los padres a un estudiante con dificultades?",
+        "answers": [
+          {
+            "answer": "Aumenta la presión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra desinterés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Brinda apoyo emocional y académico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La participación activa de los padres ayuda a los estudiantes con dificultades a sentirse comprendidos y capaces."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel del afecto y el refuerzo positivo en el desarrollo infantil",
+    "description": "<p>El afecto y el refuerzo positivo son elementos esenciales para un desarrollo infantil saludable. Cuando los niños reciben amor, elogios y ánimo constantes, es más probable que desarrollen una autoestima sólida, estabilidad emocional y patrones de conducta positivos. Estas afirmaciones les ayudan a comprender que son valiosos, no solo por sus logros, sino por quienes son.</p><p>El refuerzo positivo consiste en reconocer y recompensar las conductas deseadas, lo que aumenta la probabilidad de que se repitan. Acciones sencillas como elogiar el esfuerzo, reconocer el progreso y ofrecer abrazos o chocar los cinco pueden tener efectos duraderos en la motivación y el bienestar emocional del niño. Combinado con el afecto, este enfoque ayuda a los niños a sentirse seguros, apoyados y conectados con sus cuidadores.</p>",
+    "questions": [
+      {
+        "question": "¿Qué fomenta el refuerzo positivo en los niños?",
+        "answers": [
+          {
+            "answer": "Conducta negativa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conducta deseada repetida",
+            "isCorrect": true
+          },
+          {
+            "answer": "Rebeldía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confusión sobre los límites",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El refuerzo positivo hace que los niños sean más propensos a repetir las acciones que les generan elogios o recompensas."
+      },
+      {
+        "question": "¿Por qué es importante el afecto en la crianza?",
+        "answers": [
+          {
+            "answer": "Hace que los niños sean dependientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los malcría",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la seguridad emocional y la confianza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce la necesidad de disciplina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El afecto constante ayuda a los niños a sentirse seguros, queridos y emocionalmente estables."
+      },
+      {
+        "question": "¿Qué es un ejemplo de refuerzo positivo?",
+        "answers": [
+          {
+            "answer": "Ignorar la buena conducta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Criticar los errores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elogiar el esfuerzo después de un desafío",
+            "isCorrect": true
+          },
+          {
+            "answer": "Establecer estándares poco realistas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer el esfuerzo refuerza la persistencia y aumenta la confianza."
+      },
+      {
+        "question": "¿En qué se diferencia el refuerzo positivo del soborno?",
+        "answers": [
+          {
+            "answer": "El soborno fomenta el crecimiento constante.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El refuerzo positivo se centra en el desarrollo a largo plazo.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Son lo mismo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El soborno fomenta la responsabilidad.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "A diferencia del soborno, el refuerzo positivo es constante y fomenta un cambio de comportamiento significativo."
+      },
+      {
+        "question": "¿Qué beneficio a largo plazo pueden proporcionar el afecto y el refuerzo positivo?",
+        "answers": [
+          {
+            "answer": "Mayor miedo al fracaso.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Baja autoestima.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alta autoestima y resiliencia.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Falta de disciplina.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños criados con afecto y refuerzo positivo tienden a convertirse en personas emocionalmente sanas y seguras de sí mismas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Creando un entorno familiar de apoyo y emocionalmente estable",
+    "description": "<p>Un hogar de apoyo y emocionalmente estable es la base para el desarrollo saludable de un niño. Va más allá de satisfacer las necesidades básicas; se trata de crear una atmósfera de amor, respeto, confianza y comunicación abierta. Cuando los niños crecen en hogares donde se sienten emocionalmente seguros, tienen más probabilidades de desarrollar autoconfianza, resiliencia y relaciones positivas con los demás.</p><p>Los componentes clave de dicho entorno incluyen rutinas predecibles, reglas consistentes, escucha activa, empatía y disponibilidad emocional por parte de los cuidadores. Los niños deben sentir que pueden expresar sus emociones libremente sin temor a ser juzgados o castigados. Los padres que modelan calma, paciencia y resolución de problemas también ayudan a los niños a aprender la regulación emocional. Un hogar afectuoso no elimina el estrés ni el conflicto, pero enseña a los niños a manejarlos con confianza y apoyo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una característica fundamental de un entorno familiar emocionalmente estable?",
+        "answers": [
+          {
+            "answer": "Disciplina estricta sin explicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disponibilidad emocional y escucha activa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ruido constante e imprevisibilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expresión emocional limitada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estar presente emocionalmente y dispuesto a escuchar ayuda a los niños a sentirse seguros y valorados."
+      },
+      {
+        "question": "¿Por qué es importante la consistencia en las reglas y rutinas en el hogar?",
+        "answers": [
+          {
+            "answer": "Limita el desarrollo emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Genera miedo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporciona a los niños una sensación de seguridad y previsibilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta la rebeldía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las rutinas consistentes ayudan a los niños a sentirse estables y a comprender claramente las expectativas."
+      },
+      {
+        "question": "¿Cómo pueden los padres modelar la regulación emocional para sus hijos?",
+        "answers": [
+          {
+            "answer": "Reprimiendo las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reaccionando con ira",
+            "isCorrect": false
+          },
+          {
+            "answer": "Manejando el estrés con calma y de forma constructiva",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitando conversaciones emocionales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños aprenden a manejar sus emociones observando cómo lo hacen sus padres."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones contribuye a la seguridad emocional en el hogar?",
+        "answers": [
+          {
+            "answer": "Criticar los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la expresión emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las preocupaciones de los niños",
+            "isCorrect": false
+          },
+          {
+            "answer": "Castigar la tristeza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Permitir que los niños expresen sus emociones libremente ayuda a construir confianza e inteligencia emocional."
+      },
+      {
+        "question": "¿Qué sucede cuando los niños se sienten emocionalmente inseguros en casa?",
+        "answers": [
+          {
+            "answer": "Se vuelven más abiertos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollan mejores habilidades para afrontar las dificultades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pueden experimentar ansiedad, inseguridad o baja autoestima",
+            "isCorrect": true
+          },
+          {
+            "answer": "Maduran automáticamente más rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La inestabilidad emocional en el hogar puede afectar negativamente el bienestar mental y emocional de un niño."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Identificación y abordaje de los desafíos de conducta en los niños",
+    "description": "<p>Los desafíos de conducta en los niños son comunes y a menudo reflejan necesidades emocionales no satisfechas, etapas del desarrollo o dificultades de comunicación. Estos desafíos pueden incluir agresión, rebeldía, retraimiento, rabietas o dificultad para concentrarse. Comprender la causa raíz de estas conductas es esencial para abordarlas eficazmente, en lugar de simplemente reaccionar ante ellas.</p><p>Los padres pueden comenzar observando patrones: cuándo y por qué ocurren ciertas conductas. Es importante responder con empatía, paciencia y constancia. El refuerzo positivo para el buen comportamiento, el establecimiento de expectativas claras y realistas, y la búsqueda de ayuda profesional cuando sea necesario forman parte del manejo de los problemas de conducta. El castigo por sí solo no resuelve los problemas de conducta; a menudo los agrava. En cambio, construir relaciones sólidas entre padres e hijos, modelar un comportamiento apropiado y ofrecer orientación son fundamentales para fomentar un cambio positivo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál suele ser la causa raíz de los desafíos de conducta en los niños?",
+        "answers": [
+          {
+            "answer": "Mal comportamiento natural",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesidades emocionales insatisfechas o dificultades de comunicación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Falta de castigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Exceso de juguetes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos comportamientos son una forma de expresión cuando los niños no pueden articular sus emociones correctamente."
+      },
+      {
+        "question": "¿Por qué es importante la observación para abordar los problemas de comportamiento?",
+        "answers": [
+          {
+            "answer": "Ayuda a culpar al niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite a los padres ignorar el mal comportamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a identificar patrones y desencadenantes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Retrasa la solución",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Observar el comportamiento a lo largo del tiempo ayuda a los padres a comprender cuándo y por qué ocurre."
+      },
+      {
+        "question": "¿Cuál es una mejor alternativa al castigo para corregir el comportamiento?",
+        "answers": [
+          {
+            "answer": "Gritar más fuerte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disciplina física",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quitar la comida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Refuerzo positivo y orientación",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Reforzar el buen comportamiento ayuda a los niños a aprender lo que se espera de ellos de una manera comprensiva."
+      },
+      {
+        "question": "¿Cuándo deberían los padres buscar ayuda profesional para problemas de conducta?",
+        "answers": [
+          {
+            "answer": "Después de la primera rabieta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si la escuela lo exige",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando las conductas son persistentes y afectan el funcionamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Nunca; los padres deben encargarse de todo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las conductas disruptivas y continuas pueden requerir el apoyo de orientadores o psicólogos."
+      },
+      {
+        "question": "¿Qué respuesta parental es la más útil cuando un niño tiene una crisis?",
+        "answers": [
+          {
+            "answer": "Mantener la calma, ofrecer consuelo y hablar después",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorarlo por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gritar para que detenga la conducta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ceder a sus exigencias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener la calma ayuda a reducir la tensión y sirve de modelo de regulación emocional."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender el estrés, la ansiedad y la regulación emocional en la infancia",
+    "description": "<p>Los niños experimentan estrés y ansiedad al igual que los adultos, aunque las causas y la forma en que se manifiestan estos sentimientos pueden ser diferentes. Algunos factores de estrés comunes en la infancia incluyen la presión académica, los conflictos familiares, los cambios en la rutina, el acoso escolar e incluso la sobreestimulación. Dado que los niños no siempre tienen el vocabulario necesario para expresar sus emociones, su ansiedad puede manifestarse a través de comportamientos como irritabilidad, retraimiento o síntomas físicos como dolores de estómago o de cabeza.</p><p>Ayudar a los niños a reconocer y regular sus emociones es fundamental para su bienestar mental y emocional. Los padres pueden apoyarlos modelando estrategias de afrontamiento saludables, fomentando conversaciones abiertas sobre sus sentimientos y enseñándoles técnicas de relajación como la respiración profunda o tomar descansos. La regulación emocional no significa reprimir las emociones, sino comprenderlas, gestionarlas y expresarlas de manera adecuada. Un niño que aprende a manejar el estrés desde temprana edad desarrolla una base sólida para afrontar los desafíos del futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de las siguientes opciones es una señal común de estrés en los niños?",
+        "answers": [
+          {
+            "answer": "Reírse excesivamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Síntomas físicos como dolores de cabeza o de estómago",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hacer demasiadas preguntas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento del apetito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El estrés suele manifestarse físicamente en los niños porque tal vez no sepan cómo expresar sus emociones."
+      },
+      {
+        "question": "¿Cómo pueden los padres ayudar a los niños a lidiar con el estrés y la ansiedad?",
+        "answers": [
+          {
+            "answer": "Ignorar los sentimientos hasta que pasen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la expresión emocional y enseñar técnicas de relajación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desincentivar las conversaciones sobre emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sobrecargarlos con actividades para distraerlos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Enseñar a los niños a expresar y gestionar sus emociones les ayuda a regular el estrés de forma más eficaz."
+      },
+      {
+        "question": "¿Qué es la regulación emocional en los niños?",
+        "answers": [
+          {
+            "answer": "Suprimir las emociones por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar conversaciones emocionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprender, gestionar y expresar las emociones de forma saludable",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los sentimientos para mantenerse fuerte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La regulación emocional ayuda a los niños a responder al estrés de manera equilibrada y constructiva."
+      },
+      {
+        "question": "¿Qué papel juega el modelado de comportamiento en el desarrollo emocional?",
+        "answers": [
+          {
+            "answer": "Los niños ignoran lo que hacen sus padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los niños no se ven afectados por las acciones de sus padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los niños aprenden respuestas emocionales observando a sus cuidadores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo afecta a los adolescentes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños imitan cómo sus padres manejan el estrés y las emociones."
+      },
+      {
+        "question": "¿Cuándo deberían preocuparse los padres por la ansiedad infantil?",
+        "answers": [
+          {
+            "answer": "Cuando interfiere con el funcionamiento diario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuando el niño tiene una pesadilla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Si el niño evita hacer la tarea una vez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Si el niño es tímido en público",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ansiedad persistente que afecta el sueño, el rendimiento escolar o la vida social puede requerir atención o apoyo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Fomentar la autoestima y la resiliencia en los niños",
+    "description": "<p>La autoestima y la resiliencia son cualidades vitales que empoderan a los niños para creer en sí mismos y superar los desafíos. La autoestima se construye cuando los niños se sienten valorados, capaces y amados por quienes son, no solo por sus logros. La resiliencia, por otro lado, les ayuda a afrontar los contratiempos, adaptarse a los cambios y seguir intentándolo a pesar de los fracasos.</p><p>Los padres desempeñan un papel fundamental en el fomento de estas cualidades. Elogiar el esfuerzo en lugar de solo los resultados, permitir que los niños se equivoquen sin juzgarlos con dureza, fomentar la resolución de problemas y brindar apoyo incondicional contribuyen a su fortaleza emocional. Darles responsabilidades adecuadas a su edad también refuerza su sentido de competencia. Un niño que desarrolla una sólida autoestima y resiliencia se vuelve más seguro de sí mismo, motivado y emocionalmente equilibrado a lo largo de su vida.</p>",
+    "questions": [
+      {
+        "question": "¿Qué ayuda a desarrollar la autoestima de un niño?",
+        "answers": [
+          {
+            "answer": "Solo elogiar los resultados perfectos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Criticar los pequeños errores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Elogiar el esfuerzo y ofrecer apoyo incondicional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compararlos con los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Centrarse en el esfuerzo ayuda a los niños a sentirse capaces y valorados, lo que aumenta su autoestima."
+      },
+      {
+        "question": "¿Cómo pueden los padres ayudar a sus hijos a desarrollar resiliencia?",
+        "answers": [
+          {
+            "answer": "Protegiéndolos de todos los desafíos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permitiéndoles resolver problemas y aprender de los errores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Haciéndolo todo por ellos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorando sus necesidades emocionales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La resiliencia se desarrolla cuando los niños experimentan desafíos y desarrollan estrategias para afrontarlos y recuperarse."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones puede dañar la autoestima de un niño?",
+        "answers": [
+          {
+            "answer": "Fomentar la independencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Celebrar los pequeños logros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crítica constante o expectativas poco realistas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Escuchar sus ideas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los estándares exigentes o inalcanzables pueden hacer que los niños sientan que nunca son suficientes."
+      },
+      {
+        "question": "¿Qué ayuda a hacer la resiliencia en los niños?",
+        "answers": [
+          {
+            "answer": "Depender más de los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rendirse fácilmente ante los contratiempos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recuperarse y adaptarse en momentos difíciles",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar probar cosas nuevas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños resilientes se recuperan de los contratiempos y se mantienen motivados para volver a intentarlo."
+      },
+      {
+        "question": "¿Por qué es importante dar a los niños responsabilidades adecuadas a su edad?",
+        "answers": [
+          {
+            "answer": "Los abruma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta su sentido de competencia y confianza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce su necesidad de aprender",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita el fracaso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Asumir responsabilidades fomenta la independencia y fortalece la autoestima."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos del trauma en el desarrollo infantil y los mecanismos de afrontamiento",
+    "description": "<p>El trauma infantil —ya sea por negligencia, abuso, pérdida, presenciar violencia o incluso estrés crónico— puede afectar profundamente el desarrollo emocional, cognitivo y social de un niño. Los niños que experimentan un trauma pueden tener dificultades con la confianza, la regulación emocional, el aprendizaje y problemas de conducta. Estos efectos pueden persistir hasta la edad adulta si no se abordan con el cuidado y el apoyo adecuados.</p><p>Comprender el impacto del trauma es esencial para fomentar la recuperación y la resiliencia. Los padres y cuidadores pueden ayudar creando un entorno seguro y predecible, validando las emociones y siendo pacientes con los cambios de comportamiento. Enseñar estrategias de afrontamiento saludables —como la respiración profunda, escribir un diario o expresar las emociones a través del juego— puede empoderar a los niños para procesar experiencias difíciles. En los casos más graves, puede ser necesario el asesoramiento o la terapia profesional. Con el apoyo adecuado, los niños pueden sanar y seguir desarrollándose plenamente.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto común del trauma en el desarrollo infantil?",
+        "answers": [
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema inmunitario más fuerte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dificultad para regular las emociones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aprendizaje más rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El trauma puede afectar la capacidad de un niño para gestionar y expresar sus emociones adecuadamente."
+      },
+      {
+        "question": "¿Por qué una rutina predecible es útil para los niños que han sufrido un trauma?",
+        "answers": [
+          {
+            "answer": "Los aburre y los somete",
+            "isCorrect": false
+          },
+          {
+            "answer": "Les genera más ansiedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Les proporciona una sensación de seguridad y estabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Les impide explorar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las rutinas predecibles ayudan a los niños a sentirse seguros y reducen la ansiedad."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una estrategia de afrontamiento saludable para los niños traumatizados?",
+        "answers": [
+          {
+            "answer": "Evitar el tema por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respiración profunda y escribir un diario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ser castigado para desarrollar resiliencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Animarles a reprimir las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas herramientas de afrontamiento ayudan a los niños a expresar y gestionar sus emociones de forma constructiva."
+      },
+      {
+        "question": "¿Cuál es una señal de que un niño que ha sufrido un trauma podría necesitar ayuda profesional?",
+        "answers": [
+          {
+            "answer": "Tristeza ocasional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hiperactividad constante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pesadillas persistentes y retraimiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Preguntas profundas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los síntomas graves de un trauma, como las pesadillas, el aislamiento o la regresión, pueden requerir intervención terapéutica."
+      },
+      {
+        "question": "¿Cómo pueden los cuidadores apoyar la recuperación de un niño traumatizado?",
+        "answers": [
+          {
+            "answer": "Fingiendo que no pasó nada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Imponiendo una disciplina estricta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Animando al niño a olvidar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofreciendo apoyo emocional y paciencia",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La compasión y la atención constante son fundamentales para ayudar a los niños a sanar del trauma."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Gestionar el tiempo frente a las pantallas y las influencias digitales en los niños",
+    "description": "<p>En el mundo digital actual, los niños están rodeados de pantallas: desde televisores hasta teléfonos inteligentes y tabletas. Si bien la tecnología ofrece beneficios educativos y entretenimiento, el exceso de tiempo frente a las pantallas puede afectar negativamente el sueño, la capacidad de atención, la actividad física y el desarrollo social. Es importante que los padres encuentren un equilibrio saludable.</p><p>Establecer límites de tiempo frente a las pantallas, fijar pautas de contenido apropiadas para la edad y fomentar las interacciones familiares sin dispositivos puede promover hábitos más saludables. Los padres también deben dar ejemplo con un uso responsable de las pantallas y tener conversaciones abiertas sobre seguridad en línea, comportamiento digital y la influencia de los mensajes de los medios de comunicación. El tiempo de calidad frente a las pantallas, como las aplicaciones de aprendizaje interactivas o las noches de cine en familia, es más beneficioso que el consumo pasivo o sin supervisión. En definitiva, los hábitos digitales que se desarrollan en la infancia pueden moldear los comportamientos de por vida, por lo que una guía consciente y atenta es fundamental.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un posible efecto negativo del exceso de tiempo frente a las pantallas?",
+        "answers": [
+          {
+            "answer": "Mejora de la salud física",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de las habilidades comunicativas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Problemas de sueño y atención",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor unión familiar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Pasar demasiado tiempo frente a las pantallas, especialmente antes de dormir, puede interferir con el sueño y la concentración."
+      },
+      {
+        "question": "¿Cómo pueden los padres dar ejemplo de hábitos saludables con las pantallas?",
+        "answers": [
+          {
+            "answer": "Estando siempre con el móvil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estableciendo horarios sin dispositivos y realizando actividades sin conexión a internet",
+            "isCorrect": true
+          },
+          {
+            "answer": "Viendo la televisión durante las comidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "No usando pantallas en absoluto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños imitan el comportamiento de sus padres; establecer límites les enseña un uso responsable."
+      },
+      {
+        "question": "¿Cuál es el enfoque recomendado para gestionar el tiempo que los niños pasan frente a las pantallas?",
+        "answers": [
+          {
+            "answer": "Dejar que los niños decidan sus propios límites",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prohibir las pantallas por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establecer reglas consistentes y centrarse en contenido de calidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Permitir el uso de pantallas solo como recompensa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El uso equilibrado de pantallas con contenido educativo y apropiado para la edad es clave."
+      },
+      {
+        "question": "¿Por qué es importante hablar de seguridad en línea con los niños?",
+        "answers": [
+          {
+            "answer": "Para asustarlos y alejarlos del uso de internet",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que aprendan a hackear",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ayudarlos a reconocer los riesgos y tomar decisiones inteligentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque de lo contrario no escucharán",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños necesitan orientación para navegar por el mundo digital de forma segura y responsable."
+      },
+      {
+        "question": "¿Qué tipo de tiempo frente a la pantalla se considera generalmente más beneficioso?",
+        "answers": [
+          {
+            "answer": "Contenido educativo e interactivo con participación de los padres",
+            "isCorrect": true
+          },
+          {
+            "answer": "Horas de videojuegos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Visualización pasiva sin interacción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Videos aleatorios en redes sociales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El tiempo frente a la pantalla, con contenido estimulante y guiado, puede mejorar el aprendizaje y la comunicación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender las leyes sobre negligencia y abuso infantil",
+    "description": "<p>Las leyes sobre negligencia y abuso infantil existen para proteger el bienestar y la seguridad de los niños. El abuso puede ser físico, emocional o sexual, mientras que la negligencia implica no satisfacer necesidades básicas como alimentación, vivienda, atención médica, supervisión o apoyo emocional. Las leyes varían según la región, pero generalmente exigen que los adultos, especialmente los padres y cuidadores, garanticen la seguridad, la salud y el desarrollo de sus hijos.</p><p>Los profesionales como maestros, médicos y trabajadores sociales suelen tener la obligación legal de denunciar casos sospechosos de abuso o negligencia. Sin embargo, cualquier persona puede y debe denunciar si cree que un niño está en riesgo. Estar informado sobre qué constituye abuso y negligencia ayuda a los padres no solo a evitar consecuencias legales, sino, aún más importante, a proporcionar un entorno protector y afectuoso. La prevención mediante la educación, la comunicación abierta y el apoyo comunitario es fundamental.</p>",
+    "questions": [
+      {
+        "question": "¿Qué se considera una forma de negligencia infantil?",
+        "answers": [
+          {
+            "answer": "Darle demasiados juguetes a un niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Faltar a algunos eventos escolares",
+            "isCorrect": false
+          },
+          {
+            "answer": "No proporcionar la alimentación o supervisión necesarias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Imponer una hora regular para ir a dormir",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La negligencia implica no satisfacer las necesidades físicas o emocionales básicas de un niño."
+      },
+      {
+        "question": "¿Quién está obligado por ley a denunciar un posible caso de abuso infantil?",
+        "answers": [
+          {
+            "answer": "Solo los padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Profesionales obligados a denunciar, como maestros y personal sanitario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo los agentes de policía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nadie está obligado legalmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos profesionales están obligados legalmente a denunciar señales de abuso o negligencia."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de abuso emocional?",
+        "answers": [
+          {
+            "answer": "Fomentar la participación en deportes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Insultar o menospreciar al niño con regularidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Proporcionar comidas nutritivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establecer rutinas claras para ir a dormir",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El maltrato emocional incluye acciones que dañan la autoestima o el desarrollo emocional del niño."
+      },
+      {
+        "question": "¿Por qué es importante que los padres conozcan las leyes sobre maltrato y negligencia infantil?",
+        "answers": [
+          {
+            "answer": "Para evitar pagar impuestos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para enseñarles la ley a los niños",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para garantizar un entorno seguro y cumplir con las obligaciones legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar enviar a los niños a la escuela",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer la ley ayuda a los padres a proteger a sus hijos y evitar graves consecuencias legales."
+      },
+      {
+        "question": "¿Qué debe hacer si sospecha que un niño está siendo maltratado o descuidado?",
+        "answers": [
+          {
+            "answer": "Esperar a que alguien más lo reporte",
+            "isCorrect": false
+          },
+          {
+            "answer": "No meterse en lo que no le importa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reportarlo inmediatamente a las autoridades competentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hablar solo con el niño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reportarlo a tiempo puede prevenir daños mayores y garantizar la seguridad del niño."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Derechos y Responsabilidades de los Padres en el Ámbito Legal",
+    "description": "<p>La crianza de los hijos implica no solo deberes emocionales y financieros, sino también responsabilidades y derechos legales. Legalmente, los padres están obligados a proveer a sus hijos las necesidades físicas, el apoyo emocional, la educación y la atención médica. El incumplimiento de estas responsabilidades puede acarrear consecuencias legales, incluyendo la intervención de los servicios de protección infantil o la pérdida de la custodia.</p><p>Asimismo, los padres también tienen derechos, como el de tomar decisiones sobre la educación, la salud y la formación religiosa de sus hijos, siempre que dichas decisiones velen por el interés superior del menor. Los tribunales de familia consideran tanto los derechos parentales como el bienestar del niño al resolver asuntos legales como la custodia, el régimen de visitas o el divorcio. Conocer sus derechos le permite defender a su familia, mientras que comprender sus responsabilidades le ayuda a garantizar que cumple con su rol legal y moral como padre o madre.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una responsabilidad legal de un padre o madre?",
+        "answers": [
+          {
+            "answer": "Elegir los pasatiempos del niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Satisfacer las necesidades básicas del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Elegir a su profesor favorito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impedir amistades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los padres tienen la obligación legal de velar por la salud, la educación y el bienestar de sus hijos."
+      },
+      {
+        "question": "¿Cuál es un derecho legal de los padres?",
+        "answers": [
+          {
+            "answer": "Ignorar las normas escolares",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones sobre la atención médica del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Decidir si denunciar el abuso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Imponer castigos en la escuela",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los padres tienen derecho a tomar decisiones médicas para sus hijos, dentro de lo razonable y legal."
+      },
+      {
+        "question": "¿Qué sucede si un padre incumple sus responsabilidades legales?",
+        "answers": [
+          {
+            "answer": "Reciben una devolución de impuestos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede haber consecuencias legales, incluyendo la pérdida de la custodia",
+            "isCorrect": true
+          },
+          {
+            "answer": "El niño obtiene más privilegios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las escuelas lo ignoran",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El incumplimiento de las obligaciones parentales puede conllevar la intervención de los servicios de protección infantil."
+      },
+      {
+        "question": "¿Qué significa “el interés superior del niño” en términos legales?",
+        "answers": [
+          {
+            "answer": "Lo que el padre o la madre desea",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lo que es más conveniente para la escuela",
+            "isCorrect": false
+          },
+          {
+            "answer": "Decisiones que garantizan la seguridad, la salud y el bienestar emocional del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Lo que el niño exige",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales basan sus decisiones en lo que mejor favorece el bienestar general del niño."
+      },
+      {
+        "question": "¿Por qué es importante que los padres comprendan sus derechos y responsabilidades legales?",
+        "answers": [
+          {
+            "answer": "Para ganar discusiones con otros padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tener una crianza más flexible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proteger a sus hijos y prevenir problemas legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para retrasar la inscripción escolar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer las funciones legales ayuda a los padres a crear un hogar seguro, legal y de apoyo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel de los tribunales de familia en la custodia de menores y las obligaciones parentales",
+    "description": "<p>Los tribunales de familia desempeñan un papel crucial en la determinación de los acuerdos de custodia de menores y en el cumplimiento de las obligaciones parentales, especialmente durante el divorcio o la separación. Su objetivo principal es velar por el interés superior del menor, un principio que prioriza su seguridad, bienestar emocional, estabilidad y desarrollo. Los tribunales consideran diversos factores, como la participación de cada progenitor, la estabilidad económica, el entorno familiar y la relación del menor con cada uno de ellos.</p><p>Las obligaciones parentales pueden incluir la manutención de los hijos, las decisiones médicas, la planificación educativa y el apoyo emocional. Los tribunales de familia pueden asignar la custodia legal (derechos de decisión), la custodia física (lugar de residencia del menor) o acuerdos de custodia compartida. Comprender las expectativas legales establecidas por los tribunales de familia ayuda a los progenitores a cumplir con dichas expectativas, reducir los conflictos y priorizar el bienestar integral de sus hijos.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el enfoque principal de los tribunales de familia en los casos de custodia de menores?",
+        "answers": [
+          {
+            "answer": "Los deseos de los padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "El interés superior del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "División financiera",
+            "isCorrect": false
+          },
+          {
+            "answer": "Propiedad de los bienes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales de familia toman decisiones sobre la custodia basándose en lo que mejor protege la seguridad y el bienestar del niño."
+      },
+      {
+        "question": "¿A qué se refiere la custodia legal?",
+        "answers": [
+          {
+            "answer": "Quién provee alimentos al niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Con quién prefiere vivir el niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "El derecho a tomar decisiones importantes sobre la vida del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los arreglos de viaje del niño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La custodia legal implica decisiones relativas a la educación, la atención médica y la formación religiosa."
+      },
+      {
+        "question": "¿Qué es la custodia física?",
+        "answers": [
+          {
+            "answer": "La capacidad de castigar a un niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determinar dónde vivirá el niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "El derecho a visitar al niño solo en vacaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar decisiones sobre las finanzas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La custodia física define con qué progenitor vive principalmente el niño."
+      },
+      {
+        "question": "¿Por qué es importante que los padres cumplan las órdenes judiciales de familia?",
+        "answers": [
+          {
+            "answer": "Para ganar las disputas por la custodia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar pagar dinero extra",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para garantizar el bienestar del niño y evitar sanciones legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para reducir el tiempo de convivencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Desobedecer las órdenes judiciales puede tener consecuencias legales y afectar negativamente al niño."
+      },
+      {
+        "question": "¿Qué se suele tener en cuenta al determinar la custodia?",
+        "answers": [
+          {
+            "answer": "Planes de viaje de los padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Talla de zapatos del niño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Participación de los padres y necesidades emocionales del niño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Número de habitaciones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales evalúan la calidad de la crianza, los vínculos afectivos y la seguridad y estabilidad del niño."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer las señales de violencia doméstica y su impacto en los niños",
+    "description": "<p>La violencia doméstica afecta no solo a la víctima directa, sino también a los niños que la presencian o viven en entornos abusivos. Puede ser física, emocional, verbal o psicológica. Los niños expuestos a la violencia doméstica pueden desarrollar ansiedad, miedo, depresión, comportamientos agresivos o retraimiento. La exposición prolongada puede afectar su desarrollo cerebral, su sensación de seguridad, su autoestima y su capacidad para formar relaciones sanas.</p><p>Reconocer las señales —como lesiones frecuentes, comportamiento temeroso, regresión en niños pequeños o un descenso repentino en su rendimiento académico— puede ser crucial para protegerlos. Los padres, educadores y cuidadores deben permanecer atentos y responder con compasión y apoyo. Buscar ayuda a través de servicios locales, refugios o autoridades legales puede crear un entorno más seguro. La educación, la intervención temprana y la comunicación abierta son herramientas poderosas para romper el ciclo del abuso y promover la recuperación.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un posible impacto emocional de la violencia doméstica en un niño?",
+        "answers": [
+          {
+            "answer": "Mayor confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad y depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor sueño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La exposición a la violencia doméstica puede provocar problemas emocionales como miedo, tristeza y ansiedad en los niños."
+      },
+      {
+        "question": "¿Cuál es una señal conductual común de violencia doméstica en los niños?",
+        "answers": [
+          {
+            "answer": "Mejora repentina en el rendimiento escolar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor curiosidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comportamiento agresivo o retraído",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora en la comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños suelen presentar cambios de comportamiento, como agresión o aislamiento, en respuesta a un trauma."
+      },
+      {
+        "question": "¿Qué tipo de abuso se considera gritar y amenazar?",
+        "answers": [
+          {
+            "answer": "Abuso físico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Abuso verbal o emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Negligencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Abuso sexual",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los gritos, las humillaciones o las amenazas constantes perjudican el bienestar emocional y mental de un niño."
+      },
+      {
+        "question": "¿Por qué es importante reconocer las señales de violencia doméstica en los niños?",
+        "answers": [
+          {
+            "answer": "Para poder disciplinarlos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para protegerlos y brindarles el apoyo necesario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para alertar a los vecinos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar que se porten mal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La detección temprana permite una intervención oportuna y garantiza la seguridad del niño."
+      },
+      {
+        "question": "¿Cómo se puede apoyar a los niños después de haber estado expuestos a la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Ignorando el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mediante el castigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Con terapia, planes de seguridad y apoyo emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Quitándoles sus juguetes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ayuda profesional y un entorno seguro son esenciales para la sanación y la recuperación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este curso de Educación para Padres, esperamos que esta experiencia no solo te haya brindado conocimientos valiosos, sino que también te haya inspirado una mayor autoconciencia y confianza en tu camino como padre o madre. Ser padre o madre es uno de los roles más impactantes que desempeñarás en la vida, y es uno que crece y evoluciona con cada nuevo reto y triunfo.</p><p>A lo largo de este curso, hemos explorado temas esenciales como la inteligencia emocional, la disciplina positiva, las etapas del desarrollo infantil, la comunicación efectiva y el manejo del estrés parental. Estas no son solo teorías sobre la crianza, sino herramientas prácticas y aplicables a la vida real, diseñadas para fortalecer el vínculo con tu hijo o hija y fomentar un hogar afectuoso, respetuoso y emocionalmente seguro.</p><p>La crianza no viene con un manual, pero sí ofrece oportunidades: oportunidades para aprender, conectar, guiar y, sobre todo, crecer junto a tu hijo o hija. Recuerda, la crianza perfecta no es la meta. Lo que realmente importa es la presencia, la paciencia y la voluntad de seguir acompañándolos con amor y dedicación.</p><p>Gracias por dedicar tu tiempo y esfuerzo a esta experiencia de aprendizaje. Que las ideas que has obtenido aquí te ayuden a crear un cambio positivo y duradero para ti y tu familia. Sigue escuchando, sigue aprendiendo y, sobre todo, sigue creyendo en la persona maravillosa en la que te estás convirtiendo.</p>",
+    "questions": []
+  }
+]

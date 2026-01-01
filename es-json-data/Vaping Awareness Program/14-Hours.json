@@ -1,0 +1,1636 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>Toma el control de tu futuro: descubre la verdad sobre el vapeo</p><p>Vapear se ha convertido en uno de los hábitos de mayor crecimiento entre adolescentes y adultos jóvenes, a menudo promocionado como una alternativa más segura a fumar. Pero detrás de los sabores frutales y los elegantes dispositivos se esconden graves riesgos para la salud, sustancias químicas adictivas y consecuencias a largo plazo que pueden afectar todos los aspectos de tu vida.</p><p>Este curso de concientización sobre el vapeo está diseñado para informarte, desafiarte y empoderarte para que profundices en la realidad del vapeo. A lo largo de este curso, descubrirás cómo el vapeo impacta tu cuerpo y cerebro, cómo funciona la adicción a la nicotina y cómo la influencia social y la desinformación pueden llevarte a tomar decisiones arriesgadas.</p><p>También aprenderás a reconocer las señales de la adicción, a comprender los desencadenantes y a explorar herramientas prácticas que te ayudarán a resistir la presión social y a tomar decisiones informadas. Tanto si ya has vapeado como si simplemente sientes curiosidad por la información, este curso te ofrece información valiosa para ayudarte a vivir una vida más saludable y sin vapeo.</p><p>A través de lecciones interactivas y cuestionarios, adquirirás la confianza y la claridad necesarias para elegir lo mejor para tu futuro. Emprendamos este viaje hacia la consciencia, la responsabilidad y el bienestar duradero.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprensión de los riesgos para la salud del vapeo",
+    "description": "<p>El vapeo a menudo se malinterpreta como una alternativa más segura que fumar, pero conlleva graves riesgos para la salud, tanto a corto como a largo plazo. A corto plazo, el vapeo puede causar tos, dificultad para respirar, sequedad bucal, dolores de cabeza y aumento de la frecuencia cardíaca. Muchos usuarios también reportan irritación de garganta y dolor en el pecho después del uso frecuente.</p><p>Los efectos a largo plazo aún se están estudiando, pero la evidencia actual muestra vínculos con daño pulmonar (como EVALI), problemas cardíacos y adicción a la nicotina. El vapeo también puede afectar el desarrollo cerebral en adolescentes, provocando problemas de memoria, estado de ánimo y control de impulsos. Aunque se comercializa como \"inofensivo\", el vapeo introduce sustancias químicas tóxicas en los pulmones y el torrente sanguíneo. La única manera de protegerse completamente es evitar el uso de productos de vapeo por completo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto a corto plazo del vapeo?",
+        "answers": [
+          {
+            "answer": "Cáncer de pulmón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irritación de garganta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Accidente cerebrovascular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Vapear puede causar molestias en la garganta y tos poco después de usarlo."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un posible riesgo a largo plazo del vapeo?",
+        "answers": [
+          {
+            "answer": "Mejor rendimiento deportivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor capacidad pulmonar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Daño pulmonar (como EVALI)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desarrollo cerebral más saludable",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Vapear se ha relacionado con lesiones pulmonares graves como EVALI, especialmente con el uso prolongado."
+      },
+      {
+        "question": "¿Cómo afecta el vapeo al cerebro adolescente?",
+        "answers": [
+          {
+            "answer": "Causa problemas de memoria y control de impulsos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a desarrollar la capacidad de tomar decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la memoria y la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún impacto en el desarrollo cerebral",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La exposición a la nicotina durante la adolescencia puede interferir con el desarrollo cerebral."
+      },
+      {
+        "question": "¿Qué hace que vapear sea adictivo?",
+        "answers": [
+          {
+            "answer": "Los aromatizantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "El vapor en sí",
+            "isCorrect": false
+          },
+          {
+            "answer": "La nicotina de los líquidos para vapear",
+            "isCorrect": true
+          },
+          {
+            "answer": "La batería del dispositivo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mayoría de los productos de vapeo contienen nicotina, que es altamente adictiva, especialmente para los adolescentes."
+      },
+      {
+        "question": "¿Cuál es la mejor manera de evitar los riesgos para la salud del vapeo?",
+        "answers": [
+          {
+            "answer": "Usar solo vapeadores con aromas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vapear con menos frecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vapear solo en casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar vapear por completo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La única manera de eliminar los riesgos para la salud del vapeo es no usar ningún producto de vapeo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tipos de dispositivos de vapeo",
+    "description": "<p>Los productos de vapeo vienen en muchas formas y tamaños. Algunos parecen memorias USB, bolígrafos o incluso pequeños marcadores fluorescentes. Los tipos más comunes incluyen cigarrillos electrónicos, bolígrafos de vapeo, sistemas de cápsulas (como JUUL) y mods de caja. Estos dispositivos utilizan una batería para calentar un líquido, llamado e-líquido o líquido de vapeo, que luego se convierte en un aerosol que el usuario inhala.</p><p>Si bien los diseños varían, todos los dispositivos de vapeo tienen partes similares: una batería, una resistencia de calentamiento, una boquilla y un cartucho o tanque para contener el líquido. Comprender estos dispositivos puede ayudarte a tomar decisiones más seguras e inteligentes.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de los siguientes es un tipo de dispositivo de vapeo?",
+        "answers": [
+          {
+            "answer": "JUUL",
+            "isCorrect": true
+          },
+          {
+            "answer": "Inhalador",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bomba para asma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tanque de oxígeno",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "JUUL es un tipo popular de dispositivo de vapeo con cápsulas."
+      },
+      {
+        "question": "¿Cuál es la función principal de la batería en un dispositivo de vapeo?",
+        "answers": [
+          {
+            "answer": "Para enfriar el vapor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para crear humo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para calentar el líquido",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para encender la luz",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La batería calienta una resistencia que convierte el líquido en vapor."
+      },
+      {
+        "question": "¿Qué parte de un vaporizador contiene el e-líquido?",
+        "answers": [
+          {
+            "answer": "Batería",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resistencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tanque o cartucho",
+            "isCorrect": true
+          },
+          {
+            "answer": "Boquilla",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El e-líquido se almacena en el tanque o cartucho antes de vaporizarse."
+      },
+      {
+        "question": "¿Qué dispositivo de vapeo es conocido por su diseño compacto, similar a un USB?",
+        "answers": [
+          {
+            "answer": "Vapeador tipo bolígrafo",
+            "isCorrect": false
+          },
+          {
+            "answer": "JUUL",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mod de caja",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cachimba",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los JUUL están diseñados para ser pequeños y discretos, a menudo parecidos a memorias USB."
+      },
+      {
+        "question": "¿Qué tienen en común todos los dispositivos de vapeo?",
+        "answers": [
+          {
+            "answer": "Una pantalla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un botón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un elemento calefactor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una cámara",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Todos los dispositivos utilizan una resistencia o un componente similar para calentar el e-líquido y convertirlo en vapor."
+      }
+    ]
+  },
+  {
+    "quiz_name": "¿Qué contienen los líquidos para vapear?",
+    "description": "<p>Los líquidos para vapear, también llamados e-líquidos o líquidos para vapear, contienen una mezcla de sustancias químicas. Algunos ingredientes comunes incluyen nicotina, propilenglicol, glicerina vegetal y saborizantes. Algunos líquidos para vapear también contienen sustancias nocivas como metales pesados, formaldehído e incluso THC o drogas sintéticas.</p><p>A pesar de sus sabores dulces, como el algodón de azúcar o el mango, estos líquidos no son inofensivos. Inhalar estas sustancias químicas puede dañar los pulmones y aumentar el riesgo de problemas de salud a largo plazo. Conocer la composición de estos líquidos te ayudará a comprender los verdaderos peligros del vapor.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la sustancia adictiva que se encuentra comúnmente en los líquidos para vapear?",
+        "answers": [
+          {
+            "answer": "Agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Glicerina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nicotina",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cafeína",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina es una droga altamente adictiva presente en la mayoría de los líquidos para vapear."
+      },
+      {
+        "question": "¿Qué ingrediente se utiliza para crear densas nubes de vapor?",
+        "answers": [
+          {
+            "answer": "Propilenglicol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Saborizante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nicotina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Glicerina vegetal",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La glicerina vegetal produce densas nubes de vapor al calentarse."
+      },
+      {
+        "question": "¿Por qué son preocupantes los sabores frutales en los líquidos para vapear?",
+        "answers": [
+          {
+            "answer": "Aumentan la duración de la batería",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudan a dejar de fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atraen a los jóvenes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejoran la salud pulmonar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los sabores frutales y dulces están diseñados para atraer a adolescentes y adultos jóvenes."
+      },
+      {
+        "question": "¿Qué sustancia nociva se puede encontrar a veces en los líquidos para vapear?",
+        "answers": [
+          {
+            "answer": "Azúcar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Formaldehído",
+            "isCorrect": true
+          },
+          {
+            "answer": "Vitamina D",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oxígeno",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El formaldehído, una toxina conocida, puede liberarse cuando los líquidos para vapear se sobrecalientan."
+      },
+      {
+        "question": "¿En qué se transforma el líquido para vapear al calentarlo en un dispositivo?",
+        "answers": [
+          {
+            "answer": "Humo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Niebla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aerosol",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Vapear produce un aerosol que puede contener sustancias tóxicas, no vapor de agua inocuo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo afecta la nicotina al cuerpo",
+    "description": "<p>La nicotina es la principal sustancia química adictiva presente en la mayoría de los productos de vapeo. Al inhalarse, entra rápidamente al torrente sanguíneo y llega al cerebro, causando una sensación temporal de placer o alerta. Sin embargo, esto conlleva graves consecuencias.</p><p>La nicotina puede aumentar la frecuencia cardíaca, elevar la presión arterial y provocar adicción. En los jóvenes, puede interferir con el desarrollo cerebral, afectando la memoria, el aprendizaje y el control emocional. Cuanto más tiempo se consume nicotina, más difícil resulta dejarla.</p>",
+    "questions": [
+      {
+        "question": "¿Qué efectos tiene la nicotina en el cerebro?",
+        "answers": [
+          {
+            "answer": "Ayuda a que crezca más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la concentración de forma permanente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Altera el desarrollo cerebral",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina afecta las partes del cerebro implicadas en la memoria y el control de los impulsos, especialmente en los adolescentes."
+      },
+      {
+        "question": "¿Por qué es adictiva la nicotina?",
+        "answers": [
+          {
+            "answer": "Tiene buen sabor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea una necesidad física y mental de consumirla",
+            "isCorrect": true
+          },
+          {
+            "answer": "Contiene vitaminas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a reducir el hambre",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina causa dependencia, lo que hace que los consumidores sientan más ansias con el tiempo."
+      },
+      {
+        "question": "¿Cómo afecta la nicotina al corazón?",
+        "answers": [
+          {
+            "answer": "Reduce la presión arterial",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la frecuencia cardíaca y la presión arterial",
+            "isCorrect": true
+          },
+          {
+            "answer": "Calma el cuerpo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalece los músculos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina es un estimulante que somete al corazón a un estrés adicional."
+      },
+      {
+        "question": "¿Qué grupo se ve más afectado por el impacto de la nicotina en el desarrollo cerebral?",
+        "answers": [
+          {
+            "answer": "Adultos mayores de 50 años",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adolescentes y adultos jóvenes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Bebés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Personas mayores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El cerebro en desarrollo es más vulnerable a los efectos de la nicotina."
+      },
+      {
+        "question": "¿Cuál es una de las razones por las que es difícil dejar de fumar nicotina?",
+        "answers": [
+          {
+            "answer": "Causa cansancio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Provoca hambre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Produce fuertes síntomas de abstinencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora el estado de ánimo de forma permanente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La abstinencia puede incluir irritabilidad, ansiedad y antojos, lo que dificulta dejar de fumar."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos a corto plazo del vapeo",
+    "description": "<p>Si bien los efectos a largo plazo aún se están estudiando, muchos problemas de salud a corto plazo derivados del vapeo ya son bien conocidos. Los usuarios suelen experimentar tos, sequedad de boca, irritación de garganta, náuseas y dolor en el pecho. Estos efectos pueden aparecer rápidamente, incluso después de los primeros usos.</p><p>El vapeo también puede desencadenar síntomas de asma, reducir la capacidad para hacer ejercicio y causar dolores de cabeza o mareos. Estos síntomas pueden parecer leves al principio, pero indican lo perjudicial que puede ser el vapeo para los sistemas respiratorio y cardiovascular.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de los siguientes es un síntoma a corto plazo del vapeo?",
+        "answers": [
+          {
+            "answer": "Cáncer",
+            "isCorrect": false
+          },
+          {
+            "answer": "Síntomas similares al asma",
+            "isCorrect": true
+          },
+          {
+            "answer": "Colapso pulmonar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Accidente cerebrovascular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Vapear puede irritar las vías respiratorias y dificultar la respiración, especialmente en personas con asma."
+      },
+      {
+        "question": "¿Qué parte del cuerpo se ve más afectada por el vapeo a corto plazo?",
+        "answers": [
+          {
+            "answer": "Hígado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pulmones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Piel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ojos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Vapear afecta directamente a los pulmones, causando tos y problemas respiratorios."
+      },
+      {
+        "question": "¿Qué síntoma podría experimentar un nuevo usuario de vapeo?",
+        "answers": [
+          {
+            "answer": "Náuseas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor estado de ánimo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Energía alta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de masa muscular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Quienes lo usan por primera vez suelen sentir mareos o náuseas debido a las sustancias químicas y la nicotina."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un efecto secundario común a corto plazo del vapeo?",
+        "answers": [
+          {
+            "answer": "Aumento de la masa muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dolor en el pecho",
+            "isCorrect": true
+          },
+          {
+            "answer": "Piel más limpia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión arterial más baja",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El dolor en el pecho puede aparecer poco después de vapear debido a la irritación pulmonar y la exposición a sustancias químicas."
+      },
+      {
+        "question": "¿Cuánto tiempo pueden aparecer los síntomas a corto plazo después de vapear?",
+        "answers": [
+          {
+            "answer": "Después de un año",
+            "isCorrect": false
+          },
+          {
+            "answer": "Después de muchos meses",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tras unos pocos usos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Nunca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunos usuarios experimentan efectos nocivos después de vapear solo una o dos veces."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Riesgos a largo plazo del vapeo para la salud",
+    "description": "<p>Si bien el vapeo se suele promocionar como una alternativa más segura que fumar, las investigaciones siguen descubriendo graves riesgos a largo plazo para la salud. La exposición regular a las sustancias químicas nocivas presentes en el vapor de los cigarrillos electrónicos puede provocar enfermedades pulmonares crónicas, debilitamiento del sistema inmunitario e incluso un mayor riesgo de cáncer.</p><p>El vapeo también contribuye a la adicción a la nicotina a largo plazo, lo que puede afectar la función cerebral, la regulación emocional y la toma de decisiones, especialmente en usuarios jóvenes. El alcance total de los daños puede tardar años en revelarse, pero la evidencia preliminar deja algo claro: el vapeo no es inocuo y los riesgos aumentan con el tiempo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de los siguientes es un posible riesgo a largo plazo del vapeo?",
+        "answers": [
+          {
+            "answer": "Mayor capacidad pulmonar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfermedad pulmonar crónica",
+            "isCorrect": true
+          },
+          {
+            "answer": "Piel más limpia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor sueño",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El vapeo puede provocar afecciones como bronquitis crónica y otros problemas respiratorios a largo plazo."
+      },
+      {
+        "question": "¿Qué efectos a largo plazo puede tener el vapeo en el cerebro?",
+        "answers": [
+          {
+            "answer": "Mejor memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor capacidad de atención",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor inteligencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Deterioro del control emocional",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La adicción a la nicotina por vapeo puede afectar el desarrollo cerebral y la regulación emocional en jóvenes."
+      },
+      {
+        "question": "¿Qué grupo es especialmente vulnerable a los daños a largo plazo causados ​​por el vapeo?",
+        "answers": [
+          {
+            "answer": "Adultos mayores de 60 años",
+            "isCorrect": false
+          },
+          {
+            "answer": "Niños menores de 5 años",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adolescentes y adultos jóvenes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Personas con una alimentación saludable",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Vapear durante la adolescencia puede interferir con el desarrollo cerebral y aumentar el riesgo de adicción a largo plazo."
+      },
+      {
+        "question": "¿Por qué es posible que aún no se conozcan completamente algunos riesgos a largo plazo del vapeo?",
+        "answers": [
+          {
+            "answer": "Porque vapear es completamente seguro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque la investigación aún está en curso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque solo se estudia a fumadores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque nadie usa vapeadores regularmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El vapeo es relativamente nuevo y aún se están realizando estudios a largo plazo."
+      },
+      {
+        "question": "¿Cuál es la principal preocupación sobre la exposición continua a la nicotina al vapear?",
+        "answers": [
+          {
+            "answer": "Mejora la fuerza muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide el sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crea dependencia duradera",
+            "isCorrect": true
+          },
+          {
+            "answer": "Facilita la digestión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo prolongado de nicotina provoca una fuerte adicción que puede ser difícil de superar."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo afecta el vapeo al corazón",
+    "description": "<p>Vapear no solo es un problema pulmonar, sino que también somete al corazón a un gran estrés. La nicotina eleva la presión arterial y la frecuencia cardíaca, forzando al corazón a trabajar más. Con el tiempo, esto puede aumentar el riesgo de ataques cardíacos, latidos irregulares y otras afecciones cardiovasculares.</p><p>Incluso los productos de vapeo sin nicotina pueden contener sustancias químicas que causan inflamación y dañan los vasos sanguíneos. Estos riesgos cardíacos son especialmente peligrosos para los usuarios jóvenes, cuyos cuerpos aún se están desarrollando.</p>",
+    "questions": [
+      {
+        "question": "¿Qué efecto tiene la nicotina en la frecuencia cardíaca?",
+        "answers": [
+          {
+            "answer": "La aumenta",
+            "isCorrect": true
+          },
+          {
+            "answer": "La mantiene estable",
+            "isCorrect": false
+          },
+          {
+            "answer": "La disminuye",
+            "isCorrect": false
+          },
+          {
+            "answer": "La detiene",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina es un estimulante que aumenta la frecuencia cardíaca y la presión arterial."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un posible riesgo cardíaco del vapeo?",
+        "answers": [
+          {
+            "answer": "Mejora la respiración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Metabolismo más lento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Infarto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ritmo cardíaco más fuerte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Vapear puede aumentar el riesgo de infarto, especialmente en personas con afecciones cardíacas preexistentes."
+      },
+      {
+        "question": "¿Qué efectos tiene la nicotina sobre la presión arterial?",
+        "answers": [
+          {
+            "answer": "La reduce",
+            "isCorrect": false
+          },
+          {
+            "answer": "La mantiene estable",
+            "isCorrect": false
+          },
+          {
+            "answer": "La aumenta",
+            "isCorrect": true
+          },
+          {
+            "answer": "La elimina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina provoca la constricción de los vasos sanguíneos, lo que aumenta la presión arterial."
+      },
+      {
+        "question": "¿Por qué los jóvenes corren un riesgo especial de sufrir los efectos cardíacos del vapeo?",
+        "answers": [
+          {
+            "answer": "Sus corazones ya están hiperactivos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sus sistemas cardiovasculares aún se están desarrollando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tienen pulmones más débiles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vapean con más frecuencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los jóvenes son más vulnerables porque sus órganos, incluido el corazón, aún están madurando."
+      },
+      {
+        "question": "¿Qué puede causar inflamación por las sustancias químicas del vapeo?",
+        "answers": [
+          {
+            "answer": "Músculos más fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vasos sanguíneos obstruidos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Digestión más rápida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor circulación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La inflamación puede dañar las arterias y aumentar el riesgo de enfermedades cardíacas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Sustancias químicas nocivas en los vaporizadores",
+    "description": "<p>Mucha gente cree que los productos de vapeo solo contienen agua saborizada, pero eso está muy lejos de ser cierto. Los líquidos y aerosoles para vapeo pueden contener sustancias químicas nocivas como formaldehído, acetaldehído, acroleína y metales pesados ​​como plomo y níquel. Se sabe que algunas de estas sustancias químicas causan cáncer y otros problemas de salud graves.</p><p>Estas sustancias pueden dañar los pulmones, el corazón y otros órganos, incluso en pequeñas cantidades con el tiempo. El hecho de que el vapor del vapeo no huela tan fuerte como el humo no significa que sea seguro inhalarlo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué sustancia química nociva presente en los vaporizadores también se utiliza en el líquido para embalsamar?",
+        "answers": [
+          {
+            "answer": "Plomo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Acetona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Formaldehído",
+            "isCorrect": true
+          },
+          {
+            "answer": "Dióxido de carbono",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El formaldehído es una sustancia química tóxica presente en algunos aerosoles de vapeo y se utiliza para embalsamar."
+      },
+      {
+        "question": "¿Qué tipo de metales se encuentran a veces en los aerosoles de vapeo?",
+        "answers": [
+          {
+            "answer": "Hierro y zinc",
+            "isCorrect": false
+          },
+          {
+            "answer": "Plomo y níquel",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aluminio y cobre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oro y plata",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos metales pesados ​​pueden filtrarse del dispositivo de vapeo al vapor que inhalas."
+      },
+      {
+        "question": "¿Por qué es peligrosa la acroleína?",
+        "answers": [
+          {
+            "answer": "Aumenta la energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Causa irritación y daño pulmonar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a dejar de fumar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Endulza el vapor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La acroleína es una sustancia química tóxica que daña los pulmones y las vías respiratorias."
+      },
+      {
+        "question": "¿Cuál es un error común sobre los líquidos para vapear?",
+        "answers": [
+          {
+            "answer": "Que son coloridos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que saben a frutas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que solo contienen agua y saborizante",
+            "isCorrect": true
+          },
+          {
+            "answer": "Que son caseros",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos creen que los líquidos para vapear son inofensivos, pero contienen sustancias químicas dañinas."
+      },
+      {
+        "question": "¿Qué riesgos a largo plazo puede causar la inhalación regular de sustancias químicas del vapeo?",
+        "answers": [
+          {
+            "answer": "Mejor memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cáncer",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor apetito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunas sustancias químicas presentes en los vapeadores son carcinógenos conocidos, lo que aumenta el riesgo de desarrollar cáncer con el tiempo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Mitos y realidades sobre el vapeo",
+    "description": "<p>El vapeo está rodeado de muchos mitos que a menudo confunden o engañan a las personas, especialmente a los adolescentes. Algunos creen que es inofensivo, solo vapor de agua saborizado, o incluso una alternativa saludable a fumar cigarrillos. Sin embargo, lo cierto es que la mayoría de los productos de vapeo contienen nicotina, una sustancia adictiva que puede alterar el desarrollo cerebral en los adolescentes. Los vapeadores también contienen sustancias químicas nocivas como metales pesados, compuestos orgánicos volátiles y agentes cancerígenos.</p><p>Otro mito común es que el vapeo ayuda a dejar de fumar. Si bien algunos adultos afirman que les ayuda a dejar de fumar, el vapeo no está aprobado por la FDA. De hecho, muchas personas terminan usando cigarrillos y vapeadores (el llamado uso dual), lo que aumenta los riesgos para la salud. Comprender la verdad detrás de estas afirmaciones ayuda a las personas a tomar decisiones informadas y a resistir la presión social o del marketing.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de los siguientes es un mito común sobre el vapeo?",
+        "answers": [
+          {
+            "answer": "Vapear no contiene nicotina",
+            "isCorrect": true
+          },
+          {
+            "answer": "Vapear puede ser adictivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vapear contiene sustancias químicas nocivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vapear puede afectar los pulmones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos creen que los vapeadores no contienen nicotina, pero la mayoría sí, y la nicotina es altamente adictiva."
+      },
+      {
+        "question": "¿Cuál es la verdad sobre los aerosoles para vapear?",
+        "answers": [
+          {
+            "answer": "Son solo agua saborizada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Contienen sustancias nocivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Contienen ingredientes herbales seguros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudan a dormir",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los aerosoles para vapear contienen sustancias tóxicas como metales pesados ​​y carcinógenos."
+      },
+      {
+        "question": "¿Puede el vapeo causar adicción a la nicotina?",
+        "answers": [
+          {
+            "answer": "No, es completamente seguro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo después de varios años",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, especialmente en usuarios jóvenes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo si se usa con tabaco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina de los vapeadores puede causar adicción, especialmente en adolescentes cuyo cerebro aún está en desarrollo."
+      },
+      {
+        "question": "¿Vapear es una forma aprobada por la FDA para dejar de fumar?",
+        "answers": [
+          {
+            "answer": "Sí, siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "No",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo para adultos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Si lo recomienda un amigo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La FDA no aprueba el vapeo como método para dejar de fumar."
+      },
+      {
+        "question": "¿Por qué se propagan fácilmente los mitos sobre el vapeo?",
+        "answers": [
+          {
+            "answer": "Porque están en los libros de texto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Debido al marketing y la influencia de los compañeros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque los vapeadores están aprobados por el gobierno",
+            "isCorrect": false
+          },
+          {
+            "answer": "Porque siempre son ciertos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La publicidad engañosa y la presión de los compañeros a menudo hacen que los mitos sobre el vapeo se propaguen entre los jóvenes."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Humo de segunda mano de los vapeadores",
+    "description": "<p>El hecho de que alguien no esté vapeando no significa que esté a salvo. El aerosol de vapeo de segunda mano puede exponer a las personas cercanas a sustancias químicas nocivas. Este aerosol, que a menudo se confunde con vapor de agua inocuo, contiene nicotina, metales pesados, partículas ultrafinas y agentes cancerígenos. Inhalar estas sustancias puede suponer riesgos para la salud, especialmente para niños, mujeres embarazadas y personas con problemas respiratorios como el asma.</p><p>En espacios interiores o áreas mal ventiladas, estas sustancias nocivas pueden permanecer en el aire y ser inhaladas por quienes no las consumen. Con el tiempo, incluso una exposición de bajo nivel puede contribuir a problemas de salud como irritación pulmonar y problemas cardiovasculares. Educar a la gente sobre los peligros del vapor de segunda mano es esencial para promover entornos libres de humo y proteger la salud pública.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es el aerosol de vapeo de segunda mano?",
+        "answers": [
+          {
+            "answer": "Vapor con sustancias químicas exhalado por los vapeadores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Humo de cigarrillos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vapor de agua puro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aire fresco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El vapor de segunda mano no es solo agua; contiene sustancias químicas tóxicas del vapeo."
+      },
+      {
+        "question": "¿Quiénes corren mayor riesgo de exposición al vapeo pasivo?",
+        "answers": [
+          {
+            "answer": "Personas que hacen ejercicio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atletas adolescentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Niños y mujeres embarazadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo fumadores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos grupos son más vulnerables a los efectos nocivos de las sustancias químicas inhaladas."
+      },
+      {
+        "question": "¿Qué puede afectar la exposición al vapeo pasivo?",
+        "answers": [
+          {
+            "answer": "Visión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tono de piel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fuerza muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Salud pulmonar y cardíaca",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Inhalar aerosol de vapeo puede causar problemas respiratorios y cardiovasculares."
+      },
+      {
+        "question": "¿Cuál es una forma segura de evitar la exposición al vapeo pasivo?",
+        "answers": [
+          {
+            "answer": "Vapear solo en interiores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permanecer cerca de los vapeadores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Salir de las zonas donde se esté vapeando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Respirar por la boca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mejor manera de evitar la exposición es mantenerse alejado de los entornos de vapeo."
+      },
+      {
+        "question": "¿Es inofensivo el vapor de segunda mano?",
+        "answers": [
+          {
+            "answer": "Sí, completamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, contiene sustancias químicas nocivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Depende de la marca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si huele mal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El aerosol de vapeo de segunda mano contiene nicotina y toxinas, lo que lo hace peligroso."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Por qué los vapeadores saborizados atraen a los adolescentes",
+    "description": "<p>Los productos de vapeo saborizados son una de las principales razones por las que el vapeo se ha vuelto popular entre los adolescentes. Estos productos vienen en una amplia variedad de sabores, incluyendo caramelos, frutas, postres y menta. Estos atractivos sabores y olores a menudo enmascaran la intensidad de la nicotina y las sustancias químicas que contienen, lo que facilita que los jóvenes usuarios comiencen a vapear sin darse cuenta de los riesgos para la salud.</p><p>El empaque de los vapeadores saborizados también está diseñado para atraer al público más joven. Con colores brillantes, diseños elegantes y nombres modernos, los productos de vapeo a menudo parecen más dispositivos tecnológicos o caramelos que dispositivos peligrosos. Estos factores pueden crear la ilusión de que vapear es seguro, divertido o inofensivo, cuando en realidad presenta importantes riesgos para la salud y potencial de adicción. Los esfuerzos para prohibir los vapeadores saborizados se dirigen principalmente a proteger a los jóvenes de la adicción temprana.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué los vapeadores saborizados son populares entre los adolescentes?",
+        "answers": [
+          {
+            "answer": "Son más baratos que los cigarrillos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tienen un sabor y un olor agradables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo se venden a adultos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayudan a concentrarse",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los vapeadores con sabores enmascaran los químicos agresivos, haciéndolos más atractivos para los jóvenes."
+      },
+      {
+        "question": "¿Cuál es una estrategia de marketing utilizada para atraer a los jóvenes al vapeo?",
+        "answers": [
+          {
+            "answer": "Empaques intimidantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Anuncios en revistas médicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Diseños coloridos y nombres divertidos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ninguna; no se comercializan para jóvenes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos productos de vapeo están diseñados intencionalmente para captar la atención de los jóvenes."
+      },
+      {
+        "question": "¿Cómo afectan los sabores a la percepción de daño?",
+        "answers": [
+          {
+            "answer": "Hacen que vapear parezca más peligroso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumentan la concienciación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacen que vapear parezca más seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "No lo afectan",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los sabores agradables hacen que los efectos nocivos del vapeo sean más fáciles de ignorar."
+      },
+      {
+        "question": "¿Cuál es un peligro del uso de vapeadores saborizados en adolescentes?",
+        "answers": [
+          {
+            "answer": "Mayor consumo de agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor riesgo de adicción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sin peligro",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los vapeadores saborizados pueden provocar una adicción a la nicotina más rápida y profunda en los jóvenes."
+      },
+      {
+        "question": "¿Cuál de los siguientes sabores se prohibió en muchos lugares para prevenir su uso en adolescentes?",
+        "answers": [
+          {
+            "answer": "Tabaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mentol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Chicle y sabores frutales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Café",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los sabores dulces y frutales son especialmente populares entre los jóvenes y se han restringido."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Adicción al vapeo",
+    "description": "<p>La adicción a la nicotina es una de las consecuencias más peligrosas del vapeo, especialmente para los adolescentes. La mayoría de los productos de vapeo contienen altos niveles de nicotina, lo que puede alterar la química cerebral y crear fuertes dependencias muy rápidamente. Esto es especialmente preocupante para los adolescentes, cuyo cerebro aún está en desarrollo. Una vez adictos, los usuarios pueden experimentar antojos intensos, irritabilidad, ansiedad y dificultad para concentrarse cuando no están vapeando.</p><p>La adicción no solo afecta la salud física. También puede provocar cambios de comportamiento, aislamiento social y estrés financiero, ya que los usuarios priorizan el vapeo sobre otras responsabilidades. Muchas personas que empiezan a vapear por diversión o para aliviar el estrés se encuentran con la necesidad de vapear regularmente solo para sentirse bien. Romper este ciclo requiere esfuerzo, apoyo y los recursos adecuados. Reconocer los signos de la adicción a tiempo es clave para detenerla antes de que se apodere de ella.</p>",
+    "questions": [
+      {
+        "question": "¿Qué sustancia adictiva se encuentra en la mayoría de los vapeadores?",
+        "answers": [
+          {
+            "answer": "Azúcar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nicotina",
+            "isCorrect": true
+          },
+          {
+            "answer": "Agua",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cafeína",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina es el principal ingrediente adictivo presente en la mayoría de los productos de vapeo."
+      },
+      {
+        "question": "¿Qué tan rápido se puede desarrollar adicción a la nicotina por vapear?",
+        "answers": [
+          {
+            "answer": "Solo después de un año",
+            "isCorrect": false
+          },
+          {
+            "answer": "Después de usarlo una vez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Varía, pero la adicción puede comenzar rápidamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "La nicotina no es adictiva",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Debido a los altos niveles de nicotina, la adicción puede desarrollarse rápidamente en algunos usuarios."
+      },
+      {
+        "question": "¿Cuál es un signo común de adicción a la nicotina?",
+        "answers": [
+          {
+            "answer": "Menos energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antojos e irritabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora de la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dolor muscular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción a la nicotina suele causar cambios de humor y fuertes antojos."
+      },
+      {
+        "question": "¿Por qué los adolescentes son más vulnerables a la adicción a la nicotina?",
+        "answers": [
+          {
+            "answer": "Tienen metabolismos más rápidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sus cerebros aún se están desarrollando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usan dispositivos más grandes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Duermen más",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los cerebros de los adolescentes son más sensibles a la nicotina y pueden desarrollar dependencia más rápidamente."
+      },
+      {
+        "question": "¿Qué dificulta dejar de vapear a los usuarios adictos?",
+        "answers": [
+          {
+            "answer": "La nicotina causa dependencia física y mental",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tiene un sabor demasiado bueno",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es socialmente aceptado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los dispositivos son caros",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción altera la química cerebral, lo que dificulta dejar de vapear tanto física como emocionalmente."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Dejar de vapear: ¿Qué se siente con la abstinencia?",
+    "description": "<p>Cuando alguien deja de vapear, especialmente después de consumir nicotina regularmente, puede experimentar un período de abstinencia. La abstinencia ocurre porque el cuerpo y el cerebro se han vuelto dependientes de la nicotina y, una vez que se elimina, el cuerpo necesita tiempo para adaptarse. Los síntomas suelen incluir cambios de humor, irritabilidad, dolores de cabeza, dificultad para dormir, aumento del apetito y antojos intensos de nicotina.</p><p>Estos síntomas pueden resultar incómodos, pero son parte normal de la recuperación del cuerpo de la adicción. La buena noticia es que son temporales y suelen alcanzar su punto máximo entre los primeros días y una semana. El apoyo de amigos, familiares o profesionales, y estrategias de afrontamiento saludables, pueden hacer que el proceso de dejar de vapear sea más fácil y exitoso.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la abstinencia de nicotina?",
+        "answers": [
+          {
+            "answer": "Una enfermedad permanente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un proceso normal al dejar de fumar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un tipo de infección",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un calambre muscular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La abstinencia es una condición temporal que ocurre al dejar de consumir nicotina."
+      },
+      {
+        "question": "¿Cuál de estos es un síntoma común de abstinencia?",
+        "answers": [
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayores antojos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disminución del apetito",
+            "isCorrect": false
+          },
+          {
+            "answer": "Energía constante",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los antojos son comunes a medida que el cerebro se adapta a la ausencia de nicotina."
+      },
+      {
+        "question": "¿Cuándo suelen alcanzar su punto máximo los síntomas de abstinencia?",
+        "answers": [
+          {
+            "answer": "Después de un mes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las primeras horas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Durante la primera semana",
+            "isCorrect": true
+          },
+          {
+            "answer": "Después de un año",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mayoría de los síntomas de abstinencia son más intensos entre los primeros días y la primera semana."
+      },
+      {
+        "question": "¿Qué estrategia ayuda a controlar la abstinencia?",
+        "answers": [
+          {
+            "answer": "Aislarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Consumir bebidas azucaradas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar apoyo y usar métodos de afrontamiento saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los síntomas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los sistemas de apoyo y los hábitos saludables son clave para superar la abstinencia."
+      },
+      {
+        "question": "¿Qué significa la abstinencia para alguien que intenta dejar de vapear?",
+        "answers": [
+          {
+            "answer": "No lo consigue",
+            "isCorrect": false
+          },
+          {
+            "answer": "Su cuerpo se está recuperando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Nunca lo dejará",
+            "isCorrect": false
+          },
+          {
+            "answer": "Necesita volver a vapear",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La abstinencia es una señal de que el cuerpo se está adaptando y está comenzando a recuperarse."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Vapeo y salud mental",
+    "description": "<p>Vapear no solo afecta el cuerpo, sino que también puede afectar la salud mental. Si bien algunas personas recurren al vapeo para aliviar el estrés o controlar la ansiedad, las investigaciones demuestran que la nicotina puede empeorar estas afecciones con el tiempo. Puede generar sensaciones de relajación a corto plazo, pero altera la química cerebral y puede provocar cambios de humor más frecuentes, irritabilidad y depresión.</p><p>Los adolescentes que vapean son más propensos a experimentar síntomas de ansiedad y a tener problemas para concentrarse o dormir. A medida que el cerebro desarrolla dependencia a la nicotina, las personas pueden sentirse más estresadas cuando no vapean, lo que crea un círculo vicioso. Comprender la conexión entre el vapeo y la salud mental es importante para tomar decisiones más saludables.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo afecta el vapeo a la salud mental a largo plazo?",
+        "answers": [
+          {
+            "answer": "Reduce la ansiedad de forma permanente",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efectos sobre la salud mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede aumentar el estrés y la depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cura el TDAH",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La nicotina altera la química cerebral y puede empeorar los trastornos del estado de ánimo."
+      },
+      {
+        "question": "¿Qué síntoma mental se asocia comúnmente al vapeo?",
+        "answers": [
+          {
+            "answer": "Euforia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cambios de humor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor sueño",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminución de las emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los vapeadores suelen reportar cambios de humor como irritabilidad y tristeza."
+      },
+      {
+        "question": "¿Por qué algunas personas empiezan a vapear?",
+        "answers": [
+          {
+            "answer": "Para controlar el estrés",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para desarrollar músculos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mejorar la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para subir de peso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas personas empiezan a vapear pensando que aliviará el estrés, aunque puede empeorarlo."
+      },
+      {
+        "question": "¿Cómo afecta la nicotina al cerebro?",
+        "answers": [
+          {
+            "answer": "Ayuda al crecimiento neuronal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la concentración para siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aclara la mente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Altera la química cerebral",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La nicotina puede cambiar la forma en que el cerebro procesa las emociones y el estrés."
+      },
+      {
+        "question": "¿Qué sucede cuando una persona con dependencia a la nicotina no vapea?",
+        "answers": [
+          {
+            "answer": "Mejora la concentración mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se siente más relajada",
+            "isCorrect": false
+          },
+          {
+            "answer": "El estrés y la ansiedad suelen aumentar",
+            "isCorrect": true
+          },
+          {
+            "answer": "No siente nada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Dejar de consumir nicotina puede provocar síntomas de abstinencia como ansiedad y estrés."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al llegar al final de este Curso de Concientización sobre el Vapeo, queremos reconocer el importante paso que has dado para comprender mejor tu salud y las decisiones que la influyen. Al aprender sobre el vapeo, te has empoderado con el conocimiento para tomar decisiones más inteligentes y seguras, tanto ahora como en el futuro.</p><p>A lo largo de este curso, has explorado qué es realmente el vapeo, qué sustancias nocivas se esconden en los productos de vapeo y cómo la nicotina puede afectar tu cuerpo y cerebro, especialmente durante los años cruciales de crecimiento y desarrollo. También has visto cómo el vapeo puede afectar tu claridad mental, salud pulmonar, relaciones y bienestar a largo plazo.</p><p>Sin embargo, comprender los riesgos es solo una parte del camino. El siguiente paso es usar lo aprendido para proteger tu salud, apoyar a otros y tomar las riendas de tu futuro. Ya sea dejar de fumar, evitar la tentación de empezar o ayudar a alguien más a mantenerse informado, cada acción cuenta.</p><p>Gracias por tu compromiso con el aprendizaje, el crecimiento y el cambio. Recuerda: tu salud es tu poder y tus decisiones importan. Sigue eligiendo sabiamente, mantente fuerte bajo presión y recuerda que una vida más saludable y sin vapeo está a tu alcance.</p>",
+    "questions": []
+  }
+]

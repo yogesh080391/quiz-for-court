@@ -1,0 +1,1404 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>Unámonos para actuar.</p><p>La violencia doméstica afecta a millones de vidas, a menudo en silencio y a puerta cerrada. Ya sea que estés aquí para aprender, reflexionar o apoyar a alguien que lo necesita, este Programa de Prevención de la Violencia Doméstica está diseñado para brindarte el conocimiento, la concientización y las herramientas necesarias para tomar decisiones seguras e informadas.</p><p>En este curso, te guiaremos a través de la dinámica del abuso, las señales de alerta temprana, el ciclo de la violencia y los recursos disponibles para obtener ayuda y sanar. Explorarás comportamientos saludables y no saludables en las relaciones, comprenderás el impacto del trauma y aprenderás maneras de apoyarte a ti mismo/a o a otras personas que enfrentan violencia doméstica.</p><p>A través de escenarios interactivos y cuestionarios, pondrás a prueba tu comprensión y fortalecerás tu capacidad para reconocer las señales de alerta, establecer límites y actuar con confianza y compasión. Esto no es solo un cuestionario: es un paso hacia la seguridad, el respeto y el cambio.</p><p>Comencemos y trabajemos juntos para construir vidas libres de miedo y llenas de esperanza.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender la violencia doméstica",
+    "description": "<p>La violencia doméstica es un patrón de comportamientos que una persona utiliza para mantener el poder y el control sobre otra en una relación íntima. Puede manifestarse de muchas maneras, incluyendo violencia física, abuso emocional, manipulación psicológica, control financiero y coerción sexual. Comprender la violencia doméstica implica reconocer estos comportamientos como parte de un sistema de abuso más amplio, no solo como incidentes aislados.</p><p>Reconocer la violencia doméstica es fundamental para la prevención e intervención. Al identificar patrones de abuso de forma temprana, las personas pueden buscar ayuda, apoyar a otros o tomar medidas para construir relaciones más seguras y saludables.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el propósito principal de la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Expresar ira",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obtener o mantener el control sobre otra persona",
+            "isCorrect": true
+          },
+          {
+            "answer": "Castigar a la pareja",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resolver problemas de pareja",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La violencia doméstica se refiere al abuso que una persona ejerce para dominar y controlar a otra."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones no es una forma de violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Agresión física",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar a las mascotas durante una discusión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Controlar el acceso al dinero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Amenazar con dañar a las mascotas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Si bien no es la forma ideal de comunicación, ignorar a las mascotas no es necesariamente abusivo a menos que se utilice como parte de un control o manipulación constante."
+      },
+      {
+        "question": "¿Cuál es un mito común sobre la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Solo ocurre en familias pobres",
+            "isCorrect": true
+          },
+          {
+            "answer": "Afecta a personas de todos los orígenes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Incluye el abuso emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "A menudo no se denuncia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La violencia doméstica puede ocurrir en cualquier grupo socioeconómico, racial o cultural."
+      },
+      {
+        "question": "¿Qué comportamiento refleja abuso emocional?",
+        "answers": [
+          {
+            "answer": "Agresión física",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gritar en momentos de tensión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Insultar o menospreciar repetidamente a la pareja",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar desacuerdos menores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso emocional incluye ataques verbales que dañan la autoestima o el bienestar mental de una persona."
+      },
+      {
+        "question": "¿En qué ayuda reconocer la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Ignorar la situación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vengarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar ayuda o crear planes de seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar responsabilidades",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer el abuso es el primer paso hacia la seguridad y el cambio."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Poder y control en las relaciones",
+    "description": "<p>El poder y el control son fundamentales en las relaciones abusivas. Los abusadores utilizan diversas tácticas —como el aislamiento, las amenazas, el control financiero, la intimidación y la manipulación emocional— para dominar a sus parejas. Estos comportamientos se representan en la reconocida Rueda del Poder y el Control, que ilustra cómo el abuso va más allá de la violencia física.</p><p>Comprender cómo funcionan el poder y el control en las dinámicas abusivas ayuda a las personas a reconocer la manipulación, romper el ciclo del abuso y construir relaciones más sanas y equitativas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo del comportamiento abusivo en las relaciones?",
+        "answers": [
+          {
+            "answer": "Mantener el poder y el control",
+            "isCorrect": true
+          },
+          {
+            "answer": "Resolución de conflictos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Igualdad en la relación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expresar amor intensamente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso consiste en ejercer dominio, no en resolver conflictos ni en expresar amor."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de abuso financiero?",
+        "answers": [
+          {
+            "answer": "Dividir las cuentas equitativamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener el dinero separado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Controlar todas las finanzas del hogar sin consultar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Crear un presupuesto conjunto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso financiero implica limitar el acceso de la pareja al dinero para mantener el control."
+      },
+      {
+        "question": "¿Cómo podría un abusador usar la intimidación?",
+        "answers": [
+          {
+            "answer": "Haciendo preguntas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablando de sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Destruyendo la propiedad o amenazando con violencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Asistiendo a terapia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intimidación se usa para infundir miedo y mantener el control."
+      },
+      {
+        "question": "¿Qué comportamiento forma parte de la Rueda del Poder y el Control?",
+        "answers": [
+          {
+            "answer": "Comunicación abierta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Toma de decisiones equitativa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyo mutuo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar a los hijos para manipular a la pareja",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Usar a los hijos es una táctica para culpar, amenazar o controlar a la pareja."
+      },
+      {
+        "question": "¿Por qué es importante comprender el poder y el control?",
+        "answers": [
+          {
+            "answer": "Para asignar culpas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para justificar problemas de pareja",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reconocer tácticas abusivas y protegerse a uno mismo o a los demás",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para mantener la relación intacta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La concientización ayuda a las personas a liberarse de patrones abusivos."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El ciclo del abuso",
+    "description": "<p>El ciclo del abuso describe un patrón recurrente presente en muchas relaciones abusivas: aumenta la tensión, se produce violencia o abuso, sigue una fase de reconciliación o luna de miel, y luego regresa la calma, hasta que el ciclo vuelve a empezar. Cada fase contribuye a mantener a la víctima atrapada, a menudo confundida por periodos de aparente afecto y promesas de cambio.</p><p>Romper el ciclo requiere reconocer sus etapas y comprender que es probable que el abuso se repita sin intervención ni apoyo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué suele ocurrir en la fase de aumento de la tensión?",
+        "answers": [
+          {
+            "answer": "Calma y paz",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comunicación abierta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento del estrés, las críticas y la tensión emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disculpas y regalos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La tensión aumenta, preparando el terreno para que se produzca el abuso."
+      },
+      {
+        "question": "¿Qué ocurre durante la fase del incidente en el ciclo del abuso?",
+        "answers": [
+          {
+            "answer": "Gestos románticos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conversación tranquila",
+            "isCorrect": false
+          },
+          {
+            "answer": "Abuso verbal, emocional o físico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sesiones de terapia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta es la fase en la que el comportamiento abusivo alcanza su punto máximo."
+      },
+      {
+        "question": "¿Qué es la fase de \"luna de miel\" en el ciclo del abuso?",
+        "answers": [
+          {
+            "answer": "El momento en que la víctima se va",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una fase pacífica con regalos y disculpas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cuando nacen los hijos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuando el abusador es arrestado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los abusadores a menudo expresan arrepentimiento y ofrecen amabilidad para evitar que la víctima se vaya."
+      },
+      {
+        "question": "¿Por qué es peligroso el ciclo del abuso?",
+        "answers": [
+          {
+            "answer": "Asegura una comunicación constante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conduce al entendimiento mutuo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Atrapa a la víctima en patrones repetidos de abuso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomenta la reconciliación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El ciclo refuerza la dependencia y dificulta la ruptura."
+      },
+      {
+        "question": "¿Cómo se puede romper el ciclo del abuso?",
+        "answers": [
+          {
+            "answer": "Ignorándolo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperando a que las cosas mejoren",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscando ayuda y creando un plan de seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Discutiendo más",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Romper el ciclo requiere apoyo, seguridad y, a menudo, intervención externa."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Señales de alerta temprana del abuso",
+    "description": "<p>El abuso suele comenzar de forma sutil y se intensifica con el tiempo. Es fundamental reconocer las señales de alerta temprana, como los celos excesivos, la vigilancia constante, el aislamiento de la pareja de sus seres queridos o la falta de respeto. Estas conductas pueden no parecer abusivas al principio, pero a menudo se convierten en patrones más graves y peligrosos.</p><p>Conocer las señales tempranas permite a las personas tomar decisiones informadas y buscar ayuda antes de que el abuso se agrave.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una señal de alerta temprana del abuso?",
+        "answers": [
+          {
+            "answer": "Hacer cumplidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Querer pasar tiempo de calidad juntos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Controlar llamadas y mensajes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Animar a practicar aficiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El control excesivo es una conducta controladora y una señal de alerta."
+      },
+      {
+        "question": "¿Cómo se suele manifestar el aislamiento de la pareja?",
+        "answers": [
+          {
+            "answer": "Irse de vacaciones juntos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Animar a pasar tiempo con amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impedir el contacto con familiares o amigos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Planear citas románticas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El aislamiento se utiliza para reducir la red de apoyo de la pareja."
+      },
+      {
+        "question": "¿Por qué es importante reconocer las señales de alerta tempranas?",
+        "answers": [
+          {
+            "answer": "Previene conflictos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalece la comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite la intervención temprana y la seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a prolongar la relación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Actuar con prontitud puede evitar que el abuso se agrave."
+      },
+      {
+        "question": "¿Qué conducta puede parecer cariñosa pero podría ser controladora?",
+        "answers": [
+          {
+            "answer": "Regalar flores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llamadas constantes con la excusa de \"preocupación\"",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayudar con las tareas domésticas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Halagarse por la apariencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las llamadas excesivas pueden ser un método de control."
+      },
+      {
+        "question": "¿Cómo puede alguien reaccionar ante las primeras señales de abuso?",
+        "answers": [
+          {
+            "answer": "Guardárselo para sí mismo/a",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar que las cosas mejoren por sí solas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar consejo, establecer límites o hablar con un profesional",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar sus sentimientos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intervención temprana ayuda a prevenir daños futuros."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Impacto de la violencia doméstica en las víctimas",
+    "description": "<p>La violencia doméstica deja cicatrices permanentes a nivel físico, emocional y psicológico. Las víctimas pueden sufrir ansiedad, depresión, trastorno de estrés postraumático (TEPT), problemas de salud crónicos y pérdida de autoestima. El abuso también puede afectar el desempeño laboral, la crianza de los hijos y las relaciones sociales.</p><p>Comprender los profundos y amplios efectos del abuso es fundamental para apoyar a las personas sobrevivientes y romper el ciclo de la violencia.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de los siguientes es un efecto emocional común de la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Mayor confianza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad o depresión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Estado de ánimo eufórico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alto rendimiento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las víctimas a menudo experimentan problemas de salud mental debido al trauma."
+      },
+      {
+        "question": "¿Cómo puede la violencia doméstica afectar la salud física?",
+        "answers": [
+          {
+            "answer": "Mayor resistencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lesiones frecuentes y dolor crónico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sistema inmunitario fortalecido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor energía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El maltrato físico puede causar problemas de salud tanto inmediatos como a largo plazo."
+      },
+      {
+        "question": "¿Cuál es un efecto psicológico común del maltrato prolongado?",
+        "answers": [
+          {
+            "answer": "Mejor memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trastorno de estrés postraumático (TEPT) o respuestas traumáticas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor autoestima",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las víctimas pueden desarrollar trastornos relacionados con el trauma tras un maltrato prolongado."
+      },
+      {
+        "question": "¿Cómo puede la violencia doméstica afectar la capacidad de una víctima para trabajar?",
+        "answers": [
+          {
+            "answer": "Mejor rendimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dificultad para concentrarse o ausencias frecuentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayores ingresos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El trauma puede alterar el funcionamiento diario, incluido el desempeño laboral."
+      },
+      {
+        "question": "¿Por qué es importante comprender el impacto de la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Culpar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Criticar a las víctimas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecer apoyo y recursos adecuados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar la situación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comprensión ayuda a crear sistemas de apoyo compasivos e informados."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Responsabilidad",
+    "description": "<p>Asumir la responsabilidad es fundamental para romper el ciclo de la violencia doméstica. Significa reconocer las acciones dañinas del pasado, aceptar su impacto y comprometerse con el cambio. La responsabilidad no se trata de vergüenza, sino de reconocer el propio comportamiento, reparar el daño cuando sea posible y aprender nuevas maneras de responder al conflicto y al estrés.</p><p>El verdadero crecimiento comienza con la voluntad de ser honesto con uno mismo, escuchar a los demás y dar pasos constructivos hacia adelante.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa asumir la responsabilidad por un comportamiento abusivo?",
+        "answers": [
+          {
+            "answer": "Culpar a la víctima por provocarlo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Minimizar la conducta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Admitir la conducta y tomar medidas para cambiarla",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar hablar del tema",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La responsabilidad implica ser honesto sobre las acciones y trabajar activamente para lograr un cambio positivo."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones refleja una conducta responsable?",
+        "answers": [
+          {
+            "answer": "Ignorar las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Justificar las acciones dañinas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar a que la víctima perdone",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar ayuda y comprometerse con el cambio",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La responsabilidad implica tomar la iniciativa para corregir patrones dañinos, independientemente de las reacciones de los demás."
+      },
+      {
+        "question": "¿Por qué es importante la responsabilidad en la prevención de la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Provoca más discusiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a perpetuar el ciclo de abuso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promueve la sanación y el crecimiento personal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Oculta errores del pasado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La responsabilidad es un paso fundamental para detener conductas dañinas y construir relaciones más sanas."
+      },
+      {
+        "question": "¿Cuál es una respuesta poco saludable ante una confrontación por conducta abusiva?",
+        "answers": [
+          {
+            "answer": "Negar o culpar a otros",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reflexionar sobre las propias acciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuchar con calma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar apoyo para mejorar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La actitud defensiva o el intento de culpar a otros obstaculizan el crecimiento personal y la responsabilidad."
+      },
+      {
+        "question": "¿Qué afirmación refleja mejor una mentalidad responsable?",
+        "answers": [
+          {
+            "answer": "\"No fue para tanto.\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"Es tu culpa que me enojara.\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"Asumo toda la responsabilidad y me comprometo a cambiar.\"",
+            "isCorrect": true
+          },
+          {
+            "answer": "\"Me obligaste a hacerlo.\"",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La verdadera responsabilidad implica reconocer las propias acciones y esforzarse por mejorar."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comportamientos en relaciones sanas vs. relaciones tóxicas",
+    "description": "<p>Las relaciones sanas se basan en el respeto mutuo, la confianza, la comunicación y la igualdad. En cambio, las relaciones tóxicas suelen implicar manipulación, control, falta de respeto y daño emocional o físico. Aprender a distinguir entre ambas es fundamental para construir relaciones seguras y de apoyo.</p><p>Reconocer las señales de alerta y las cualidades positivas ayuda a las personas a tomar decisiones informadas sobre con quiénes comparten su vida.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de las siguientes opciones es una señal de una relación sana?",
+        "answers": [
+          {
+            "answer": "Crítica constante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comunicación abierta y respetuosa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Celos y posesividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar los límites",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comunicación honesta y respetuosa genera confianza y fortalece la relación."
+      },
+      {
+        "question": "¿Cuál es una señal de alerta en una relación tóxica?",
+        "answers": [
+          {
+            "answer": "Apoyo a las metas personales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomento de la independencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislamiento de amigos y familiares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compromiso mutuo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El aislamiento es una táctica de control que se utiliza para limitar la red de apoyo de una persona."
+      },
+      {
+        "question": "¿Qué comportamiento demuestra igualdad en una relación?",
+        "answers": [
+          {
+            "answer": "Que una persona siempre decida los planes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que ambos miembros de la pareja participen en las decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Esperar que uno de los miembros de la pareja haga todo el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retener el afecto como castigo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La igualdad implica que ambos miembros de la pareja comparten el poder y la responsabilidad."
+      },
+      {
+        "question": "¿Qué es el abuso emocional en una relación?",
+        "answers": [
+          {
+            "answer": "Reírse juntos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Manejar los desacuerdos con respeto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Insultos y menosprecios",
+            "isCorrect": true
+          },
+          {
+            "answer": "Establecer límites saludables",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso emocional daña la autoestima y es una forma de daño psicológico."
+      },
+      {
+        "question": "¿Por qué es importante reconocer las conductas dañinas a tiempo?",
+        "answers": [
+          {
+            "answer": "Para mantener el poder",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar conflictos innecesarios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir que la violencia se agrave y buscar ayuda",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para poner a prueba la lealtad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El reconocimiento temprano puede ayudar a detener el abuso antes de que empeore."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Efectos de la violencia doméstica en los niños",
+    "description": "<p>Los niños que presencian o experimentan violencia doméstica a menudo sufren efectos emocionales, conductuales y del desarrollo duraderos. Pueden tener problemas de ansiedad, agresividad, desconfianza, dificultades académicas o síntomas relacionados con el trauma. El entorno familiar desempeña un papel fundamental en la formación del sentido de seguridad y la autoestima del niño.</p><p>Proteger a los niños significa romper el ciclo del abuso y brindarles un entorno protector, estable y libre de violencia.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un efecto común de la violencia doméstica en los niños?",
+        "answers": [
+          {
+            "answer": "Mejora del rendimiento escolar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor sensación de seguridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vínculos familiares más fuertes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ansiedad o retraimiento emocional",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La exposición a la violencia suele causar miedo, confusión y angustia emocional."
+      },
+      {
+        "question": "¿Cómo puede la violencia doméstica afectar el comportamiento de un niño?",
+        "answers": [
+          {
+            "answer": "Mayor cooperación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollo de habilidades de afrontamiento saludables",
+            "isCorrect": false
+          },
+          {
+            "answer": "Agresividad o dificultad para confiar en los demás",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor confianza social",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los niños pueden imitar comportamientos violentos o tener dificultades en sus relaciones."
+      },
+      {
+        "question": "¿Por qué se considera a los niños víctimas secundarias de la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "No están directamente involucrados",
+            "isCorrect": false
+          },
+          {
+            "answer": "No se ven afectados por el conflicto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Experimentan un trauma incluso sin sufrir daño físico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Generalmente apoyan al padre o madre abusivo/a",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Presenciar violencia puede tener graves consecuencias emocionales y para el desarrollo."
+      },
+      {
+        "question": "¿Qué papel desempeña un entorno seguro en el desarrollo infantil?",
+        "answers": [
+          {
+            "answer": "Fomenta la estabilidad emocional y la resiliencia.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Contribuye al trauma.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la necesidad de escolarización.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la dependencia de los padres.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La seguridad es esencial para un desarrollo mental, emocional y físico saludable."
+      },
+      {
+        "question": "¿Cómo se puede romper el ciclo de abuso infantil?",
+        "answers": [
+          {
+            "answer": "Ignorando el problema.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperando a que lo superen con el tiempo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofreciéndoles apoyo psicológico y un hogar libre de violencia.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Minimizando sus sentimientos.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intervención temprana y los entornos de apoyo ayudan a los niños a sanar y a construir un futuro más saludable."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Roles de género y normas culturales",
+    "description": "<p>Las creencias culturales y los roles de género tradicionales suelen influir en cómo las personas perciben las relaciones y la dinámica de poder. En algunos casos, las expectativas de género rígidas pueden contribuir a justificar o minimizar las conductas abusivas. Por ejemplo, la creencia de que los hombres deben ser dominantes o las mujeres sumisas puede perpetuar la desigualdad y la violencia.</p><p>Reconocer cómo las normas culturales moldean las actitudes hacia la violencia doméstica es un paso crucial para desafiar las creencias dañinas y promover relaciones de pareja respetuosas e igualitarias.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo pueden los roles de género tradicionales contribuir a la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Al fomentar la igualdad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Al promover el respeto mutuo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Al justificar el control o la dominación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Al desalentar la comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los roles de género rígidos pueden perpetuar desequilibrios de poder perjudiciales en las relaciones."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una creencia dañina que suele estar vinculada a las normas culturales?",
+        "answers": [
+          {
+            "answer": "Toma de decisiones mutua",
+            "isCorrect": false
+          },
+          {
+            "answer": "La violencia es un asunto privado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Respeto por las decisiones individuales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expresión emocional abierta",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Considerar el abuso como un asunto privado puede impedir que las víctimas busquen ayuda."
+      },
+      {
+        "question": "¿Por qué es importante examinar las normas culturales en la prevención del abuso?",
+        "answers": [
+          {
+            "answer": "Para evitar consecuencias legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mantener la tradición",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para cuestionar las creencias que normalizan el abuso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para mantener las relaciones iguales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cambiar las normas dañinas ayuda a construir relaciones más seguras y respetuosas."
+      },
+      {
+        "question": "¿Qué creencia apoya una relación sana?",
+        "answers": [
+          {
+            "answer": "Los hombres deben controlar las finanzas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las mujeres deben ser sumisas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ambos miembros de la pareja merecen el mismo respeto",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un miembro de la pareja debe llevar la iniciativa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La igualdad es un pilar fundamental de una relación sana y libre de violencia."
+      },
+      {
+        "question": "¿Cuál es un paso positivo para cambiar las normas culturales dañinas?",
+        "answers": [
+          {
+            "answer": "Promover la concientización y la educación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardar silencio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar el problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a la víctima",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La concientización ayuda a cambiar las perspectivas sociales y a prevenir el abuso."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Abuso de sustancias y violencia doméstica",
+    "description": "<p>El abuso de sustancias no causa violencia doméstica, pero puede intensificar las conductas abusivas existentes. Las drogas o el alcohol pueden disminuir las inhibiciones, afectar el juicio y agravar los conflictos. Si bien el abuso de sustancias es un factor, nunca debe usarse como excusa para la violencia.</p><p>Abordar la adicción y la conducta abusiva de manera conjunta es importante para romper el ciclo de daño y generar un cambio duradero en las relaciones.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo puede el abuso de sustancias afectar la conducta abusiva?",
+        "answers": [
+          {
+            "answer": "Calma a las personas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce el riesgo de violencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede aumentar la agresividad y la impulsividad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de sustancias puede empeorar las tendencias violentas al disminuir el autocontrol."
+      },
+      {
+        "question": "¿Es el abuso de sustancias la causa principal de la violencia doméstica?",
+        "answers": [
+          {
+            "answer": "Sí",
+            "isCorrect": false
+          },
+          {
+            "answer": "No",
+            "isCorrect": true
+          },
+          {
+            "answer": "Siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "A veces",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso surge del deseo de control, aunque las sustancias pueden intensificarlo."
+      },
+      {
+        "question": "¿Por qué es importante tratar tanto el abuso como la adicción?",
+        "answers": [
+          {
+            "answer": "Para evitar conflictos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mejorar la salud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir la violencia futura",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para castigar al agresor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Abordar ambos problemas ayuda a reducir el riesgo de reincidencia."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una creencia poco saludable?",
+        "answers": [
+          {
+            "answer": "El abuso de sustancias justifica la conducta abusiva",
+            "isCorrect": true
+          },
+          {
+            "answer": "El abuso nunca se justifica",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hay ayuda disponible para la recuperación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las personas pueden cambiar con apoyo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las sustancias no justifican las acciones dañinas; la responsabilidad sigue siendo necesaria."
+      },
+      {
+        "question": "¿Cuál es una respuesta útil ante la violencia relacionada con las sustancias?",
+        "answers": [
+          {
+            "answer": "Ignorarla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la recuperación y la responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a la víctima",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esperar a que pase",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El apoyo tanto para la sobriedad como para el cambio de comportamiento promueve la sanación a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Manejo de la ira y las emociones",
+    "description": "<p>La ira es una emoción natural, pero la forma en que se expresa es importante. La ira descontrolada puede conducir al abuso verbal o físico, mientras que un manejo saludable de la ira implica reconocer los desencadenantes, calmarse antes de reaccionar y comunicar los sentimientos de manera no violenta.</p><p>Aprender a manejar las emociones ayuda a reducir los conflictos, mejorar las relaciones y romper los ciclos de comportamiento abusivo. Es una habilidad que requiere práctica, pero es esencial para el crecimiento personal y para tener interacciones más seguras.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de las siguientes opciones es una forma saludable de manejar la ira?",
+        "answers": [
+          {
+            "answer": "Gritar fuerte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Golpear algo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar profundamente y hacer pausas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hacer pausas ayuda a calmar la mente y a tomar decisiones reflexivas."
+      },
+      {
+        "question": "¿Qué puede desencadenar la ira descontrolada?",
+        "answers": [
+          {
+            "answer": "Mala comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hambre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estrés o frustración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Todas las anteriores",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Muchos factores de estrés diarios pueden acumularse y provocar estallidos emocionales."
+      },
+      {
+        "question": "¿Por qué es importante gestionar las emociones en las relaciones?",
+        "answers": [
+          {
+            "answer": "Previene enfermedades físicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a ganar discusiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta el respeto y la confianza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te hace más poderoso/a",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El control emocional crea interacciones más sanas y respetuosas."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de mala regulación emocional?",
+        "answers": [
+          {
+            "answer": "Escribir sobre los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Violencia física tras la frustración",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hablar con un terapeuta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dar un paseo para calmarse",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La violencia nunca es una respuesta emocional aceptable."
+      },
+      {
+        "question": "¿Cuál es una estrategia útil para gestionar las emociones intensas?",
+        "answers": [
+          {
+            "answer": "Reprimir las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar la situación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar técnicas de relajación y reflexión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Intensificar el conflicto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las herramientas emocionales como la respiración profunda o la reflexión reducen el daño."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Habilidades para la resolución de conflictos",
+    "description": "<p>El conflicto es una parte natural de toda relación, pero la forma en que se maneja determina la salud de esa relación. La resolución eficaz de conflictos incluye la escucha activa, la comunicación respetuosa, la empatía y el compromiso. No se trata de ganar, sino de comprender y resolver los problemas sin causar daño.</p><p>Aprender estas habilidades ayuda a prevenir que los malentendidos se conviertan en abuso y construye relaciones más fuertes y respetuosas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un componente clave para una resolución de conflictos saludable?",
+        "answers": [
+          {
+            "answer": "Interrumpir",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuchar con empatía",
+            "isCorrect": true
+          },
+          {
+            "answer": "Gritar para imponer un punto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardar rencor",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La escucha empática promueve la comprensión y la resolución."
+      },
+      {
+        "question": "¿Cuál es el objetivo de la resolución de conflictos?",
+        "answers": [
+          {
+            "answer": "Controlar a la otra persona",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ganar siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "Encontrar una solución respetuosa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar la responsabilidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La resolución de conflictos busca el entendimiento mutuo y la paz."
+      },
+      {
+        "question": "¿Cuál de estas opciones es una manera poco saludable de manejar un conflicto?",
+        "answers": [
+          {
+            "answer": "Compromiso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar e insultar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Tomarse un tiempo para calmarse",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El abuso verbal intensifica el conflicto y daña las relaciones."
+      },
+      {
+        "question": "¿Qué habilidad ayuda a reducir la intensidad de un conflicto?",
+        "answers": [
+          {
+            "answer": "Crítica",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sarcasmo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escucha activa",
+            "isCorrect": true
+          },
+          {
+            "answer": "Acusaciones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Escuchar atentamente ayuda a aliviar la tensión y resolver problemas."
+      },
+      {
+        "question": "¿Qué es un ejemplo de respeto mutuo durante un conflicto?",
+        "answers": [
+          {
+            "answer": "Una persona controla la conversación.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ambos comparten sus opiniones con respeto.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un miembro de la pareja exige que se le dé la razón.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se utilizan amenazas para terminar la discusión.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comunicación respetuosa crea un espacio para la resolución de conflictos y el crecimiento personal."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este Programa de Prevención de la Violencia Doméstica, esperamos que haya adquirido no solo conocimientos fundamentales, sino también una renovada autoconciencia, responsabilidad y la posibilidad de un futuro más saludable. Reconocer el impacto de las conductas dañinas y elegir cambiar nunca es fácil, pero es una de las decisiones más importantes y responsables que una persona puede tomar.</p><p>A lo largo de este programa, ha explorado las raíces de la violencia doméstica, la dinámica del poder y el control, la importancia de la comunicación respetuosa y los efectos duraderos del abuso en las personas y las familias. Estas lecciones no son solo educativas, sino herramientas para la transformación.</p><p>Gracias por su participación, su compromiso y la seriedad con la que ha asumido este proceso. El trabajo que ha realizado aquí puede tener un efecto multiplicador, transformando su vida y posiblemente la de quienes le rodean. Manténgase comprometido con el aprendizaje, la sanación y con convertirse en una persona que construye relaciones basadas en la confianza, la igualdad y el cuidado.</p>",
+    "questions": []
+  }
+]

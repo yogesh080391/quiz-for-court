@@ -1,0 +1,592 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Adéntrate en un futuro más seguro y responsable!</p><p>Las armas de fuego conllevan una gran responsabilidad, y comprender cómo manejarlas, almacenarlas y usarlas de forma segura es fundamental para protegerte a ti mismo y a los demás. Este curso de seguridad con armas de fuego está diseñado para que adquieras conocimientos, conciencia y confianza en lo que respecta a la tenencia y el uso responsable de armas de fuego.</p><p>A lo largo de este curso, explorarás principios clave de seguridad, aprenderás a identificar y prevenir posibles riesgos y comprenderás las leyes y las mejores prácticas relacionadas con el uso de armas de fuego. Te guiaremos a través de escenarios reales, consejos prácticos de seguridad y recomendaciones esenciales para garantizar que siempre estés preparado.</p><p>Al participar activamente en cada sección y completar los cuestionarios, fortalecerás tus habilidades de seguridad y desarrollarás una mentalidad centrada en la responsabilidad y la conciencia. Comencemos, porque cuando se trata de armas de fuego, la seguridad siempre es la prioridad número uno.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Reglas básicas de seguridad con armas de fuego",
+    "description": "<p>Comprender y seguir las reglas básicas de seguridad con armas de fuego es esencial para prevenir accidentes y lesiones. Estos principios fundamentales constituyen la base para un manejo responsable de las armas. Las reglas principales incluyen tratar toda arma de fuego como si estuviera cargada, mantener el dedo fuera del gatillo hasta estar listo para disparar, nunca apuntar el arma a nada que no se pretenda destruir y estar seguro del objetivo y de lo que hay detrás.</p><p>Estas reglas, sencillas pero cruciales, se aplican en todo momento, ya sea en un campo de tiro, de caza o limpiando el arma en casa. Muchos accidentes ocurren porque las personas se confían demasiado o son descuidadas con las armas de fuego. Aplicar consistentemente estos principios de seguridad reduce el riesgo de disparos accidentales y garantiza un entorno seguro para todos los involucrados.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la primera regla de seguridad con armas de fuego?",
+        "answers": [
+          {
+            "answer": "Mantén el dedo en el gatillo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trata siempre el arma como si estuviera cargada.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Usa tu arma solo al aire libre.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Limpia tu arma después de cada uso.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Suponer que un arma está siempre cargada previene comportamientos descuidados y aumenta la seguridad."
+      },
+      {
+        "question": "¿Por qué debes mantener el dedo fuera del gatillo hasta que estés listo para disparar?",
+        "answers": [
+          {
+            "answer": "Para evitar que el arma se atasque.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para demostrar la técnica correcta.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir disparos accidentales.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para enfriar el gatillo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantener el dedo fuera del gatillo hasta que estés listo ayuda a evitar disparos involuntarios."
+      },
+      {
+        "question": "¿Cuándo debes apuntar un arma a algo?",
+        "answers": [
+          {
+            "answer": "Cuando no esté seguro de si está cargada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo cuando tenga la intención de destruirla o dispararla",
+            "isCorrect": true
+          },
+          {
+            "answer": "Al hacer una demostración a un amigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Durante el almacenamiento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Apuntar un arma de fuego únicamente a los objetivos previstos evita accidentes peligrosos."
+      },
+      {
+        "question": "¿Por qué es importante estar seguro del objetivo y de lo que hay detrás?",
+        "answers": [
+          {
+            "answer": "Para evitar perder munición",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para impresionar a los demás con la precisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar dañar a objetivos no deseados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para mejorar la puntería",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender el entorno ayuda a evitar disparar a algo o a alguien accidentalmente."
+      },
+      {
+        "question": "¿Cuál es una causa común de accidentes con armas de fuego?",
+        "answers": [
+          {
+            "answer": "Exceso de confianza y descuido",
+            "isCorrect": true
+          },
+          {
+            "answer": "Falta de limpieza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Munición defectuosa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mala visión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Relajarse demasiado con las armas de fuego suele provocar infracciones de seguridad y accidentes."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Almacenamiento y transporte seguros de armas de fuego",
+    "description": "<p>El almacenamiento y transporte adecuados son fundamentales para la tenencia responsable de armas de fuego. Almacenar las armas de fuego de forma segura significa mantenerlas descargadas, guardadas bajo llave en un armario o caja fuerte segura, y fuera del alcance de los niños o usuarios no autorizados. La munición debe almacenarse por separado. Estas precauciones protegen contra disparos accidentales, robos o uso indebido.</p><p>Al transportar armas de fuego, deben estar descargadas y colocadas en un estuche cerrado con llave. También es importante cumplir con las leyes locales y estatales relativas al transporte de armas de fuego. Por ejemplo, en muchos lugares, es ilegal llevar un arma de fuego cargada en un vehículo. Asegurarse de que su arma de fuego esté segura durante el transporte previene tanto problemas legales como riesgos para la seguridad.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo se deben almacenar las armas de fuego en casa?",
+        "answers": [
+          {
+            "answer": "Cargada y en un estante alto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Descargada y guardada bajo llave en un lugar seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Junto a la munición",
+            "isCorrect": false
+          },
+          {
+            "answer": "Debajo del colchón para un acceso rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un almacenamiento seguro previene accidentes y el acceso no autorizado."
+      },
+      {
+        "question": "¿Dónde se debe guardar la munición?",
+        "answers": [
+          {
+            "answer": "En el mismo estuche que el arma de fuego",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dentro del arma de fuego para tenerla a mano",
+            "isCorrect": false
+          },
+          {
+            "answer": "En un contenedor aparte con llave",
+            "isCorrect": true
+          },
+          {
+            "answer": "En un estante cerca del arma de fuego",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Guardar la munición por separado aumenta la seguridad."
+      },
+      {
+        "question": "¿Cuál es un paso esencial al transportar un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Mantenerla cargada para emergencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Llevarla en una funda visible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Transportarla descargada y en un estuche cerrado con llave",
+            "isCorrect": true
+          },
+          {
+            "answer": "Guardarla en la guantera",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esto garantiza la seguridad y el cumplimiento de la ley."
+      },
+      {
+        "question": "¿Por qué es importante el transporte seguro?",
+        "answers": [
+          {
+            "answer": "Para evitar rayar el arma de fuego",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mostrar la debida cortesía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ahorrar espacio en los vehículos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir accidentes y cumplir con las leyes",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Cumplir con las leyes de transporte y las prácticas de seguridad evita peligros legales y físicos."
+      },
+      {
+        "question": "¿Cuál es un riesgo de almacenamiento inadecuado?",
+        "answers": [
+          {
+            "answer": "Primas de seguro más altas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Oxidación del arma de fuego",
+            "isCorrect": false
+          },
+          {
+            "answer": "Uso accidental o robo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Munición caducada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un almacenamiento inadecuado puede provocar acceso no autorizado y un uso indebido peligroso."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tipos de armas de fuego y sus funciones",
+    "description": "<p>Las armas de fuego se presentan en diversos tipos, cada uno con su propio propósito, diseño y procedimientos de manejo. Las categorías más comunes incluyen pistolas, rifles y escopetas. Las pistolas suelen ser pequeñas y están diseñadas para usarse con una sola mano, mientras que los rifles y las escopetas son armas largas que requieren ambas manos y se utilizan a menudo para la caza o el tiro deportivo.</p><p>Es fundamental comprender cómo funciona cada arma de fuego. Las armas semiautomáticas se recargan automáticamente después de cada disparo, pero requieren apretar el gatillo para cada cartucho. Los revólveres tienen un cilindro giratorio y generalmente contienen menos cartuchos. Los rifles de cerrojo y de palanca requieren recarga manual entre disparos. Saber cómo cargar, descargar y mantener estas armas de fuego de forma segura mejora su control y confianza.</p>",
+    "questions": [
+      {
+        "question": "¿Qué distingue a una pistola de otras armas de fuego?",
+        "answers": [
+          {
+            "answer": "Tiene un cañón más largo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Está diseñada para usarse con ambas manos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es compacta y se usa con una mano",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo dispara balas de goma",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las pistolas son pequeñas y se pueden manejar con una mano, a diferencia de los rifles o las escopetas."
+      },
+      {
+        "question": "¿Qué hace un arma semiautomática después de disparar un cartucho?",
+        "answers": [
+          {
+            "answer": "Dispara automáticamente hasta agotar el cargador",
+            "isCorrect": false
+          },
+          {
+            "answer": "Recarga automáticamente el siguiente cartucho",
+            "isCorrect": true
+          },
+          {
+            "answer": "Requiere recarga después de cada disparo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dispara solo un cartucho en total",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las armas semiautomáticas recargan el siguiente cartucho, pero aún así es necesario apretar el gatillo para cada disparo."
+      },
+      {
+        "question": "¿Qué tipo de arma de fuego utiliza un cilindro giratorio para alojar los cartuchos?",
+        "answers": [
+          {
+            "answer": "Fusil semiautomático",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escopeta de corredera",
+            "isCorrect": false
+          },
+          {
+            "answer": "Revólver",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fusil de palanca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los revólveres almacenan la munición en un cilindro giratorio, generalmente con capacidad para 5 o 6 cartuchos."
+      },
+      {
+        "question": "¿Qué tipo de mecanismo requiere accionamiento manual entre disparos?",
+        "answers": [
+          {
+            "answer": "Semiautomático",
+            "isCorrect": false
+          },
+          {
+            "answer": "Accionado por gas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Automático",
+            "isCorrect": false
+          },
+          {
+            "answer": "De cerrojo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las armas de cerrojo deben accionarse manualmente después de cada disparo."
+      },
+      {
+        "question": "¿Por qué es importante comprender el funcionamiento de tu arma de fuego?",
+        "answers": [
+          {
+            "answer": "Para evitar limpiarla innecesariamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para que luzca impresionante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para garantizar un uso seguro y eficaz",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para reducir el peso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer el funcionamiento de tu arma de fuego mejora tanto la seguridad como la precisión."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Responsabilidades Legales y Posesión de Armas de Fuego",
+    "description": "<p>La posesión de un arma de fuego conlleva importantes responsabilidades legales. Estas incluyen el cumplimiento de las leyes locales, estatales y federales relativas a la compra, portación, almacenamiento y uso de armas de fuego. Las leyes varían ampliamente según la jurisdicción, pero los requisitos comunes incluyen la verificación de antecedentes, permisos o licencias de armas de fuego y restricciones para portar armas ocultas.</p><p>También es responsabilidad del propietario del arma de fuego impedir el acceso de menores o personas no autorizadas, denunciar el robo de armas de fuego y conocer dónde está legalmente permitido portar o disparar un arma. El desconocimiento de la ley no exime de responsabilidad. Los propietarios responsables de armas de fuego se informan continuamente y se aseguran de actuar siempre dentro del marco legal.</p>",
+    "questions": [
+      {
+        "question": "¿Qué trámites suele realizar un comprador de armas de fuego antes de la compra?",
+        "answers": [
+          {
+            "answer": "Registro en línea",
+            "isCorrect": false
+          },
+          {
+            "answer": "Verificación de antecedentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Entrevista con un agente de policía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Examen de seguridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mayoría de las jurisdicciones exigen una verificación de antecedentes para detectar factores que puedan descalificar a un comprador."
+      },
+      {
+        "question": "¿Por qué es importante conocer las leyes locales sobre armas de fuego?",
+        "answers": [
+          {
+            "answer": "Para evitar limpiar el arma con demasiada frecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para mejorar la velocidad de disparo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir infracciones legales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para reducir el retroceso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer y cumplir las leyes ayuda a evitar cargos penales y multas."
+      },
+      {
+        "question": "¿Quién es responsable de prevenir el acceso no autorizado a las armas de fuego?",
+        "answers": [
+          {
+            "answer": "La policía",
+            "isCorrect": false
+          },
+          {
+            "answer": "La armería",
+            "isCorrect": false
+          },
+          {
+            "answer": "El gobierno",
+            "isCorrect": false
+          },
+          {
+            "answer": "El propietario del arma",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los propietarios son legalmente responsables de la seguridad de sus armas de fuego."
+      },
+      {
+        "question": "¿Qué debe hacer si le roban su arma de fuego?",
+        "answers": [
+          {
+            "answer": "Ocultar el hecho a las autoridades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Publicarlo en redes sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Denunciarlo a la policía local",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reemplazarla sin denunciarlo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Denunciar el robo ayuda a las autoridades a rastrear y posiblemente recuperar el arma robada."
+      },
+      {
+        "question": "¿Dónde suele ser ilegal portar un arma de fuego?",
+        "answers": [
+          {
+            "answer": "Campo de tiro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Edificios federales y escuelas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Terrenos de caza públicos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Propiedad privada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Portar armas de fuego en ciertos espacios públicos suele estar prohibido por ley."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Situaciones de emergencia y fallos de encendido de armas de fuego",
+    "description": "<p>Saber cómo reaccionar ante una emergencia con un arma de fuego puede prevenir lesiones graves o la muerte. Los fallos de encendido, los retardos de encendido y los cartuchos defectuosos son tipos de averías que requieren una acción inmediata y cuidadosa. Un fallo de encendido se produce cuando se aprieta el gatillo pero la bala no se dispara. Un retardo de encendido es una descarga retardada, y un cartucho defectuoso es una bala que se queda atascada en el cañón.</p><p>En todos los casos, el arma de fuego debe apuntarse en una dirección segura, y se debe esperar al menos 30 segundos antes de accionar el mecanismo, especialmente en caso de retardo de encendido. Intentar disparar de nuevo sin comprobar el cañón podría provocar lesiones graves. Comprender los protocolos de emergencia y mantener la calma bajo presión es fundamental para el uso seguro de armas de fuego.</p>",
+    "questions": [
+      {
+        "question": "¿Qué debe hacer primero si un arma de fuego falla?",
+        "answers": [
+          {
+            "answer": "Mirar inmediatamente dentro del cañón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apuntar hacia arriba e intentar de nuevo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener apuntando en una dirección segura y esperar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desecharlo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esto garantiza la seguridad en caso de un retardo de disparo (retardo de ignición)."
+      },
+      {
+        "question": "¿Qué es un retardo de ignición?",
+        "answers": [
+          {
+            "answer": "Un arma que dispara demasiadas balas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una bala que explota en el cargador",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un estallido fuerte sin bala",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un retardo entre apretar el gatillo y disparar",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los retardos de ignición requieren mayor precaución debido a su reacción retardada."
+      },
+      {
+        "question": "¿Qué es un cartucho defectuoso?",
+        "answers": [
+          {
+            "answer": "Un tipo de munición utilizada por la policía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un arma silenciosa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una bala atascada en el cañón",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un cartucho de disparo rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Disparar de nuevo después de un cartucho defectuoso puede provocar la explosión del arma."
+      },
+      {
+        "question": "¿Cuánto tiempo se debe esperar antes de abrir el mecanismo tras sospechar un retardo de encendido?",
+        "answers": [
+          {
+            "answer": "5 segundos",
+            "isCorrect": false
+          },
+          {
+            "answer": "30 segundos",
+            "isCorrect": true
+          },
+          {
+            "answer": "1 segundo",
+            "isCorrect": false
+          },
+          {
+            "answer": "No es necesario esperar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esto da tiempo para asegurar que no se produzca un disparo retardado."
+      },
+      {
+        "question": "¿Por qué es peligroso disparar de nuevo después de un cartucho defectuoso?",
+        "answers": [
+          {
+            "answer": "Puede dañar el gatillo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la precisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podría provocar la explosión del cañón",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ahorra tiempo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un cañón bloqueado por un cartucho defectuoso puede causar lesiones graves si se dispara de nuevo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este Curso de Seguridad con Armas de Fuego, le felicitamos por su compromiso para convertirse en un propietario de armas responsable e informado. La seguridad no se trata solo de manejar un arma correctamente, sino de una mentalidad que valora la responsabilidad, la concientización y el bienestar de quienes le rodean.</p><p>A lo largo de este curso, ha explorado los pilares fundamentales de la seguridad con armas de fuego: comprender y seguir las normas básicas de seguridad, el almacenamiento y transporte seguros, la identificación de los tipos y funciones de las armas, el conocimiento de sus responsabilidades legales y la reacción prudente en situaciones de emergencia. Estas no son solo lecciones, sino prácticas que salvan vidas y que refuerzan el respeto por las armas de fuego y por la vida misma.</p><p>Al interiorizar estos principios y aplicarlos de forma constante, está dando un paso importante para prevenir accidentes, promover el cumplimiento de la ley y fomentar una cultura de seguridad en su comunidad.</p><p>Gracias por dedicar su tiempo y atención a este importante proceso. Su conocimiento, vigilancia y compromiso marcan la diferencia. Manténgase seguro, manténgase informado y maneje siempre todas las armas de fuego con cuidado, respeto y responsabilidad.</p>",
+    "questions": []
+  }
+]

@@ -1,0 +1,1404 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Da el primer paso hacia una conducción más segura!</p><p>Cada decisión que tomamos al volante tiene consecuencias, no solo para nosotros, sino para todos los demás usuarios de la vía. Este curso para infractores primerizos por conducir bajo los efectos del alcohol o las drogas está diseñado para ayudarte a comprender las graves consecuencias de conducir en estado de ebriedad y brindarte el conocimiento y las herramientas necesarias para tomar decisiones más seguras y responsables.</p><p>A lo largo de este curso, explorarás el impacto físico, legal y emocional de conducir bajo los efectos del alcohol o las drogas. Aprenderás cómo el alcohol y las drogas afectan tu cuerpo y tu capacidad de decisión, comprenderás las leyes y sanciones relacionadas con los delitos de conducción bajo los efectos del alcohol o las drogas y reflexionarás sobre la responsabilidad personal que conlleva conducir.</p><p>Este cuestionario es tu oportunidad para reforzar lo aprendido, evaluar tu comprensión y comenzar a crear mejores hábitos para el futuro. Al participar con honestidad y compromiso, das un paso importante hacia la responsabilidad personal y un cambio duradero.</p><p>Comencemos y comprométete con un futuro más seguro, una decisión a la vez.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender los efectos del alcohol en el cuerpo",
+    "description": "<p>El alcohol afecta a todo el cuerpo, y su impacto en el cerebro es particularmente preocupante al conducir. Cuando el alcohol entra en el torrente sanguíneo, ralentiza el sistema nervioso central, afectando el tiempo de reacción, la coordinación, el juicio y la capacidad de tomar decisiones. Incluso pequeñas cantidades de alcohol pueden afectar la capacidad de un conductor para manejar un vehículo de forma segura. Cuanto mayor sea el consumo de alcohol, mayor será la afectación, lo que puede provocar visión borrosa, reflejos más lentos y falta de concentración.</p><p>La concentración de alcohol en sangre (CAS) es la medida del alcohol en el torrente sanguíneo, e incluso una CAS tan baja como el 0,02 % puede comenzar a afectar el funcionamiento mental. Con un 0,08 %, que es el límite legal en la mayoría de los estados, el riesgo de un accidente aumenta significativamente. Saber cómo afecta el alcohol a su cuerpo puede ayudarle a tomar decisiones más responsables y prevenir consecuencias peligrosas y que pueden cambiarle la vida.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es uno de los primeros sistemas del cuerpo afectados por el alcohol?",
+        "answers": [
+          {
+            "answer": "Sistema digestivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema nervioso central",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sistema circulatorio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sistema muscular",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta rápidamente al cerebro y al sistema nervioso central, deteriorando funciones como la coordinación y la toma de decisiones."
+      },
+      {
+        "question": "¿A partir de qué concentración de alcohol en sangre (CAS) comienzan a notarse los deterioros?",
+        "answers": [
+          {
+            "answer": "0,01 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,15 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,10 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,02 %",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Incluso una CAS de 0,02 % puede afectar el funcionamiento mental, el tiempo de reacción y la toma de decisiones."
+      },
+      {
+        "question": "¿Cuál es el límite legal de CAS para conductores en la mayoría de los estados?",
+        "answers": [
+          {
+            "answer": "0,05%",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,08%",
+            "isCorrect": true
+          },
+          {
+            "answer": "0,10%",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,12%",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una concentración de alcohol en sangre (CAS) de 0,08% es el límite legal para conducir en la mayoría de los estados, y conducir por encima de este nivel se considera ilegal."
+      },
+      {
+        "question": "¿Cuál de los siguientes NO es un efecto común del alcohol al conducir?",
+        "answers": [
+          {
+            "answer": "Mayor tiempo de reacción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Visión borrosa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflejos más lentos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Juicio alterado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol ralentiza el tiempo de reacción en lugar de mejorarlo, lo que hace que conducir sea peligroso."
+      },
+      {
+        "question": "¿Por qué es importante que los conductores conozcan su CAS?",
+        "answers": [
+          {
+            "answer": "Les ayuda a elegir el mejor vehículo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Indica cuánta agua deben beber",
+            "isCorrect": false
+          },
+          {
+            "answer": "Indica el grado de intoxicación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Predice las condiciones del tráfico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La concentración de alcohol en sangre (CAS) mide la cantidad de alcohol presente en el torrente sanguíneo y ayuda a evaluar el grado de intoxicación que experimenta una persona."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias legales de conducir bajo los efectos del alcohol",
+    "description": "<p>Conducir bajo los efectos del alcohol (DUI) no solo es peligroso, sino ilegal, y las consecuencias pueden ser graves. Una primera infracción por DUI suele conllevar una combinación de sanciones legales, como multas, suspensión del permiso de conducir, programas educativos obligatorios, libertad condicional, servicio comunitario e incluso pena de cárcel en algunos estados. Estas consecuencias están diseñadas no solo para castigar, sino también para prevenir reincidencias y fomentar una conducta más segura.</p><p>Más allá de las sanciones penales, una condena por DUI puede tener efectos duraderos en su vida personal y profesional. Puede afectar a su trabajo, a las primas de su seguro e incluso a su capacidad para viajar a ciertos países. Comprender las repercusiones legales de la conducción bajo los efectos del alcohol ayuda a las personas a asumir la responsabilidad de sus actos y a reconocer el verdadero coste de tomar decisiones imprudentes al volante.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia legal común para una primera infracción por DUI?",
+        "answers": [
+          {
+            "answer": "Ascenso automático en el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión de la licencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Descuentos garantizados en el seguro",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayores oportunidades de viaje",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "En la mayoría de los estados, la suspensión de la licencia es obligatoria como consecuencia de una primera infracción por conducir bajo los efectos del alcohol (DWI)."
+      },
+      {
+        "question": "Además de las sanciones legales, ¿qué otro impacto puede tener una condena por DWI?",
+        "answers": [
+          {
+            "answer": "Precios más bajos de la gasolina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de las habilidades de conducción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de las primas del seguro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Descuentos en servicios legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una condena por DWI suele conllevar un aumento significativo en las tarifas del seguro de automóvil."
+      },
+      {
+        "question": "¿Cuál es el propósito de los programas de educación obligatoria después de una condena por DWI?",
+        "answers": [
+          {
+            "answer": "Enseñar técnicas de conducción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Promover el consumo moderado de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prevenir la reincidencia y promover la responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Premiar a los infractores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de educación tienen como objetivo ayudar a las personas a comprender los peligros de conducir bajo los efectos del alcohol y reducir el riesgo de reincidencia."
+      },
+      {
+        "question": "¿Puede una condena por conducir bajo los efectos del alcohol afectar las oportunidades laborales futuras?",
+        "answers": [
+          {
+            "answer": "No, es un asunto privado.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, puede aparecer en las verificaciones de antecedentes.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo si trabaja para el gobierno.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si es menor de 25 años.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una condena por conducir bajo los efectos del alcohol puede aparecer en las verificaciones de antecedentes y afectar negativamente las oportunidades laborales."
+      },
+      {
+        "question": "¿Cuál es el objetivo de las consecuencias legales por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Encarecer la conducción.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar el uso compartido del coche.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disuadir conductas peligrosas y proteger al público.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desincentivar la venta de alcohol.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes se aplican para reducir la conducción bajo los efectos del alcohol y garantizar la seguridad de todos los usuarios de la vía pública."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Toma de decisiones y evaluación de riesgos",
+    "description": "<p>Cada vez que te pones al volante, tomas decisiones que impactan no solo tu vida, sino también la de los demás. Una mala decisión, como conducir después de beber, puede tener graves consecuencias. La evaluación de riesgos es fundamental para tomar decisiones responsables. Esto implica evaluar los posibles resultados de tus acciones y sopesar si vale la pena correr el riesgo.</p><p>A menudo, las personas bajo los efectos del alcohol subestiman el riesgo. El alcohol disminuye tu capacidad para pensar con claridad, reconocer el peligro y tomar decisiones seguras. Por eso es importante tomar decisiones sobre la conducción antes de empezar a beber, como designar a un conductor, usar una aplicación de transporte compartido o quedarte en casa. Planificar con anticipación es clave para tomar decisiones maduras y seguras, y ayuda a prevenir tragedias.</p>",
+    "questions": [
+      {
+        "question": "¿Qué implica la evaluación de riesgos?",
+        "answers": [
+          {
+            "answer": "Evaluar los posibles resultados antes de actuar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las posibles consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adivinar los resultados de una decisión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar por impulso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La evaluación de riesgos ayuda a comprender y sopesar las consecuencias de las decisiones."
+      },
+      {
+        "question": "¿Por qué el alcohol representa una amenaza para la toma de buenas decisiones?",
+        "answers": [
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Agudiza la atención",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta el juicio y la percepción del riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a tomar decisiones más rápidas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol disminuye la capacidad de reconocer el peligro y tomar decisiones responsables."
+      },
+      {
+        "question": "¿Cuál es una buena estrategia para tomar decisiones seguras antes de beber?",
+        "answers": [
+          {
+            "answer": "Planear conducir rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Optar por quedarse en casa todo el fin de semana",
+            "isCorrect": false
+          },
+          {
+            "answer": "Decidir el transporte con anticipación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los riesgos potenciales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Planificar con anticipación, como usar un conductor designado, ayuda a evitar decisiones peligrosas más adelante."
+      },
+      {
+        "question": "¿Cuál es un error común que cometen los conductores bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Sobreestimar su grado de intoxicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Subestimar su capacidad para conducir con seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conducir por debajo del límite de velocidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar carreteras con mucho tráfico",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los conductores bajo los efectos del alcohol o las drogas a menudo creen que son más capaces de lo que realmente son, lo que aumenta el riesgo."
+      },
+      {
+        "question": "¿Cómo se puede reducir el riesgo de conducir bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Confía en tus instintos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita todos los eventos sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Planifica con antelación antes de beber",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conduce muy despacio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Planificar tu viaje con antelación te ayuda a evitar conducir bajo los efectos del alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El impacto de conducir bajo los efectos del alcohol en los demás",
+    "description": "<p>Conducir en estado de ebriedad no solo te afecta a ti, sino que pone en peligro a todos los que te rodean. Desde los pasajeros de tu auto hasta los peatones y otros conductores, las consecuencias de conducir bajo los efectos del alcohol pueden ser trágicas. Una sola mala decisión puede causar lesiones, pérdida de vidas y traumas emocionales a muchas personas.</p><p>Las víctimas de accidentes por conducir bajo los efectos del alcohol pueden sufrir discapacidades de por vida o perder a seres queridos. Las familias quedan destrozadas y las comunidades lloran la pérdida. Los conductores declarados culpables de conducir bajo los efectos del alcohol a menudo cargan con culpa y arrepentimiento mucho después de que finaliza el proceso legal. Reconocer el daño generalizado causado por conducir bajo los efectos del alcohol puede ser un poderoso incentivo para el cambio y la responsabilidad.</p>",
+    "questions": [
+      {
+        "question": "¿A quién afecta un accidente relacionado con conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Solo el conductor",
+            "isCorrect": false
+          },
+          {
+            "answer": "El conductor y su vehículo",
+            "isCorrect": false
+          },
+          {
+            "answer": "El conductor y las compañías de seguros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Varias personas, incluyendo pasajeros y desconocidos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los accidentes por conducir bajo los efectos del alcohol suelen involucrar a víctimas además del conductor, incluyendo transeúntes inocentes y familiares."
+      },
+      {
+        "question": "¿Qué consecuencia emocional podría experimentar una persona condenada por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Excitación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpa y arrepentimiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Satisfacción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alivio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos infractores experimentan un profundo dolor emocional por el daño que han causado."
+      },
+      {
+        "question": "¿Cuál es un efecto a largo plazo que podría enfrentar una víctima de un accidente por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Asesoría legal gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de las habilidades de conducción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Discapacidad física permanente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor seguro",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los accidentes por conducir bajo los efectos del alcohol pueden dejar a las víctimas con lesiones o discapacidades permanentes."
+      },
+      {
+        "question": "¿Cómo puede ayudar a prevenir la conducción bajo los efectos del alcohol comprender su impacto?",
+        "answers": [
+          {
+            "answer": "Minimizando las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentando la empatía y la responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Premiando a los infractores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpando a otros",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuando las personas comprenden el daño que pueden causar, es más probable que tomen decisiones más seguras."
+      },
+      {
+        "question": "¿Qué papel desempeñan las comunidades en los incidentes de conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "No se ven afectadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se benefician de los delitos de conducción bajo los efectos del alcohol o las drogas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sufren las consecuencias emocionales y físicas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fomentan la conducción bajo los efectos del alcohol o las drogas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las comunidades experimentan dolor, trauma y pérdidas a causa de las consecuencias de la conducción bajo los efectos del alcohol o las drogas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo elaborar un plan para conducir con seguridad",
+    "description": "<p>Desarrollar un plan personal para conducir con seguridad es una de las maneras más efectivas de evitar futuros incidentes de conducción bajo los efectos del alcohol o las drogas. Esto implica identificar los factores desencadenantes, comprender tus límites y comprometerte con alternativas como compartir coche, conductores designados o el transporte público. Contar con una red de apoyo —amigos, familiares o programas— también puede ser fundamental para mantenerte responsable.</p><p>Un plan te ayuda a evitar tomar decisiones de último minuto cuando estás bajo los efectos del alcohol o las drogas. Fomenta la autodisciplina y demuestra que asumes la responsabilidad de tus actos. Ya sea estableciendo recordatorios, evitando situaciones de riesgo o buscando actividades sin alcohol ni drogas, un plan bien pensado facilita mantenerse seguro y sobrio al volante.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un elemento clave de un plan personal para conducir con seguridad?",
+        "answers": [
+          {
+            "answer": "Elegir un conductor designado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar todo contacto social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conducir más rápido para evitar a la policía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener el coche oculto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los conductores designados ayudan a garantizar que no tengas que conducir después de beber."
+      },
+      {
+        "question": "¿Por qué es importante planificar con antelación?",
+        "answers": [
+          {
+            "answer": "Hace que beber sea más placentero",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita que olvides tu coche",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita decisiones peligrosas bajo los efectos del alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mantiene bajas las primas del seguro",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomar decisiones con antelación ayuda a prevenir decisiones inseguras bajo los efectos del alcohol."
+      },
+      {
+        "question": "¿Qué puede formar parte de tu red de apoyo para evitar conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "El personal del bar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las personas con las que bebes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los amigos que apoyan las decisiones sobrias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo los taxistas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las influencias positivas pueden fomentar decisiones responsables."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una estrategia útil para evitar conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Beber despacio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conducir inmediatamente después de beber",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esconder las llaves",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar aplicaciones de transporte compartido",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El transporte compartido es una alternativa segura y conveniente a conducir bajo los efectos del alcohol."
+      },
+      {
+        "question": "¿Qué demuestra un plan de conducción segura?",
+        "answers": [
+          {
+            "answer": "Impulsividad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desprecio por las normas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Responsabilidad y compromiso",
+            "isCorrect": true
+          },
+          {
+            "answer": "Deseo de evitar la diversión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Elaborar un plan demuestra madurez y dedicación a tomar decisiones seguras."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender la concentración de alcohol en sangre (CAS) y los límites legales",
+    "description": "<p>La concentración de alcohol en sangre (CAS) se refiere al porcentaje de alcohol en el torrente sanguíneo de una persona. Por ejemplo, una CAS de 0,08 % significa que hay 0,08 gramos de alcohol por cada 100 mililitros de sangre. En la mayoría de los estados, el 0,08 % es el límite legal para conductores mayores de 21 años. Sin embargo, para los conductores profesionales, el límite suele ser del 0,04 %, y para los conductores menores de 21 años, cualquier cantidad detectable de alcohol puede conllevar sanciones.</p><p>La CAS puede verse afectada por diversos factores, como el peso corporal, el sexo, el metabolismo, el tipo y la cantidad de alcohol consumido y la velocidad de consumo. Incluso pequeños aumentos en la CAS pueden provocar un juicio alterado, tiempos de reacción más lentos y una disminución del control motor, lo que aumenta considerablemente el riesgo de accidentes. Conocer sus límites y cómo funciona la CAS es fundamental para tomar decisiones responsables sobre el consumo de alcohol y la conducción.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa una concentración de alcohol en sangre (CAS) de 0,08 %?",
+        "answers": [
+          {
+            "answer": "El 8 % del cuerpo es alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,08 gramos de alcohol por cada 100 mililitros de sangre",
+            "isCorrect": true
+          },
+          {
+            "answer": "La persona bebió 8 bebidas alcohólicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "La persona no tiene alcohol en su organismo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La CAS se mide como un porcentaje de alcohol en la sangre."
+      },
+      {
+        "question": "¿Cuál es el límite legal de CAS para conductores mayores de 21 años en la mayoría de los estados?",
+        "answers": [
+          {
+            "answer": "0,10 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,05 %",
+            "isCorrect": false
+          },
+          {
+            "answer": "0,08 %",
+            "isCorrect": true
+          },
+          {
+            "answer": "0,02 %",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "En la mayoría de los estados, el límite legal es de 0,08 % para conductores adultos."
+      },
+      {
+        "question": "¿Qué grupo tiene un límite legal de CAS inferior, de 0,04 %?",
+        "answers": [
+          {
+            "answer": "Conductores adolescentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conductores profesionales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Peatones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ciclistas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los conductores profesionales están sujetos a un límite legal de alcoholemia más estricto."
+      },
+      {
+        "question": "¿Qué puede afectar el nivel de alcoholemia de una persona?",
+        "answers": [
+          {
+            "answer": "El tipo de vehículo que conduce",
+            "isCorrect": false
+          },
+          {
+            "answer": "Su actividad física",
+            "isCorrect": false
+          },
+          {
+            "answer": "El peso corporal y la cantidad de alcohol consumida",
+            "isCorrect": true
+          },
+          {
+            "answer": "La temperatura exterior",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Factores como el peso corporal, el sexo y la rapidez con que se consume el alcohol pueden afectar la alcoholemia."
+      },
+      {
+        "question": "¿Por qué es importante comprender la alcoholemia?",
+        "answers": [
+          {
+            "answer": "Para emborracharse más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar la resaca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones informadas y seguras sobre el consumo de alcohol y la conducción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para beber más que tus amigos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Saber cómo afecta la alcoholemia al cuerpo ayuda a prevenir la conducción bajo los efectos del alcohol y las consecuencias legales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo el alcohol afecta la capacidad de conducir",
+    "description": "<p>El alcohol es un depresor del sistema nervioso central que afecta la función cerebral y las habilidades motoras. Su consumo ralentiza el tiempo de reacción, afecta el juicio, provoca visión borrosa y reduce la coordinación; habilidades absolutamente cruciales para una conducción segura. Incluso pequeñas cantidades de alcohol pueden interferir con la capacidad del conductor para tomar decisiones acertadas en la carretera.</p><p>Con niveles bajos de alcoholemia, las personas pueden experimentar una menor concentración y un juicio deficiente. A medida que aumenta la alcoholemia, la visión se vuelve borrosa, las habilidades motoras disminuyen y la capacidad de mantenerse en el carril o reaccionar ante peligros empeora. Estos efectos aumentan drásticamente la probabilidad de accidentes, lesiones y muertes. El alcohol también afecta el control emocional, causando a menudo exceso de confianza o agresividad, lo que puede llevar a una conducción temeraria.</p><p>Conducir requiere atención constante, decisiones en fracciones de segundo y coordinación física. El alcohol compromete todas estas capacidades, haciendo que incluso conducir bajo los efectos del alcohol sea extremadamente peligroso.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál de los siguientes aspectos NO se ve afectado típicamente por el alcohol?",
+        "answers": [
+          {
+            "answer": "Capacidad auditiva",
+            "isCorrect": true
+          },
+          {
+            "answer": "Coordinación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiempo de reacción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Juicio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Si bien el alcohol puede embotar los sentidos, afecta principalmente la visión, las habilidades motoras y la toma de decisiones."
+      },
+      {
+        "question": "¿Qué efecto tiene el alcohol en el tiempo de reacción al conducir?",
+        "answers": [
+          {
+            "answer": "Lo acelera",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lo ralentiza",
+            "isCorrect": true
+          },
+          {
+            "answer": "Lo hace más preciso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol retrasa significativamente la capacidad del cuerpo para reaccionar rápidamente."
+      },
+      {
+        "question": "¿Por qué el alcohol aumenta las probabilidades de un accidente?",
+        "answers": [
+          {
+            "answer": "Te hace sentir con más energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora el estado de alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Perjudica las habilidades críticas para conducir",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te hace conducir más rápido",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol debilita el juicio, el tiempo de reacción y la coordinación motora, todos esenciales para conducir con seguridad."
+      },
+      {
+        "question": "¿Cuál es un efecto emocional común del alcohol al conducir?",
+        "answers": [
+          {
+            "answer": "Calma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor confianza o agresividad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Depresión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor atención",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol suele provocar exceso de confianza y conductas temerarias al volante."
+      },
+      {
+        "question": "¿Qué efecto tiene el alcohol en la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Agudiza el razonamiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a concentrarse",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta el juicio",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El alcohol nubla el pensamiento y dificulta la toma de decisiones, especialmente al volante."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Pruebas de sobriedad en el lugar y su significado",
+    "description": "<p>Las pruebas de sobriedad en el lugar (PSL) son pruebas estandarizadas que los agentes del orden utilizan para evaluar las capacidades físicas y cognitivas de un conductor cuando sospechan que está bajo los efectos del alcohol. Estas pruebas están diseñadas para evaluar el equilibrio, la coordinación y la capacidad de seguir instrucciones, habilidades que suelen verse afectadas por el alcohol.</p><p>Entre las pruebas de sobriedad en el lugar más comunes se encuentran la prueba de nistagmo horizontal (NH), que detecta movimientos oculares involuntarios; la prueba de caminar y girar, que mide el equilibrio y la capacidad de seguir instrucciones; y la prueba de equilibrio sobre una pierna, que evalúa la estabilidad y la concentración. Estas pruebas suelen realizarse en la vía pública antes de administrar la prueba de alcoholemia.</p><p>Si bien no siempre constituyen una prueba definitiva de intoxicación, un mal desempeño en estas pruebas puede proporcionar a los agentes una causa justificada para arrestar a un conductor y solicitar pruebas químicas. Conocer en qué consisten estas pruebas y cómo el alcohol afecta la capacidad para realizarlas puede evidenciar lo peligroso que es conducir bajo los efectos del alcohol.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el propósito de las pruebas de sobriedad en el lugar?",
+        "answers": [
+          {
+            "answer": "Dar una segunda oportunidad a los conductores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Verificar la matrícula del vehículo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evaluar la alteración de las capacidades físicas y mentales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evaluar la inteligencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las pruebas de sobriedad en el campo (FST, por sus siglas en inglés) ayudan a los agentes a determinar si una persona está alterada por el consumo de alcohol o drogas mediante tareas que requieren coordinación y atención."
+      },
+      {
+        "question": "¿Cuál de estas es una prueba de sobriedad en el campo de uso común?",
+        "answers": [
+          {
+            "answer": "Prueba del color de los ojos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Nistagmo horizontal de la mirada (HGN, por sus siglas en inglés)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Prueba de la musculatura del brazo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tabla optométrica",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La prueba de HGN detecta movimientos oculares involuntarios relacionados con la intoxicación."
+      },
+      {
+        "question": "¿Qué habilidad evalúa principalmente la prueba de caminar y girar?",
+        "answers": [
+          {
+            "answer": "Conocimientos de conducción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Equilibrio y capacidad para seguir instrucciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Paciencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Velocidad al caminar",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Esta prueba está diseñada para evaluar tanto la coordinación como la capacidad para seguir instrucciones."
+      },
+      {
+        "question": "¿Qué suele conllevar un mal resultado en una prueba de sobriedad?",
+        "answers": [
+          {
+            "answer": "Una advertencia verbal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ninguna consecuencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asesoría legal gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pruebas adicionales o arresto",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Si no se superan estas pruebas, los agentes pueden tener motivos fundados para realizar un arresto y una prueba de alcoholemia."
+      },
+      {
+        "question": "¿Por qué la prueba de equilibrio sobre una pierna es eficaz para detectar la alteración de las facultades?",
+        "answers": [
+          {
+            "answer": "Mide la fuerza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evalúa la memoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evalúa el equilibrio y la concentración",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evalúa la audición",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta la coordinación, lo que dificulta tareas como mantener el equilibrio sobre una pierna."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Pruebas Químicas para Conducir Bajo los Efectos del Alcohol o las Drogas: Cómo Funcionan y Por Qué Son Importantes",
+    "description": "<p>Las pruebas químicas son un proceso crucial para determinar si un conductor se encuentra bajo los efectos del alcohol o las drogas. Estas pruebas miden la presencia y concentración de sustancias en el cuerpo, generalmente a través de muestras de aliento, sangre u orina. El método más común utilizado durante los controles de tráfico es el alcoholímetro, que estima la concentración de alcohol en sangre (CAS) analizando una muestra de aliento. En casos más graves, se pueden realizar análisis de sangre u orina en un hospital o comisaría.</p><p>Las pruebas químicas se consideran evidencia científica y se utilizan con frecuencia en los tribunales para respaldar los cargos por conducir bajo los efectos del alcohol o las drogas. Negarse a someterse a una prueba química puede tener graves consecuencias legales, como la suspensión automática de la licencia y multas, incluso si finalmente no se le condena por conducir bajo los efectos del alcohol o las drogas. La precisión de estas pruebas y los procedimientos relacionados están regulados por ley para garantizar la imparcialidad, pero los resultados pueden influir considerablemente en el resultado de un caso de conducción bajo los efectos del alcohol o las drogas.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la prueba química más utilizada durante un control de alcoholemia o drogas?",
+        "answers": [
+          {
+            "answer": "Análisis de orina",
+            "isCorrect": false
+          },
+          {
+            "answer": "Examen de la vista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Control de la presión arterial",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prueba de alcoholemia",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las pruebas de alcoholemia se utilizan con frecuencia en la vía pública para estimar la concentración de alcohol en sangre (CAS) de un conductor."
+      },
+      {
+        "question": "¿Qué mide una prueba química?",
+        "answers": [
+          {
+            "answer": "Estado de alerta mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Frecuencia cardíaca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Niveles de alcohol o drogas en el cuerpo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Grupo sanguíneo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las pruebas químicas evalúan la concentración de sustancias tóxicas en el organismo."
+      },
+      {
+        "question": "¿Dónde se suelen realizar los análisis de sangre y orina?",
+        "answers": [
+          {
+            "answer": "En un centro médico o policial",
+            "isCorrect": true
+          },
+          {
+            "answer": "En la vía pública",
+            "isCorrect": false
+          },
+          {
+            "answer": "En la oficina de tránsito",
+            "isCorrect": false
+          },
+          {
+            "answer": "En casa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las muestras de sangre y orina requieren entornos controlados para su precisión."
+      },
+      {
+        "question": "¿Qué puede ocurrir si un conductor se niega a someterse a una prueba química?",
+        "answers": [
+          {
+            "answer": "Se les deja ir sin cargos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Su auto es remolcado, pero no se toman más medidas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Su licencia puede ser suspendida automáticamente.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reciben solo una advertencia verbal.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La negativa a someterse a la prueba generalmente conlleva sanciones automáticas, independientemente de la condena."
+      },
+      {
+        "question": "¿Por qué son importantes los resultados de las pruebas químicas en un tribunal?",
+        "answers": [
+          {
+            "answer": "Muestran la velocidad a la que conducía el conductor.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Prueban si el conductor es el propietario del auto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confirman la validez de la licencia de conducir.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporcionan evidencia científica de intoxicación.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los niveles de alcohol en sangre o la presencia de drogas ayudan a fundamentar o defender una acusación por conducir bajo los efectos del alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consentimiento Implícito – Lo que aceptas al conducir",
+    "description": "<p>Las leyes de consentimiento implícito establecen que, por el simple hecho de tener una licencia de conducir o manejar un vehículo, aceptas automáticamente someterte a pruebas químicas si se sospecha que conduces bajo los efectos del alcohol o las drogas. Esto incluye pruebas de aliento, sangre u orina solicitadas por un agente del orden público que tenga causa probable.</p><p>Negarse a someterse a las pruebas según las leyes de consentimiento implícito generalmente conlleva sanciones automáticas, como la suspensión de la licencia de conducir, multas y la posible asistencia obligatoria a programas de educación sobre el alcohol. Estas sanciones se imponen incluso si no se te declara culpable de conducir bajo los efectos del alcohol o las drogas en un tribunal. El propósito de estas leyes es disuadir la conducción bajo los efectos del alcohol o las drogas y garantizar que las autoridades puedan obtener pruebas precisas en casos sospechosos.</p><p>Muchos conductores desconocen que negarse a realizar las pruebas no evita las consecuencias; de hecho, a menudo genera problemas legales adicionales. Comprender tus derechos y responsabilidades según estas leyes es fundamental para todo conductor con licencia.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la idea principal de las leyes de consentimiento implícito?",
+        "answers": [
+          {
+            "answer": "Los conductores deben obedecer las señales de tráfico.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los conductores aceptan someterse a pruebas químicas si se sospecha que conducen bajo los efectos del alcohol o las drogas.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los conductores deben tener siempre seguro de automóvil.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los conductores deben detenerse en todos los controles de alcoholemia.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Al conducir, usted consiente legalmente en someterse a una prueba si se sospecha que está intoxicado."
+      },
+      {
+        "question": "¿Qué puede suceder si se niega a una prueba química según las leyes de consentimiento implícito?",
+        "answers": [
+          {
+            "answer": "Se le dejará ir sin sanciones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede enfrentar la suspensión automática de su licencia.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Obtendrá un abogado gratuito.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede seguir conduciendo con normalidad.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Negarse a una prueba generalmente conlleva consecuencias legales inmediatas."
+      },
+      {
+        "question": "¿Por qué se crearon las leyes de consentimiento implícito?",
+        "answers": [
+          {
+            "answer": "Para aumentar la financiación de la construcción de carreteras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ayudar a la policía a vender alcoholímetros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir la conducción bajo los efectos del alcohol y recopilar pruebas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para castigar a todos los conductores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas leyes ayudan a hacer cumplir las normas sobre conducción bajo los efectos del alcohol y a recopilar pruebas fiables."
+      },
+      {
+        "question": "¿Qué significa «causa probable» en el contexto de una detención por conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Un juez sospecha de usted",
+            "isCorrect": false
+          },
+          {
+            "answer": "El agente no tiene motivos para actuar",
+            "isCorrect": false
+          },
+          {
+            "answer": "El agente tiene motivos válidos para creer que usted está bajo los efectos del alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Su seguro ha caducado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La causa probable permite a los agentes solicitar legalmente una prueba de alcoholemia."
+      },
+      {
+        "question": "¿Negarse a realizar una prueba significa que no se le puede acusar de conducir bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Sí, la negativa elimina todos los cargos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, aún puede ser acusado y sancionado.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo si admite su culpabilidad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No si se marcha conduciendo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Negarse a someterse a una prueba no impide el enjuiciamiento; incluso puede empeorar su situación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Las Fuerzas del Orden y su Papel en la Prevención de la Conducción Bajo los Efectos del Alcohol",
+    "description": "<p>Los agentes del orden desempeñan un papel fundamental en la identificación, detención y procesamiento de personas sospechosas de conducir bajo los efectos del alcohol. Sus responsabilidades comienzan en el momento en que observan una conducción errática, que puede incluir cambios bruscos de dirección, frenazos repentinos o tiempos de reacción lentos. Una vez que un conductor es detenido, los agentes están capacitados para buscar signos de intoxicación, como dificultad para hablar, olor a alcohol y ojos enrojecidos.</p><p>Si el agente sospecha intoxicación, puede realizar una serie de pruebas de sobriedad en el lugar o solicitar una prueba química, como un alcoholímetro. Los agentes también se aseguran de que se comuniquen todos los derechos legales, incluyendo la lectura de la advertencia sobre el consentimiento implícito y los derechos Miranda cuando sea necesario. La documentación precisa y la conducta profesional son cruciales, ya que sus observaciones e informes a menudo se utilizan como prueba clave en los juicios por conducción bajo los efectos del alcohol. Su objetivo final no es solo hacer cumplir la ley, sino también proteger al público de conductores potencialmente peligrosos.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál suele ser el primer paso que dan las fuerzas del orden cuando sospechan que alguien conduce bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Detener al conductor inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Registrar el vehículo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Observar el comportamiento al volante",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pedirle al conductor que salga del vehículo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los agentes buscan señales como zigzagueos o conducción errática para iniciar una detención."
+      },
+      {
+        "question": "¿Cuál de las siguientes NO es una señal típica de que el conductor está bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Habla arrastrada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conducción suave y segura",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ojos enrojecidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Olor a alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conducir con seguridad no está asociado con la incapacidad para conducir; las demás son señales de alerta."
+      },
+      {
+        "question": "¿Qué tipo de pruebas podría administrar un agente en la carretera?",
+        "answers": [
+          {
+            "answer": "Pruebas de sobriedad en el lugar",
+            "isCorrect": true
+          },
+          {
+            "answer": "Exámenes de la vista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pruebas de aptitud física",
+            "isCorrect": false
+          },
+          {
+            "answer": "Exámenes de licencia de conducir",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas se utilizan para determinar la incapacidad física y cognitiva."
+      },
+      {
+        "question": "¿Por qué es importante la documentación del agente en los casos de conducción bajo los efectos del alcohol o las drogas?",
+        "answers": [
+          {
+            "answer": "Sustituye la necesidad de un juez",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determina las tarifas del seguro de automóvil",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sirve como prueba en el tribunal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a los agentes a recordar las leyes de tránsito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las notas e informes de los agentes son vitales para los procedimientos legales."
+      },
+      {
+        "question": "¿Cuál es el objetivo principal de las fuerzas del orden en casos de conducción bajo los efectos del alcohol?",
+        "answers": [
+          {
+            "answer": "Castigar a los conductores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Imponer multas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vender alcoholímetros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proteger la seguridad pública",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Su objetivo principal es evitar que los conductores ebrios causen daños."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender las leyes sobre el consumo de alcohol y la conducción en menores de edad",
+    "description": "<p>Conducir bajo los efectos del alcohol en menores de edad es un delito grave en los 50 estados. Dado que las personas menores de 21 años no tienen permitido legalmente consumir alcohol, muchos estados han adoptado leyes de tolerancia cero para los menores que son sorprendidos conduciendo con cualquier cantidad detectable de alcohol en la sangre. Esto significa que incluso una concentración de alcohol en la sangre (CAS) tan baja como el 0,01 % puede resultar en cargos penales, suspensión de la licencia, multas y programas educativos obligatorios.</p><p>Estas leyes existen para desalentar el consumo de alcohol en menores de edad y para resaltar los peligros de combinar el alcohol con la inexperiencia al volante. Además de las sanciones legales, los conductores jóvenes se enfrentan a graves consecuencias a largo plazo, como el aumento de las primas de seguro, la limitación de oportunidades universitarias o laborales y el daño a su historial de conducción. Comprender y cumplir estas leyes es fundamental, no solo para cumplir la ley, sino también para mantenerse a salvo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la edad legal para beber en los 50 estados de EE. UU.?",
+        "answers": [
+          {
+            "answer": "18",
+            "isCorrect": false
+          },
+          {
+            "answer": "19",
+            "isCorrect": false
+          },
+          {
+            "answer": "20",
+            "isCorrect": false
+          },
+          {
+            "answer": "21",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La ley federal establece que la edad legal para beber es de 21 años."
+      },
+      {
+        "question": "¿Qué significa \"Tolerancia Cero\" para los conductores menores de edad?",
+        "answers": [
+          {
+            "answer": "Pueden beber un poco antes de conducir.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No enfrentan sanciones si los detienen.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cualquier nivel detectable de alcohol puede conllevar sanciones.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se les permite conducir después de una sola bebida.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de Tolerancia Cero se aplican incluso si la concentración de alcohol en sangre (CAS) es inferior al límite legal para adultos."
+      },
+      {
+        "question": "¿Qué nivel de CAS puede resultar en una acusación bajo las leyes de Tolerancia Cero?",
+        "answers": [
+          {
+            "answer": "0.08%",
+            "isCorrect": false
+          },
+          {
+            "answer": "0.00%",
+            "isCorrect": false
+          },
+          {
+            "answer": "0.01%",
+            "isCorrect": true
+          },
+          {
+            "answer": "0.10%",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cualquier cantidad detectable de alcohol puede acarrear cargos para conductores menores de edad."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una posible consecuencia de conducir bajo los efectos del alcohol siendo menor de edad?",
+        "answers": [
+          {
+            "answer": "Promoción inmediata en la escuela",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión de la licencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reembolso de impuestos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Seguro de auto gratuito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La suspensión del permiso de conducir es una sanción común."
+      },
+      {
+        "question": "¿Por qué son más estrictas las leyes contra la conducción bajo los efectos del alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Porque los adolescentes conducen más rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para ayudar a la policía a cumplir con las cuotas de multas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir accidentes relacionados con el alcohol entre conductores jóvenes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Porque los autos son más difíciles de conducir para los jóvenes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los conductores jóvenes ya son inexpertos, y el alcohol aumenta aún más su riesgo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este curso para infractores primerizos por conducir bajo los efectos del alcohol, esperamos que se lleven consigo mucho más que información: comprensión, conciencia y un renovado compromiso con la seguridad al volante. Este curso no solo se trató de entender las consecuencias legales y físicas de conducir bajo los efectos del alcohol; se trató de reconocer su capacidad para tomar decisiones responsables que los protejan a ustedes y a los demás.</p><p>A lo largo de este recorrido, han explorado los efectos del alcohol en el cuerpo, el impacto real de conducir bajo los efectos del alcohol, las consecuencias legales de una infracción por conducir en estado de ebriedad y la importancia de crear un plan personal para una conducción segura. Estas lecciones no son solo puntos de control, sino herramientas para la vida que pueden guiarlos mucho más allá de la carretera.</p><p>Ahora tienen el conocimiento para evitar cometer el mismo error nuevamente y la fortaleza para elegir mejores caminos hacia el futuro. Cada vez que deciden planificar con anticipación, pedir un taxi o ayudar a alguien a evitar conducir bajo los efectos del alcohol, están contribuyendo a una comunidad más segura y a un futuro más responsable.</p><p>Gracias por dar este paso, por reflexionar y por comprometerse con el cambio. Conducir con seguridad no es solo un requisito, es una decisión para toda la vida. Sigue aprendiendo, sigue creciendo y recuerda: el camino más seguro es el que eliges con claridad y atención.</p>",
+    "questions": []
+  }
+]

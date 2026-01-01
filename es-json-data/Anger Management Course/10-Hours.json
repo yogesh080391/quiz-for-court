@@ -1,0 +1,1172 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comienza tu camino hacia el manejo seguro de la ira!</p><p>La ira es una emoción natural, pero la forma en que la manejamos puede marcar la diferencia en nuestras relaciones, nuestra carrera y nuestro bienestar general. Este curso te guiará para que comprendas tus respuestas emocionales, desarrolles reacciones más saludables y alcances una paz interior duradera.</p><p>A lo largo del curso, explorarás las raíces de la ira, descubrirás los desencadenantes que provocan emociones intensas y aprenderás técnicas comprobadas para expresarte de forma constructiva. Profundizaremos en herramientas de autorregulación, estrategias de comunicación y prácticas de atención plena que te permitirán mantener la calma, pensar con claridad y responder eficazmente, incluso en los momentos más difíciles.</p><p>Al completar este cuestionario y utilizar el material del curso, darás un paso importante hacia la resiliencia emocional y un mayor autocontrol. Comencemos: tu camino hacia una vida más tranquila y consciente empieza aquí.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender la ira",
+    "description": "<p>La ira es una emoción compleja que todos experimentamos. Suele surgir cuando nos sentimos amenazados, frustrados o impotentes. Si bien la ira en sí misma no es inherentemente negativa, la forma en que la expresamos puede afectar significativamente nuestras relaciones, nuestro trabajo y nuestra salud. La ira reprimida puede generar resentimiento y estrés, mientras que los arrebatos incontrolados pueden dañar a los demás y a nosotros mismos. Comprender la ira es el primer paso para manejarla. Esto implica reconocer las señales físicas y emocionales de la ira, identificar sus desencadenantes y aprender cómo afecta nuestro comportamiento. Cuando comprendemos las causas y los síntomas de nuestra ira, es más probable que la manejemos de forma constructiva, en lugar de dejar que nos controle.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el primer paso para manejar la ira?",
+        "answers": [
+          {
+            "answer": "Ignorar el sentimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comprender sus causas y síntomas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Expresarla inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reprimir la emoción",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer qué desencadena la ira y cómo se manifiesta ayuda a tomar el control antes de que se intensifique."
+      },
+      {
+        "question": "¿Por qué la ira no es inherentemente negativa?",
+        "answers": [
+          {
+            "answer": "Siempre conduce a acciones positivas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Demuestra que eres emocional.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es una emoción natural que se puede gestionar de forma constructiva.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Te ayuda a conseguir lo que quieres.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La ira se vuelve dañina solo cuando se expresa mal o no se controla."
+      },
+      {
+        "question": "¿A qué puede conducir la ira reprimida?",
+        "answers": [
+          {
+            "answer": "Mayor control.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Calma.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resentimiento y estrés.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejores relaciones.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuando la ira no se reconoce ni se gestiona, puede acumularse y causar tensión emocional."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una señal física común de ira?",
+        "answers": [
+          {
+            "answer": "Disminución del ritmo cardíaco",
+            "isCorrect": false
+          },
+          {
+            "answer": "Movimientos lentos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Músculos tensos y taquicardia",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La ira suele desencadenar una respuesta fisiológica que prepara al cuerpo para la acción."
+      },
+      {
+        "question": "¿En qué ayuda identificar los desencadenantes de la ira?",
+        "answers": [
+          {
+            "answer": "Evitar todas las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bloquearse durante un conflicto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar medidas proactivas para controlar las reacciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Volverse más reactivo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer los desencadenantes permite prepararse y responder con calma."
+      }
+    ]
+  },
+  {
+    "quiz_name": "La psicología de la ira",
+    "description": "<p>La ira está estrechamente ligada a nuestros pensamientos, creencias y experiencias pasadas. A menudo, surge de expectativas no satisfechas, sentimientos de injusticia o amenazas percibidas a nuestra autoestima. Comprender las bases psicológicas de la ira nos ayuda a ver que suele tener raíces más profundas que la situación inmediata. Por ejemplo, alguien que se siente frecuentemente irrespetado podría reaccionar con ira incluso en situaciones neutrales debido a heridas emocionales del pasado. Nuestros filtros mentales, suposiciones y prejuicios influyen en cómo interpretamos los eventos y respondemos con ira. Al identificar estos patrones psicológicos subyacentes, las personas pueden replantear las situaciones, reducir la intensidad emocional y tomar decisiones más equilibradas.</p>",
+    "questions": [
+      {
+        "question": "¿Qué suele causar ira según la psicología?",
+        "answers": [
+          {
+            "answer": "Eventos fortuitos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lesiones físicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expectativas no satisfechas o amenazas percibidas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Falta de inteligencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los desencadenantes psicológicos de la ira suelen implicar respuestas emocionales más profundas ante agravios o decepciones percibidas."
+      },
+      {
+        "question": "¿Cómo pueden influir las experiencias pasadas en la ira?",
+        "answers": [
+          {
+            "answer": "Reducen las respuestas emocionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Calman a las personas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influyen en cómo las personas interpretan los eventos actuales",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tienen efecto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las experiencias negativas del pasado pueden provocar reacciones exageradas en situaciones futuras similares."
+      },
+      {
+        "question": "¿Qué son los filtros mentales?",
+        "answers": [
+          {
+            "answer": "Sesgos cognitivos que afectan la percepción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Técnicas para controlar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Herramientas para mejorar la vista",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una forma de ignorar la ira",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los filtros mentales son patrones de pensamiento inconscientes que distorsionan nuestra interpretación de los eventos."
+      },
+      {
+        "question": "¿Por qué es útil identificar los patrones psicológicos detrás de la ira?",
+        "answers": [
+          {
+            "answer": "Para ignorarla",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir la intensidad emocional y replantear las situaciones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para justificar la ira",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para actuar por impulso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender los patrones internos puede ayudar a modificar las reacciones y lograr mejores resultados."
+      },
+      {
+        "question": "¿A qué pueden conducir los sentimientos frecuentes de falta de respeto?",
+        "answers": [
+          {
+            "answer": "Reflexión serena",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reacciones exageradas en situaciones neutrales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Falta de emoción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor autoestima",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una persona con heridas emocionales no resueltas puede percibir acciones inofensivas como ataques personales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer los desencadenantes de la ira",
+    "description": "<p>Los desencadenantes son eventos, entornos o comportamientos específicos que provocan un estallido de ira. Estos pueden abarcar desde atascos de tráfico y comentarios groseros hasta sentirse incomprendido o ignorado. Cada persona tiene desencadenantes únicos basados ​​en su personalidad, valores y experiencias vitales. Aprender a reconocer estos desencadenantes es fundamental para el manejo de la ira. Cuando eres consciente de lo que te enfurece, puedes planificar, ajustar tus reacciones o evitar confrontaciones innecesarias. La autoconciencia permite una intervención temprana —como hacer una pausa para respirar o replantear tus pensamientos— antes de que la ira se intensifique. Con el tiempo, reconocer y manejar los desencadenantes se convierte en una poderosa herramienta para la estabilidad emocional y el crecimiento personal.</p>",
+    "questions": [
+      {
+        "question": "¿Qué son los desencadenantes de la ira?",
+        "answers": [
+          {
+            "answer": "Alimentos que causan malestar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cosas que hacen felices a las personas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Situaciones o comportamientos que provocan ira",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hábitos aleatorios",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los desencadenantes son señales externas o internas que provocan respuestas de ira."
+      },
+      {
+        "question": "¿Por qué es importante identificar los desencadenantes de la ira?",
+        "answers": [
+          {
+            "answer": "Para enojarse más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para culpar a otros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prevenir o controlar las reacciones emocionales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ignorarlos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer los desencadenantes permite responder en lugar de reaccionar impulsivamente."
+      },
+      {
+        "question": "¿Cómo influyen los valores personales en los desencadenantes de la ira?",
+        "answers": [
+          {
+            "answer": "No tienen ninguna relación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducen la sensibilidad emocional",
+            "isCorrect": false
+          },
+          {
+            "answer": "Eliminan todos los desencadenantes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determinan qué situaciones se perciben como ofensivas o injustas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Nuestras creencias y valores moldean cómo percibimos los eventos y cómo reaccionamos emocionalmente ante ellos."
+      },
+      {
+        "question": "¿Cuál es uno de los beneficios de reconocer los desencadenantes de la ira a tiempo?",
+        "answers": [
+          {
+            "answer": "Puedes hacer una pausa y elegir una mejor reacción.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Puedes preparar una respuesta más contundente.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puedes replicar inmediatamente.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puedes reprimir todas las emociones.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer la situación a tiempo ayuda a cambiar la respuesta de reactiva a intencional."
+      },
+      {
+        "question": "¿Qué puede causar que las personas tengan diferentes desencadenantes de la ira?",
+        "answers": [
+          {
+            "answer": "La hora del día.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El azar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las experiencias y perspectivas individuales.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Su apariencia física.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cada persona tiene una historia emocional diferente que da forma a su conjunto único de desencadenantes."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Formas saludables de expresar la ira",
+    "description": "<p>Expresar la ira no tiene por qué significar gritar o discutir. De hecho, expresarla de forma saludable puede mejorar la comunicación y las relaciones. Esto implica ser asertivo, no agresivo; hablar desde el autocontrol y la claridad, en lugar de la rabia. Una expresión saludable puede incluir tomarse un respiro, usar frases con \"yo\" para describir los sentimientos, practicar la respiración profunda o buscar apoyo. Estas estrategias permiten liberar las emociones sin causar daño. Cuando la ira se expresa de forma controlada y respetuosa, puede resolver conflictos, aclarar malentendidos e incluso unir a las personas. Dominar esta habilidad puede transformar la forma en que manejas la frustración.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una forma saludable de expresar la ira?",
+        "answers": [
+          {
+            "answer": "Gritar hasta que te escuchen",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar a la persona que te molestó",
+            "isCorrect": false
+          },
+          {
+            "answer": "Usar frases con \"yo\" para expresar cómo te sientes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a otros por tus emociones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las frases con \"yo\" ayudan a comunicar tus sentimientos sin atacar a los demás."
+      },
+      {
+        "question": "¿Cuál es la diferencia entre asertividad y agresión?",
+        "answers": [
+          {
+            "answer": "La asertividad es silenciosa; la agresión es ruidosa.",
+            "isCorrect": false
+          },
+          {
+            "answer": "La asertividad respeta a los demás, la agresión no.",
+            "isCorrect": true
+          },
+          {
+            "answer": "La asertividad es deshonesta; la agresión es veraz.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No hay diferencia.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La comunicación asertiva es respetuosa y directa, mientras que la agresión suele ser hostil."
+      },
+      {
+        "question": "¿Qué papel juega el autocontrol en la expresión de la ira?",
+        "answers": [
+          {
+            "answer": "Hace que ocultes tu ira.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te ayuda a expresar la ira de forma constructiva.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reduce tu capacidad de comunicación.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la agresión.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El autocontrol permite una expresión reflexiva en lugar de arrebatos impulsivos."
+      },
+      {
+        "question": "¿Cómo puede ayudar tomarse un respiro a controlar la ira?",
+        "answers": [
+          {
+            "answer": "Da tiempo para calmarse y pensar con claridad.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta la ira.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Impide que se afronte el problema.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hace que el problema desaparezca.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Hacer una pausa permite una mejor regulación emocional y reflexión."
+      },
+      {
+        "question": "¿A qué puede conducir una expresión sana de la ira?",
+        "answers": [
+          {
+            "answer": "Más conflictos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sentimientos reprimidos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Relaciones más sólidas y una comunicación más clara.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitación total de las emociones.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La expresión constructiva de la ira fomenta la comprensión y la resolución de problemas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Técnicas para el Manejo de la Ira a Largo Plazo",
+    "description": "<p>Manejar la ira no se trata de no volver a sentirla jamás, sino de desarrollar estrategias duraderas que te ayuden a responder de manera diferente con el tiempo. El manejo de la ira a largo plazo implica la autorreflexión regular, hábitos para reducir el estrés y una conciencia emocional constante. Prácticas como la meditación de atención plena, escribir un diario, el ejercicio físico y la terapia pueden ser de gran ayuda para procesar las emociones. Desarrollar la inteligencia emocional —comprender tus sentimientos y los de los demás— es clave para mantener la calma bajo presión. Con el tiempo, estas técnicas ayudan a modificar tus respuestas, mejorar tu salud mental y hacerte más resiliente. La ira puede seguir surgiendo, pero con las herramientas adecuadas, ya no te controla.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es un objetivo del manejo de la ira a largo plazo?",
+        "answers": [
+          {
+            "answer": "Suprimir todos los sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "No volver a sentir ira jamás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Responder a la ira de maneras más saludables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar todas las situaciones difíciles",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El objetivo no es eliminar la ira, sino manejarla de forma constructiva."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones puede ayudar a controlar la ira a largo plazo?",
+        "answers": [
+          {
+            "answer": "Ignorar tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reflexión y reconocimiento emocional regulares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Culpar a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gritar con más frecuencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El reconocimiento te ayuda a comprender y procesar tus emociones con el tiempo."
+      },
+      {
+        "question": "¿Cómo ayuda la atención plena a controlar la ira?",
+        "answers": [
+          {
+            "answer": "Te vuelve insensible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suprime los pensamientos negativos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la atención plena y la calma",
+            "isCorrect": true
+          },
+          {
+            "answer": "Genera más ira",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La atención plena te ayuda a estar presente y observar tus sentimientos sin reaccionar impulsivamente."
+      },
+      {
+        "question": "¿Qué papel juega la actividad física en el control de la ira?",
+        "answers": [
+          {
+            "answer": "Aumenta los niveles de estrés",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporciona una forma saludable de liberar la energía acumulada",
+            "isCorrect": true
+          },
+          {
+            "answer": "Distrae de los problemas para siempre",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La actividad física puede reducir el estrés y mejorar el estado de ánimo, lo que ayuda a controlar la ira."
+      },
+      {
+        "question": "¿Por qué es importante la inteligencia emocional en el manejo de la ira?",
+        "answers": [
+          {
+            "answer": "Elimina todas las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a comprender y responder mejor a los sentimientos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Impide la comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la impulsividad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La inteligencia emocional promueve respuestas reflexivas y empáticas ante situaciones emocionales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Superar los errores de pensamiento: Cultivando una mentalidad más sana",
+    "description": "<p>En un arrebato de ira, nuestros pensamientos pueden distorsionarse. Estas distorsiones —conocidas como errores de pensamiento o distorsiones cognitivas— pueden intensificar la ira y afectar negativamente nuestra percepción de las situaciones. Algunos errores de pensamiento comunes incluyen el pensamiento dicotómico (ver las cosas como completamente buenas o malas), la suposición de que se sabe lo que piensan los demás y la catastrofización (esperar el peor resultado posible).</p><p>Cuando caemos en estas trampas mentales, nuestra ira puede parecer justificada, incluso cuando no lo está. Reconocer y cuestionar estos errores es fundamental para la regulación emocional. Por ejemplo, en lugar de pensar: «Lo hicieron a propósito para enfadarme», podríamos preguntarnos: «¿Hay otra explicación para su comportamiento?». Este cambio nos permite responder con calma y razón en lugar de con frustración impulsiva.</p><p>Al identificar y corregir los errores de pensamiento, controlamos nuestras reacciones, mejoramos la comunicación y construimos relaciones más sanas. La toma de conciencia es el primer paso: una vez que identificas estos patrones mentales, puedes reformularlos y elegir respuestas más equilibradas y constructivas. Cambiar tu forma de pensar no siempre es fácil, pero es posible y muy poderoso.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo se conocen también los errores de pensamiento?",
+        "answers": [
+          {
+            "answer": "Procesos lógicos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hábitos emocionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Distorsiones cognitivas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reacciones conductuales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los errores de pensamiento se conocen comúnmente como distorsiones cognitivas, que son patrones de pensamiento irracionales o exagerados."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones es un ejemplo de pensamiento dicotómico?",
+        "answers": [
+          {
+            "answer": "\"Probablemente tenían una razón para lo que hicieron.\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"Siempre lo arruino todo.\"",
+            "isCorrect": true
+          },
+          {
+            "answer": "\"Hablaré con ellos e intentaré entender su punto de vista.\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"Tal vez exageré un poco.\"",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El pensamiento dicotómico implica ver las situaciones en términos absolutos, sin considerar la complejidad ni los matices."
+      },
+      {
+        "question": "¿Cuál es el peligro de \"leer la mente\" en situaciones de enojo?",
+        "answers": [
+          {
+            "answer": "Ayuda a clarificar los hechos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomenta la empatía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asume los pensamientos de los demás sin evidencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fortalece la comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Leer la mente es una distorsión cognitiva donde se cree saber lo que otra persona está pensando, a menudo de forma negativa, sin ninguna prueba."
+      },
+      {
+        "question": "¿Cómo se puede empezar a superar un error de pensamiento?",
+        "answers": [
+          {
+            "answer": "Ignorarlo y dejarlo pasar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Actuar inmediatamente impulsado por las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a los demás por cómo nos sentimos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cuestionar el pensamiento y buscar evidencia",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La mejor manera de gestionar los errores de pensamiento es cuestionando el pensamiento y considerando otras explicaciones más racionales."
+      },
+      {
+        "question": "¿Por qué es importante reconocer y corregir los errores de pensamiento?",
+        "answers": [
+          {
+            "answer": "Para tomar decisiones rápidas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para prolongar el enojo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para responder con mayor calma y reflexión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar la inteligencia emocional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer los errores de pensamiento te ayuda a hacer una pausa, reflexionar y elegir respuestas emocionales más saludables, especialmente cuando estás enojado."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Asertividad vs. Agresividad: Exprésate correctamente",
+    "description": "<p>Existe una delgada línea entre ser asertivo y ser agresivo. La asertividad implica expresar tus pensamientos, sentimientos y necesidades con honestidad y respeto. La agresión, por otro lado, implica expresar esas mismas cosas de una manera que falta al respeto o daña a los demás.</p><p>Aprender a ser asertivo te ayuda a comunicarte eficazmente sin reprimir tus emociones ni violar los límites de los demás. Significa decir \"no\" sin culpa, establecer límites y defenderte con calma. La agresión, en cambio, suele implicar gritos, culpas o comportamientos amenazantes que pueden dañar las relaciones y agravar los conflictos.</p><p>Ser asertivo fomenta la confianza, genera respeto y conduce a interacciones más sanas. Te permite manejar la ira sin perder el control ni reaccionar violentamente.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significa ser asertivo?",
+        "answers": [
+          {
+            "answer": "Controlar la conversación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Expresarse con respeto y claridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar conversaciones difíciles",
+            "isCorrect": false
+          },
+          {
+            "answer": "Acceder a mantener la paz",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad permite una expresión honesta respetando los derechos de los demás."
+      },
+      {
+        "question": "¿Qué comportamiento es un ejemplo de agresión?",
+        "answers": [
+          {
+            "answer": "Decir \"no\" educadamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pedir lo que se necesita con calma",
+            "isCorrect": false
+          },
+          {
+            "answer": "Gritar para conseguir lo que uno quiere",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compartir la opinión con respeto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La agresión implica un comportamiento agresivo u hostil hacia los demás."
+      },
+      {
+        "question": "¿Por qué la asertividad es útil para controlar la ira?",
+        "answers": [
+          {
+            "answer": "Evita todo conflicto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permite expresar la ira sin herir a los demás",
+            "isCorrect": true
+          },
+          {
+            "answer": "Oculta las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la tensión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad ayuda a comunicar las necesidades sin agresión."
+      },
+      {
+        "question": "¿Qué podría hacer una persona pasiva?",
+        "answers": [
+          {
+            "answer": "Establecer límites claros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hablar con firmeza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guardar silencio para evitar conflictos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Expresarse con seguridad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las personas pasivas suelen evitar expresar sus necesidades u opiniones."
+      },
+      {
+        "question": "¿Qué resultado es común con la comunicación asertiva?",
+        "answers": [
+          {
+            "answer": "Mayor comprensión mutua",
+            "isCorrect": true
+          },
+          {
+            "answer": "Relaciones dañadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pérdida de respeto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conflicto agravado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La asertividad promueve la claridad y el respeto en las interacciones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel del diálogo interno en el manejo de la ira: Reescribiendo tu diálogo interior",
+    "description": "<p>Nuestro diálogo interno —o autodiálogo— tiene un poderoso efecto en cómo experimentamos y respondemos a la ira. El autodiálogo negativo a menudo alimenta la frustración, con pensamientos como «¡No puedo creer que esto esté pasando!» o «¡Lo están haciendo a propósito!». Estas afirmaciones intensifican las emociones y dificultan mantener la calma.</p><p>Al tomar conciencia de tu autodiálogo y aprender a modificarlo, puedes cambiar tu estado emocional. Un autodiálogo positivo y realista, como «Puedo manejar esto con calma» o «No necesito tomármelo personalmente», ayuda a reducir la ira y promueve una sensación de control.</p><p>Reencuadrar tu diálogo interno no se trata de ignorar los problemas, sino de elegir pensamientos que favorezcan la paz en lugar del caos. Como cualquier habilidad, requiere práctica, pero marca una diferencia significativa en cómo manejas el estrés y la ira.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es el autodiálogo?",
+        "answers": [
+          {
+            "answer": "Conversaciones con otras personas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los pensamientos que te dices a ti mismo/a internamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Hablar en voz alta en público",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar conversaciones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El diálogo interno es tu diálogo interno que influye en cómo percibes y reaccionas ante las situaciones."
+      },
+      {
+        "question": "¿Cómo afecta el diálogo interno negativo a la ira?",
+        "answers": [
+          {
+            "answer": "Reduce la tensión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Te distrae del problema",
+            "isCorrect": false
+          },
+          {
+            "answer": "Intensifica las reacciones emocionales",
+            "isCorrect": true
+          },
+          {
+            "answer": "Calma el sistema nervioso",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El diálogo interno negativo alimenta la frustración y amplifica la ira."
+      },
+      {
+        "question": "¿Cuál es un ejemplo de diálogo interno positivo?",
+        "answers": [
+          {
+            "answer": "\"Siempre me tratan mal.\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"Puedo manejar esto sin enojarme.\"",
+            "isCorrect": true
+          },
+          {
+            "answer": "\"Este es el peor día de mi vida.\"",
+            "isCorrect": false
+          },
+          {
+            "answer": "\"¿Por qué siempre me pasa esto a mí?\"",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El diálogo interno positivo fomenta respuestas tranquilas y constructivas."
+      },
+      {
+        "question": "¿Cuál es el objetivo de reformular tu diálogo interno?",
+        "answers": [
+          {
+            "answer": "Adoptar una mentalidad más equilibrada y constructiva",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar pensar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Negar la realidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a otros con mayor eficacia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reformular te ayuda a pensar con claridad y a reducir la escalada emocional."
+      },
+      {
+        "question": "¿Cómo se puede lograr que el diálogo interno sea más positivo con el tiempo?",
+        "answers": [
+          {
+            "answer": "Ignorando todos los pensamientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Discutiendo con los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mediante la consciencia y la práctica constante",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fingiendo que todo está bien",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cambiar el diálogo interno requiere tiempo y esfuerzo, pero puede mejorar significativamente la regulación emocional."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Reconocer las señales de alerta temprana de la ira: Escucha a tu cuerpo y a tu mente",
+    "description": "<p>La ira no suele estallar de repente; se va acumulando, a menudo comenzando con señales sutiles. Reconocer estas señales de alerta temprana te permite intervenir antes de que la ira te domine.</p><p>Las señales físicas pueden incluir palpitaciones, mandíbula apretada, músculos tensos o piel enrojecida. Las señales emocionales y mentales pueden ser irritabilidad, impaciencia, pensamientos sarcásticos o el impulso de reaccionar violentamente. Aprender a prestar atención a estas señales te permite hacer una pausa, reflexionar y elegir una respuesta más saludable.</p><p>Cuanto antes detectes estas señales, más fácil será evitar que la ira se intensifique. Desarrollar esta conciencia es el primer paso para dominar tus respuestas emocionales.</p>",
+    "questions": [
+      {
+        "question": "¿Cuáles son las señales de alerta temprana de la ira?",
+        "answers": [
+          {
+            "answer": "Risas y bromas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Taquicardia, tensión, irritabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Somnolencia",
+            "isCorrect": false
+          },
+          {
+            "answer": "Excitación y alegría",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estas son señales físicas y emocionales comunes de que la ira está aumentando."
+      },
+      {
+        "question": "¿Por qué es importante reconocer la ira a tiempo?",
+        "answers": [
+          {
+            "answer": "Para expresarla con más fuerza",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar sentir nada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para hacer una pausa y responder con mayor eficacia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ignorarla por completo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Reconocer la ira a tiempo te permite controlarla antes de que se intensifique."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una señal física de advertencia de la ira?",
+        "answers": [
+          {
+            "answer": "Respiración tranquila",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puños apretados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pensamientos claros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Postura relajada",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La tensión física es una señal común de que la ira está aumentando."
+      },
+      {
+        "question": "¿Cuál es una señal mental de que la ira puede estar aumentando?",
+        "answers": [
+          {
+            "answer": "Pensamiento enfocado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sentir gratitud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ideas creativas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensamientos sarcásticos u hostiles",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los patrones mentales negativos suelen indicar agitación emocional."
+      },
+      {
+        "question": "¿Qué puedes hacer cuando notas los primeros signos de ira?",
+        "answers": [
+          {
+            "answer": "Discutir inmediatamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respirar hondo o alejarte",
+            "isCorrect": true
+          },
+          {
+            "answer": "Reprimir tus sentimientos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Culpar a alguien",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomar medidas proactivas ayuda a gestionar la ira de forma constructiva."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Influencia del consumo de sustancias en la ira y el control de los impulsos",
+    "description": "<p>El consumo de sustancias, incluyendo alcohol y drogas, puede afectar significativamente la capacidad de una persona para controlar sus impulsos y regular emociones como la ira. Estas sustancias alteran la química cerebral, reduciendo la inhibición y aumentando la reactividad emocional. Las personas bajo sus efectos pueden tener más dificultades para pensar con claridad, comunicarse eficazmente o resolver conflictos pacíficamente. El consumo prolongado de sustancias también puede agravar problemas emocionales subyacentes, haciendo que los arrebatos de ira sean más frecuentes e intensos. Comprender la relación entre el consumo de sustancias y la ira es clave para manejarlos de manera responsable.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo afecta normalmente el consumo de sustancias al manejo de la ira?",
+        "answers": [
+          {
+            "answer": "Reduce el estrés y la ira",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la toma de decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta el control de los impulsos y aumenta la reactividad emocional",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene ningún impacto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Sustancias como el alcohol reducen las inhibiciones, lo que dificulta el manejo de emociones como la ira."
+      },
+      {
+        "question": "¿Qué parte del cerebro se ve comúnmente afectada por el consumo de sustancias, lo que conlleva un control deficiente de los impulsos?",
+        "answers": [
+          {
+            "answer": "Tronco encefálico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Corteza prefrontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Lóbulo occipital",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cerebelo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La corteza prefrontal es responsable del juicio y el control de los impulsos, funciones que las sustancias pueden afectar."
+      },
+      {
+        "question": "¿Qué puede ocurrir cuando la ira se expresa bajo la influencia de sustancias?",
+        "answers": [
+          {
+            "answer": "Mejora de la comunicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resolución racional de conflictos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escalada y posible violencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disminución de la intensidad emocional",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las sustancias pueden aumentar la agresividad y reducir la capacidad de prever las consecuencias."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una estrategia saludable para controlar la ira durante la recuperación?",
+        "answers": [
+          {
+            "answer": "Evitar toda interacción social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Confiar únicamente en la fuerza de voluntad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Asistir a terapia o grupos de apoyo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los grupos de apoyo brindan herramientas para manejar las emociones y prevenir recaídas."
+      },
+      {
+        "question": "¿Por qué es importante abordar la ira y el consumo de sustancias simultáneamente?",
+        "answers": [
+          {
+            "answer": "Son problemas independientes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Uno solucionará el otro automáticamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "A menudo están interconectados y se retroalimentan",
+            "isCorrect": true
+          },
+          {
+            "answer": "La ira desaparece sin el consumo de sustancias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tratar ambos problemas simultáneamente garantiza una recuperación más completa y duradera."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al finalizar este curso de Manejo de la Ira, esperamos que la experiencia haya sido más que informativa: esperamos que haya sido transformadora. Comprender y manejar la ira no se trata de eliminar la emoción, sino de tomar el control, desarrollar la conciencia y elegir cómo responder en lugar de reaccionar.</p><p>A lo largo de este camino, has explorado las raíces de la ira, identificado tus desencadenantes personales, practicado técnicas de relajación y desarrollado estrategias de comunicación más saludables. Estas no son solo habilidades, sino herramientas para toda la vida que te empoderarán para crear relaciones más sólidas, mantener la paz interior y afrontar los desafíos de la vida con claridad y fortaleza.</p><p>La ira es una emoción natural, pero la forma en que la manejas puede moldear tu vida y tus relaciones. Cada momento de frustración o estrés es una oportunidad para detenerte, reflexionar y elegir un mejor camino: uno basado en la comprensión y el autocontrol.</p>",
+    "questions": []
+  }
+]

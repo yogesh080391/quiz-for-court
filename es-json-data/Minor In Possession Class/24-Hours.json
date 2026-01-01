@@ -1,0 +1,2796 @@
+[
+  {
+    "quiz_name": "Introducción",
+    "description": "<p>¡Comienza tu camino hacia decisiones más inteligentes y una vida más segura!</p><p>Ser adolescente o joven adulto trae consigo oportunidades emocionantes, pero también responsabilidades importantes. Una de ellas es comprender las consecuencias de la posesión y el consumo de alcohol antes de la edad legal. Precisamente por eso se creó este curso sobre posesión de alcohol por menores de edad: para ayudarte a tomar decisiones informadas y responsables que protejan tu futuro.</p><p>En las siguientes secciones, explorarás las leyes relacionadas con la posesión de alcohol por menores, cómo afecta el alcohol a tu cuerpo y juicio, y las posibles consecuencias legales, sociales y personales de las malas decisiones. También profundizaremos en estrategias para resistir la presión de grupo, manejar situaciones de riesgo y construir una vida basada en la integridad y la responsabilidad.</p><p>Al participar activamente en este curso y sus cuestionarios, adquirirás la conciencia y las herramientas para evitar errores costosos y mantenerte firme cuando más importa. Comencemos este camino hacia la responsabilidad, el respeto propio y las decisiones más inteligentes.</p>",
+    "questions": []
+  },
+  {
+    "quiz_name": "Comprender las leyes sobre posesión de alcohol por menores (MIP, por sus siglas en inglés)",
+    "description": "<p>Las leyes sobre posesión de alcohol por menores (MIP, por sus siglas en inglés) existen para disuadir el consumo de alcohol en menores de edad y promover un comportamiento seguro y legal entre los jóvenes. Estas leyes prohíben que cualquier persona menor de la edad legal para beber —generalmente 21 años en los EE. UU.— posea, compre o consuma alcohol. Esto incluye situaciones en las que un menor es sorprendido con una bebida alcohólica, se le encuentra alcohol en su vehículo o incluso se le realiza una prueba de alcoholemia y se detecta alcohol en su organismo. Las sanciones por MIP pueden incluir multas, servicio comunitario, programas educativos obligatorios e incluso la suspensión de la licencia de conducir.</p><p>Comprender estas leyes es fundamental porque las consecuencias van más allá de los castigos legales. Un cargo por MIP puede afectar la admisión a la universidad, las solicitudes de empleo y las becas. Es importante que los jóvenes sepan que \"simplemente tener una bebida en la mano\" o \"estar en una fiesta\" podría tener consecuencias legales. El conocimiento de la ley permite tomar mejores decisiones y ayuda a las personas a evitar acciones que podrían perjudicar su futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Qué significan las siglas MIP?",
+        "answers": [
+          {
+            "answer": "Menor en Penalización",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor en Posesión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor en Posesión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menor en Propiedad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "MIP significa Menor en Posesión, y se refiere a personas menores de la edad legal para beber que son encontradas con alcohol."
+      },
+      {
+        "question": "¿Cuál es una consecuencia legal común de una infracción por MIP?",
+        "answers": [
+          {
+            "answer": "Ascenso en el trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Educación obligatoria sobre el alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Descuento en la matrícula universitaria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión del derecho al voto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas infracciones por MIP resultan en la asistencia obligatoria a programas de educación o intervención sobre el alcohol."
+      },
+      {
+        "question": "¿Puede un menor ser acusado de MIP por tener alcohol en su vehículo?",
+        "answers": [
+          {
+            "answer": "Sí, si está a su alcance",
+            "isCorrect": true
+          },
+          {
+            "answer": "No, solo si lo están consumiendo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo con permiso de los padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si está estacionado en casa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La posesión puede incluir el alcohol presente en un vehículo, especialmente si el menor tiene acceso a él."
+      },
+      {
+        "question": "¿Por qué se aplican las leyes de posesión de alcohol por menores?",
+        "answers": [
+          {
+            "answer": "Para restringir los derechos de los menores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para enseñarles responsabilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para proteger la seguridad pública y reducir el consumo de alcohol en menores",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para reducir las solicitudes de ingreso a la universidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de posesión de alcohol por menores están diseñadas para disuadir el consumo de alcohol en menores y promover la seguridad pública."
+      },
+      {
+        "question": "¿Cómo puede afectar una acusación por posesión de alcohol por menores las oportunidades futuras?",
+        "answers": [
+          {
+            "answer": "Puede aumentar las posibilidades de obtener becas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Podría afectar negativamente las solicitudes de ingreso a la universidad o de empleo.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Resultará en un salario más alto.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene efectos a largo plazo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un cargo por posesión de alcohol siendo menor de edad puede aparecer en las verificaciones de antecedentes e influir en las decisiones de admisión o contratación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Los efectos del alcohol en el cerebro en desarrollo",
+    "description": "<p>El cerebro adolescente continúa desarrollándose hasta bien entrada la veintena. El alcohol puede interferir significativamente en este desarrollo, particularmente en las áreas responsables de la toma de decisiones, la memoria, el control de los impulsos y la regulación emocional. Cuando los menores consumen alcohol, este puede afectar la función cognitiva, alterar los patrones de sueño y reducir la capacidad de concentración o retención de información. Estos efectos son más pronunciados en los jóvenes porque sus cerebros se encuentran en una etapa crítica de crecimiento.</p><p>Los estudios han demostrado que el consumo repetido de alcohol durante la adolescencia puede provocar daños a largo plazo, aumentando el riesgo de adicción, bajo rendimiento académico y problemas de salud mental. También se relaciona con mayores tasas de conductas de riesgo, como la conducción temeraria o las relaciones sexuales sin protección. Comprender el impacto biológico del alcohol en el cerebro les brinda a los menores una visión más clara de lo que realmente está en juego, tanto ahora como en el futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué el alcohol es más dañino para los adolescentes que para los adultos?",
+        "answers": [
+          {
+            "answer": "Los adolescentes lo disfrutan más",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiene un sabor diferente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sus cerebros aún se están desarrollando",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beben más que los adultos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El cerebro adolescente aún está madurando, lo que lo hace más vulnerable a los efectos del alcohol."
+      },
+      {
+        "question": "¿Qué función cognitiva se ve afectada por el alcohol en los adolescentes?",
+        "answers": [
+          {
+            "answer": "Crecimiento del cabello",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fuerza muscular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Habilidades de escritura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Memoria y control de impulsos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "El alcohol afecta funciones cerebrales críticas, incluyendo la memoria y la regulación de impulsos."
+      },
+      {
+        "question": "¿Cuál es un riesgo a largo plazo del consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Mejor concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor riesgo de adicción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor probabilidad de dependencia al alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor toma de decisiones",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adolescentes que beben tienen más probabilidades de desarrollar dependencia al alcohol en la edad adulta."
+      },
+      {
+        "question": "¿Cómo afecta el alcohol al rendimiento académico en los adolescentes?",
+        "answers": [
+          {
+            "answer": "Mejora la motivación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Interfiere con el aprendizaje y la memoria",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejora la concentración",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de alcohol en adolescentes puede interferir con la capacidad de aprender y recordar información."
+      },
+      {
+        "question": "¿Qué área del cerebro es responsable de la toma de decisiones y se ve afectada por el alcohol?",
+        "answers": [
+          {
+            "answer": "Tronco encefálico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cerebelo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Corteza prefrontal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Lóbulo occipital",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La corteza prefrontal controla la toma de decisiones y es vulnerable a los efectos del alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Presión de grupo y consumo de alcohol",
+    "description": "<p>La presión de grupo influye significativamente en por qué los menores de edad pueden optar por consumir alcohol. Puede manifestarse de forma directa (cuando alguien te ofrece una bebida) o indirecta (cuando sientes la necesidad de encajar en una fiesta). Los adolescentes suelen desear ser aceptados por sus grupos sociales y pueden adoptar comportamientos de riesgo para evitar sentirse excluidos, incluso cuando esto contradice sus valores o su criterio.</p><p>Es fundamental comprender cómo reconocer y resistir la presión de grupo. Decir «no» con seguridad, tener una excusa preparada o evitar situaciones de alto riesgo pueden ser estrategias eficaces. También es importante rodearse de personas que respeten tus decisiones. La fortaleza reside en tomar decisiones acordes con tus valores, incluso si eso significa estar solo.</p>",
+    "questions": [
+      {
+        "question": "¿Qué es la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Presión de los profesores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Motivación intrínseca",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disciplina parental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Influencia de personas de tu edad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La presión de grupo se da cuando las personas se sienten influenciadas por sus pares para actuar de cierta manera."
+      },
+      {
+        "question": "¿Por qué los adolescentes suelen ceder ante la presión de grupo?",
+        "answers": [
+          {
+            "answer": "No entienden las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Quieren ser aceptados",
+            "isCorrect": true
+          },
+          {
+            "answer": "Disfrutan de las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Le tienen miedo al alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La aceptación y el miedo al rechazo son razones clave por las que los adolescentes ceden ante la influencia de sus pares."
+      },
+      {
+        "question": "¿Cuál es una respuesta saludable ante la presión de grupo?",
+        "answers": [
+          {
+            "answer": "Aceptar para encajar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar tus valores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Decir “no” e irse",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber poco",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantenerse firme e irse es una manera segura y responsable de manejar la presión."
+      },
+      {
+        "question": "¿Qué tipo de presión de grupo implica sentirse excluido?",
+        "answers": [
+          {
+            "answer": "Presión física",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión directa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión indirecta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Presión silenciosa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La presión de grupo indirecta se da cuando alguien se siente excluido a menos que se adapte."
+      },
+      {
+        "question": "¿Cuál es una buena manera de evitar situaciones de presión de grupo?",
+        "answers": [
+          {
+            "answer": "Ir a más fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tener una excusa preparada",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir a la multitud",
+            "isCorrect": false
+          },
+          {
+            "answer": "Esconder el teléfono",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Planificar las respuestas con anticipación puede ayudar a manejar y evitar la presión de grupo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias legales y personales del consumo de alcohol en menores",
+    "description": "<p>El consumo de alcohol en menores no se limita a una simple advertencia. Puede acarrear una amplia gama de consecuencias a corto y largo plazo, tanto legales como personales. Legalmente, los menores sorprendidos consumiendo alcohol pueden enfrentarse a cargos, multas, la pérdida del permiso de conducir o antecedentes penales. Estas consecuencias pueden perseguir a una persona durante años, apareciendo en verificaciones de antecedentes laborales, solicitudes de admisión universitaria o formularios de becas.</p><p>Además de los problemas legales, el consumo de alcohol en menores aumenta el riesgo de sufrir daños físicos, accidentes, bajo rendimiento académico y relaciones tensas. El alcohol afecta al juicio, lo que puede llevar a tomar malas decisiones como conducir bajo los efectos del alcohol o tener comportamientos peligrosos. Estas decisiones pueden cambiar vidas en un instante. Ser consciente de las verdaderas consecuencias ayuda a los menores a comprender que los riesgos superan con creces la emoción momentánea de beber.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia legal del consumo de alcohol en menores?",
+        "answers": [
+          {
+            "answer": "Obtener un diploma antes de tiempo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión de la licencia de conducir",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ascenso laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ganar un premio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una posible consecuencia legal del consumo de alcohol en menores de edad es la suspensión del permiso de conducir."
+      },
+      {
+        "question": "¿Qué puede afectar un antecedente penal por consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Rendimiento deportivo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Preferencias alimentarias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Predicciones meteorológicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Admisión universitaria",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las universidades pueden ver los antecedentes penales de forma negativa, lo que puede perjudicar las posibilidades de admisión."
+      },
+      {
+        "question": "¿Cómo afecta el alcohol a la toma de decisiones?",
+        "answers": [
+          {
+            "answer": "Mejora la claridad mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "La ralentiza y afecta al juicio",
+            "isCorrect": true
+          },
+          {
+            "answer": "Acelera el tiempo de reacción",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún impacto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta a las funciones cognitivas y a la capacidad de tomar decisiones."
+      },
+      {
+        "question": "¿Por qué los efectos del consumo de alcohol en menores de edad son a largo plazo?",
+        "answers": [
+          {
+            "answer": "Los adolescentes olvidan rápido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los antecedentes y las consecuencias perduran más allá del incidente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Es un recuerdo divertido",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se borra de tu expediente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las consecuencias legales y personales pueden perseguir a una persona durante años."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una consecuencia no legal del consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Recibir una multa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fortalecer las relaciones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Bajo rendimiento académico",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ganar becas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede afectar negativamente el rendimiento escolar y la concentración"
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tomar decisiones positivas y construir un futuro mejor",
+    "description": "<p>Cada decisión que tomas puede moldear tu futuro. En lo que respecta al alcohol y la presión social, aprender a decir \"no\" y mantenerte enfocado en tus metas es crucial. Tomar decisiones positivas no significa evitar la diversión, sino elegir actividades que se alineen con tus valores, tu seguridad y tus aspiraciones. Elegir no beber siendo menor de edad es una poderosa declaración de responsabilidad y respeto propio.</p><p>Puedes construir un futuro mejor rodeándote de compañeros que te apoyen, estableciendo metas y enfocándote en lo que realmente importa: ya sean los estudios, los deportes, tus pasiones creativas o tu trayectoria profesional. Las pequeñas decisiones tomadas con constancia a lo largo del tiempo tienen un gran impacto. Mantenerte comprometido con las buenas decisiones hoy sienta las bases para la vida que realmente deseas mañana.</p>",
+    "questions": [
+      {
+        "question": "¿A qué conduce tomar decisiones positivas?",
+        "answers": [
+          {
+            "answer": "Éxito y crecimiento a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aprobación social",
+            "isCorrect": false
+          },
+          {
+            "answer": "Diversión pasajera",
+            "isCorrect": false
+          },
+          {
+            "answer": "Problemas legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones positivas sientan las bases para futuras oportunidades."
+      },
+      {
+        "question": "¿Cómo demuestra fortaleza decir “no” al consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Te hace popular",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evita la diversión",
+            "isCorrect": false
+          },
+          {
+            "answer": "Refleja responsabilidad y autoestima",
+            "isCorrect": true
+          },
+          {
+            "answer": "Demuestra enojo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Decir “no” demuestra confianza y conciencia de los valores personales."
+      },
+      {
+        "question": "¿De quién deberías rodearte para tomar buenas decisiones?",
+        "answers": [
+          {
+            "answer": "Personas arriesgadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Personas fiesteras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desconocidos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Compañeros que te apoyan",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Rodearte de personas que apoyan tus valores ayuda a mantener hábitos positivos."
+      },
+      {
+        "question": "¿Por qué son importantes las pequeñas decisiones diarias?",
+        "answers": [
+          {
+            "answer": "No importan mucho",
+            "isCorrect": false
+          },
+          {
+            "answer": "Determinan tu peinado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crean hábitos y resultados a largo plazo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confunden a los demás",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tomar buenas decisiones de forma constante ayuda a forjar tu éxito futuro."
+      },
+      {
+        "question": "¿Cuál es una buena estrategia para mantenerse en el camino correcto?",
+        "answers": [
+          {
+            "answer": "Seguir las tendencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establecer metas personales y mantenerse enfocado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las metas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Buscar popularidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Mantenerse enfocado en las metas ayuda a resistir las distracciones y a tomar mejores decisiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Sanciones y multas legales por infracciones de posesión de alcohol por menores de edad",
+    "description": "<p>Las infracciones por posesión de alcohol por menores de edad (MIP, por sus siglas en inglés) conllevan graves sanciones legales, incluso para quienes cometen la primera infracción. En muchos estados, un infractor primerizo puede enfrentarse a multas de entre 100 y 500 dólares, servicio comunitario obligatorio, inscripción en programas de educación o desvío sobre el alcohol y la posible suspensión de la licencia de conducir. Las reincidencias suelen conllevar sanciones más severas, como multas más elevadas, suspensiones de licencia más prolongadas e incluso penas de cárcel en ciertas jurisdicciones.</p><p>Si bien una sola infracción puede parecer menor, el sistema legal trata el consumo de alcohol por menores de edad con seriedad debido a su potencial para causar daño al individuo y a la comunidad. Los jueces suelen utilizar las sanciones por MIP no solo como castigo, sino también como medio de educación y disuasión. Es fundamental comprender que los antecedentes penales, especialmente los relacionados con el alcohol, pueden perseguir a una persona hasta bien entrada la edad adulta. Respetar la ley ayuda a evitar estas sanciones y el estrés que conllevan.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la multa habitual por una primera infracción de MIP?",
+        "answers": [
+          {
+            "answer": "$5",
+            "isCorrect": false
+          },
+          {
+            "answer": "$50",
+            "isCorrect": false
+          },
+          {
+            "answer": "$100–$500",
+            "isCorrect": true
+          },
+          {
+            "answer": "$1,000",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las multas por primera infracción de posesión de alcohol siendo menor de edad (MIP, por sus siglas en inglés) generalmente se encuentran dentro de este rango, dependiendo del estado."
+      },
+      {
+        "question": "¿Cuál de las siguientes es una posible sanción por MIP?",
+        "answers": [
+          {
+            "answer": "Aumento en la devolución de impuestos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Servicio comunitario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Matrícula universitaria gratuita",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obtener un auto nuevo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los tribunales a menudo asignan horas de servicio comunitario como sanción por MIP."
+      },
+      {
+        "question": "¿Cómo se podría tratar una segunda infracción de MIP?",
+        "answers": [
+          {
+            "answer": "Ignorada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Multa reducida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sanciones más severas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo una advertencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las reincidencias generalmente resultan en consecuencias legales más severas."
+      },
+      {
+        "question": "¿Cuál es el propósito de las sanciones estrictas por MIP?",
+        "answers": [
+          {
+            "answer": "Para aumentar los ingresos estatales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para eliminar las fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir la delincuencia adulta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para educar y disuadir el consumo de alcohol en menores de edad",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La ley busca prevenir daños futuros fomentando mejores decisiones."
+      },
+      {
+        "question": "¿Se puede suspender la licencia de conducir por posesión de alcohol por menores de edad?",
+        "answers": [
+          {
+            "answer": "No, no está relacionado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, incluso si el menor no conducía",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo si se le sorprende conduciendo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo si se solicita",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos estados suspenden las licencias por posesión de alcohol por menores de edad, independientemente de si hubo un vehículo involucrado."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consecuencias a largo plazo de una condena por posesión de alcohol siendo menor de edad",
+    "description": "<p>Si bien muchos consideran que un cargo por posesión de alcohol siendo menor de edad es un problema pasajero, las consecuencias pueden tener efectos duraderos. Uno de los impactos más significativos a largo plazo es en los antecedentes penales, que pueden aparecer durante las verificaciones de antecedentes para la admisión a la universidad, solicitudes de empleo, prácticas profesionales y oportunidades de vivienda. Algunas instituciones educativas pueden denegar la admisión o revocar becas si se descubren delitos relacionados con el alcohol.</p><p>En el mercado laboral, los empleadores pueden ver las condenas por posesión de alcohol siendo menor de edad como una señal de falta de criterio o irresponsabilidad, incluso si se trató de un error puntual. En ciertos campos, especialmente aquellos relacionados con las fuerzas del orden, la atención médica o la educación, un historial limpio es un requisito indispensable. Aunque algunos estados permiten sellar o eliminar los antecedentes de los primeros delitos, este proceso no es automático y puede tardar años. Optar por evitar el alcohol hasta la mayoría de edad puede prevenir que un simple error afecte todo su futuro.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una de las principales consecuencias a largo plazo de una condena por posesión de alcohol siendo menor de edad?",
+        "answers": [
+          {
+            "answer": "Oportunidades de viaje gratuitas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Primas de seguro más altas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Exenciones fiscales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antecedentes penales",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Las condenas por posesión de alcohol siendo menor de edad (MIP, por sus siglas en inglés) pueden formar parte de los antecedentes penales permanentes de una persona."
+      },
+      {
+        "question": "¿Qué área de la vida puede verse afectada negativamente por una condena por MIP?",
+        "answers": [
+          {
+            "answer": "Solicitudes de empleo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Compras de supermercado",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resultados de videojuegos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Acceso al gimnasio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos empleadores realizan verificaciones de antecedentes y pueden preocuparse por un delito relacionado con el alcohol."
+      },
+      {
+        "question": "¿Pueden las becas verse afectadas por una condena por MIP?",
+        "answers": [
+          {
+            "answer": "No, no están relacionadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, especialmente si la beca tiene una cláusula de conducta",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo las becas deportivas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo las becas de posgrado",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas becas incluyen requisitos sobre comportamiento y situación legal."
+      },
+      {
+        "question": "¿Qué se requiere para eliminar un antecedente penal por posesión de alcohol siendo menor de edad (MIP, por sus siglas en inglés) en algunos estados?",
+        "answers": [
+          {
+            "answer": "Pagar otra multa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conseguir un empleo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un proceso formal de eliminación de antecedentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Cumplir 21 años",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Sellar o eliminar un antecedente penal a menudo requiere una solicitud legal y cumplir con los requisitos de elegibilidad."
+      },
+      {
+        "question": "¿Por qué un solo antecedente penal por MIP podría seguir siendo relevante años después?",
+        "answers": [
+          {
+            "answer": "Conduce a la jubilación obligatoria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conduce automáticamente a la cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede aparecer en las verificaciones de antecedentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Desaparece después de 30 días",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los cargos por MIP a menudo permanecen en el expediente y pueden influir en las oportunidades futuras."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Diferencias en las leyes sobre posesión de alcohol por menores según el estado",
+    "description": "<p>Si bien existen leyes sobre posesión de alcohol por menores en todo Estados Unidos, varían significativamente según el estado. Algunos estados tratan las infracciones por posesión de alcohol por menores como infracciones civiles (similares a una multa de tráfico), mientras que otros las clasifican como delitos menores. Las consecuencias también varían: un estado puede imponer solo multas, mientras que otro puede exigir servicio comunitario, clases obligatorias o incluso detención breve.</p><p>Además, existen excepciones en algunos estados. Por ejemplo, ciertas jurisdicciones permiten que los menores posean alcohol cuando están acompañados por un padre o tutor, o durante ceremonias religiosas. Algunos estados también ofrecen \"programas de desvío\" que permiten a un menor completar educación o asesoramiento a cambio de que se retiren los cargos. Es fundamental comprender las leyes locales: lo que es una infracción menor en un estado podría ser un delito grave en otro. El conocimiento de estas diferencias puede ayudar a los jóvenes a tomar decisiones informadas y evitar consecuencias no deseadas.</p>",
+    "questions": [
+      {
+        "question": "¿En qué se diferencian las leyes sobre posesión de alcohol por menores entre los estados?",
+        "answers": [
+          {
+            "answer": "Todos los estados los tratan igual.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Algunos no tienen leyes.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Las leyes y las sanciones varían de un estado a otro.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Las leyes federales prevalecen sobre las leyes estatales.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cada estado establece su propia clasificación legal y sanciones para la posesión de alcohol por menores de edad (MIP, por sus siglas en inglés)."
+      },
+      {
+        "question": "En algunos estados, ¿cuál es una excepción a las leyes sobre MIP?",
+        "answers": [
+          {
+            "answer": "Beber solo.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Posesión con supervisión parental.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber en propiedad escolar.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Con una identificación falsa.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Algunos estados permiten la posesión si un padre o tutor está presente."
+      },
+      {
+        "question": "¿Qué es un programa de desvío?",
+        "answers": [
+          {
+            "answer": "Un castigo para adultos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un proceso para ocultar la acusación a tus padres",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un programa que puede permitir la desestimación de los cargos tras su finalización",
+            "isCorrect": true
+          },
+          {
+            "answer": "Un descuento en viajes para estudiantes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de desvío tienen como objetivo educar y reformar, no castigar."
+      },
+      {
+        "question": "En algunos estados, ¿qué tipo de delito se considera posesión de alcohol siendo menor de edad (MIP)?",
+        "answers": [
+          {
+            "answer": "Delito grave",
+            "isCorrect": false
+          },
+          {
+            "answer": "Infracción civil o delito menor",
+            "isCorrect": true
+          },
+          {
+            "answer": "Delito federal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Infracción de estacionamiento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Dependiendo del estado, la posesión de alcohol siendo menor de edad puede considerarse un asunto civil o penal."
+      },
+      {
+        "question": "¿Por qué es importante conocer las leyes sobre posesión de alcohol por menores de edad en tu estado?",
+        "answers": [
+          {
+            "answer": "Para discutir con los profesores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evadir responsabilidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para impresionar a los amigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones informadas y legales",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Conocer las leyes locales ayuda a los menores a evitar errores con graves consecuencias."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel de las fuerzas del orden en los casos de posesión de alcohol por menores",
+    "description": "<p>Los agentes del orden desempeñan un papel crucial en la aplicación de las leyes sobre posesión de alcohol por menores y en la promoción de la seguridad pública. Sus responsabilidades incluyen identificar el consumo de alcohol por menores, emitir citaciones o realizar arrestos cuando sea necesario y garantizar la seguridad de todas las personas involucradas. Los agentes pueden estar presentes en eventos públicos, fiestas o patrullar zonas donde se sospeche que hay consumo de alcohol por menores. Si se encuentra a un menor en posesión de alcohol, incluso sin haberlo consumido, los agentes están autorizados a emprender acciones legales con base en las leyes estatales sobre posesión de alcohol por menores.</p><p>Además de hacer cumplir la ley, las fuerzas del orden también cumplen una función educativa. Algunos programas incluyen charlas de agentes en escuelas o centros comunitarios para educar a los jóvenes sobre los riesgos legales, físicos y sociales del consumo de alcohol por menores. Si bien su trabajo es hacer cumplir la ley, muchos agentes buscan prevenir la reincidencia alentando a los menores a tomar mejores decisiones en el futuro. Respetar su autoridad y comprender su función puede ayudar a fomentar comunidades más seguras y evitar problemas legales innecesarios.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una de las funciones principales de las fuerzas del orden en los casos de posesión de alcohol por menores?",
+        "answers": [
+          {
+            "answer": "Organizar fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporcionar alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Hacer cumplir las leyes y garantizar la seguridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar el comportamiento de menores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los agentes del orden público son responsables de hacer cumplir las leyes, incluidas las relacionadas con la posesión de alcohol por menores de edad."
+      },
+      {
+        "question": "¿Dónde podrían las fuerzas del orden público vigilar las infracciones por posesión de alcohol por menores de edad?",
+        "answers": [
+          {
+            "answer": "Bibliotecas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Eventos y fiestas públicas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Estacionamientos de supermercados",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tiendas de mascotas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los agentes suelen patrullar zonas donde es probable que se produzca consumo de alcohol por menores de edad."
+      },
+      {
+        "question": "¿Qué sucede si se sorprende a un menor con alcohol pero no lo ha consumido?",
+        "answers": [
+          {
+            "answer": "Nada",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aún puede enfrentar cargos por posesión de alcohol por menores de edad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Recibe un cupón de descuento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Es expulsado automáticamente de la escuela",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mera posesión, incluso sin haber bebido, puede tener consecuencias legales."
+      },
+      {
+        "question": "¿De qué otra manera contribuyen los agentes más allá de la aplicación de la ley en casos de posesión de alcohol por menores?",
+        "answers": [
+          {
+            "answer": "Actúan como DJ",
+            "isCorrect": false
+          },
+          {
+            "answer": "Distribuyen alcohol de forma segura",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aprueban permisos para fiestas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Educan a los jóvenes sobre los riesgos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Muchos agentes participan en programas de divulgación y prevención en la comunidad."
+      },
+      {
+        "question": "¿Por qué es importante comprender el papel de las fuerzas del orden?",
+        "answers": [
+          {
+            "answer": "Para debatir las leyes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evadir impuestos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar problemas legales innecesarios y mantenerse informado",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para ingresar a la policía",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Saber cómo operan las fuerzas del orden ayuda a las personas a tomar decisiones seguras y legales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Riesgos del consumo excesivo de alcohol y la intoxicación etílica",
+    "description": "<p>El consumo excesivo de alcohol se define como la ingesta de una gran cantidad de alcohol en un corto período de tiempo: generalmente 5 o más bebidas para los hombres y 4 o más para las mujeres en aproximadamente 2 horas. Este patrón de consumo es especialmente peligroso para los menores de edad, cuyos cuerpos aún se están desarrollando y tienen menor capacidad para metabolizar el alcohol. El consumo excesivo de alcohol aumenta drásticamente el riesgo de intoxicación etílica, que ocurre cuando las funciones vitales del cuerpo (respiración, ritmo cardíaco y regulación de la temperatura) comienzan a fallar debido a la ingesta excesiva de alcohol.</p><p>Los síntomas de la intoxicación etílica incluyen confusión, vómitos, convulsiones, respiración lenta o irregular y pérdida del conocimiento. Sin atención médica inmediata, puede provocar daño cerebral permanente o la muerte. Además del daño físico, el consumo excesivo de alcohol puede conducir a conductas de riesgo como relaciones sexuales sin protección, violencia, conducción bajo los efectos del alcohol y toma de decisiones imprudentes. Informarse e informar a los demás sobre estos riesgos es fundamental para prevenir tragedias y promover decisiones responsables con respecto al alcohol.</p>",
+    "questions": [
+      {
+        "question": "¿Qué se considera consumo excesivo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Beber agua rápidamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "4-5 o más bebidas alcohólicas en 2 horas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Beber una vez al mes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar refrescos en fiestas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo excesivo de alcohol se caracteriza por la ingesta rápida de varias bebidas en un corto período de tiempo."
+      },
+      {
+        "question": "¿Cuál es un riesgo médico grave del consumo excesivo de alcohol?",
+        "answers": [
+          {
+            "answer": "Deshidratación únicamente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Resfriado común",
+            "isCorrect": false
+          },
+          {
+            "answer": "Intoxicación por alcohol",
+            "isCorrect": true
+          },
+          {
+            "answer": "Quemaduras solares",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo excesivo de alcohol en poco tiempo puede sobrecargar la capacidad del cuerpo para funcionar correctamente."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un síntoma de intoxicación por alcohol?",
+        "answers": [
+          {
+            "answer": "Risa fuerte",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dolor de cabeza leve",
+            "isCorrect": false
+          },
+          {
+            "answer": "Respiración irregular",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumento del apetito",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La respiración irregular o lenta es una señal de alarma que requiere atención médica inmediata."
+      },
+      {
+        "question": "¿Por qué el consumo excesivo de alcohol es especialmente peligroso para los menores de edad?",
+        "answers": [
+          {
+            "answer": "Sus cerebros y cuerpos aún se están desarrollando.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Sus cuerpos procesan el alcohol más rápido.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lo disfrutan más.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Beben en grupos más grandes.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los menores de edad son más vulnerables a los efectos nocivos del alcohol debido a su desarrollo físico en curso."
+      },
+      {
+        "question": "¿Cómo puede afectar el consumo excesivo de alcohol al comportamiento?",
+        "answers": [
+          {
+            "answer": "Mejora la memoria.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la toma de decisiones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la toma de riesgos y las malas decisiones.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ayuda a estudiar.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo excesivo de alcohol reduce las inhibiciones y a menudo conduce a acciones peligrosas o lamentables."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Peligros de combinar alcohol con otras sustancias",
+    "description": "<p>Mezclar alcohol con otras sustancias —ya sean medicamentos recetados, de venta libre o sustancias ilegales— puede ser extremadamente peligroso e incluso mortal. El alcohol es un depresor, lo que significa que ralentiza la actividad cerebral y las funciones del sistema nervioso central. Al combinarse con otros depresores como los opioides o las benzodiacepinas (p. ej., Xanax), los efectos se intensifican, lo que puede provocar somnolencia extrema, respiración lenta, coma o la muerte.</p><p>Incluso combinar alcohol con estimulantes como la cocaína o las bebidas energéticas es arriesgado. Los estimulantes enmascaran los efectos sedantes del alcohol, haciendo que las personas se sientan menos ebrias de lo que realmente están, lo que lleva a un consumo excesivo y aumenta las probabilidades de intoxicación etílica o accidentes. Además, mezclar alcohol con medicamentos como antidepresivos, antihistamínicos o analgésicos puede provocar complicaciones de salud graves como daño hepático, náuseas, mareos o hemorragia interna.</p><p>Es importante leer las etiquetas de advertencia, seguir las instrucciones del médico y evitar el alcohol por completo al consumir sustancias que puedan interactuar con él. Comprender los peligros puede ayudar a prevenir emergencias médicas evitables y proteger su salud.</p>",
+    "questions": [
+      {
+        "question": "¿Por qué es peligroso mezclar alcohol con otros depresores?",
+        "answers": [
+          {
+            "answer": "Aumenta los niveles de energía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Puede provocar un paro respiratorio y un coma",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta el estado de alerta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la memoria",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Combinar alcohol con depresores puede ralentizar peligrosamente funciones corporales como la respiración."
+      },
+      {
+        "question": "¿Qué puede ocurrir al combinar alcohol con estimulantes?",
+        "answers": [
+          {
+            "answer": "Anula los efectos del alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Provoca mayor cansancio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enmascara la intoxicación, aumentando el riesgo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Previene la resaca",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los estimulantes enmascaran los efectos del alcohol, lo que lleva a las personas a beber más de lo que creen."
+      },
+      {
+        "question": "¿Qué tipo de medicamentos se deben evitar mezclar con alcohol?",
+        "answers": [
+          {
+            "answer": "Multivitaminas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Antidepresivos y analgésicos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ungüentos antibióticos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Cremas hidratantes para la piel",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos medicamentos pueden tener interacciones peligrosas con el alcohol, incluyendo un aumento de los efectos secundarios."
+      },
+      {
+        "question": "¿Cuál es una posible consecuencia de mezclar alcohol con medicamentos de venta libre como los antihistamínicos?",
+        "answers": [
+          {
+            "answer": "Mayor claridad mental",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor somnolencia y mareo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mejor respiración",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor inmunidad",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede intensificar los efectos sedantes de ciertos medicamentos de venta libre."
+      },
+      {
+        "question": "¿Qué se debe hacer siempre antes de beber alcohol mientras se está tomando algún medicamento?",
+        "answers": [
+          {
+            "answer": "Consulte a su farmacéutico o médico.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Pruébelo y vea qué sucede.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tome el medicamento solo con agua.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Espere unas horas y luego tómelo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Siempre consulte a un profesional para evitar interacciones perjudiciales."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Mitos y realidades sobre el consumo de alcohol",
+    "description": "<p>Existen muchos mitos sobre el alcohol que pueden generar malentendidos peligrosos, especialmente entre los jóvenes. Un mito común es que tomar café o una ducha fría puede \"quitarte la borrachera\". En realidad, solo el tiempo ayuda al cuerpo a metabolizar el alcohol. Nada acelera este proceso. Otro mito es que no te meterás en problemas si eres menor de edad y bebes en casa. Sin embargo, en muchos estados, esto todavía se considera una violación de las leyes sobre posesión de alcohol por menores, independientemente del lugar.</p><p>Algunos creen que la cerveza o el vino son más seguros que los licores fuertes. Pero la verdad es que todos los tipos de alcohol contienen etanol, el ingrediente intoxicante, y es la cantidad consumida, no el tipo, lo que determina el grado de embriaguez. Otros piensan que el alcohol mejora el estado de ánimo o ayuda a olvidar los problemas, pero con el tiempo puede provocar inestabilidad emocional, ansiedad y depresión. Conocer los hechos sobre el alcohol puede ayudarte a tomar decisiones más seguras e inteligentes y evitar caer en la desinformación.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es la única manera de recuperarse de la resaca?",
+        "answers": [
+          {
+            "answer": "Tomar una ducha fría",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tomar café",
+            "isCorrect": false
+          },
+          {
+            "answer": "Comer",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar que el cuerpo se recupere",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Solo el tiempo puede reducir los niveles de alcohol en sangre; otros métodos no aceleran el proceso."
+      },
+      {
+        "question": "¿Es legal que un menor beba en casa en todos los estados?",
+        "answers": [
+          {
+            "answer": "Sí, si un padre está presente",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, si nadie se entera",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, en muchos estados todavía se considera una infracción",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo si es cerveza",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes varían, pero en muchos estados, el consumo de alcohol por menores de edad es ilegal incluso en casa."
+      },
+      {
+        "question": "¿Influye el tipo de alcohol en el grado de intoxicación?",
+        "answers": [
+          {
+            "answer": "Sí, la cerveza siempre es más segura.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Sí, solo el licor te emborracha.",
+            "isCorrect": false
+          },
+          {
+            "answer": "No, depende de la cantidad de etanol que se consuma.",
+            "isCorrect": true
+          },
+          {
+            "answer": "No, el vino no es alcohol.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Todos los tipos de alcohol contienen etanol; lo que importa es la cantidad consumida."
+      },
+      {
+        "question": "¿Cuál es un mito sobre el alcohol y las emociones?",
+        "answers": [
+          {
+            "answer": "Puede empeorar la depresión.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a olvidar los problemas para siempre.",
+            "isCorrect": true
+          },
+          {
+            "answer": "A veces afecta el juicio.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conduce a la inestabilidad emocional con el tiempo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede adormecer los sentimientos temporalmente, pero no resuelve los problemas y puede empeorar las emociones con el tiempo."
+      },
+      {
+        "question": "¿Por qué es importante desmentir los mitos sobre el alcohol?",
+        "answers": [
+          {
+            "answer": "Para ganar debates",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para confundir a los demás",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para tomar decisiones informadas y seguras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para parecer inteligente en las fiestas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Conocer la verdad sobre el alcohol ayuda a evitar conductas de riesgo y malas decisiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Tomar decisiones responsables en entornos sociales",
+    "description": "<p>Las situaciones sociales, como fiestas, eventos escolares o reuniones con amigos, a veces pueden implicar presión de grupo o la presencia de alcohol. Estar en estos entornos no significa que tengas que tomar decisiones inseguras o ilegales. Tomar decisiones responsables comienza por conocer tus límites y prepararte para situaciones en las que otros puedan animarte a beber. Es importante recordar que decir \"no\" es una opción válida, y los verdaderos amigos respetarán tu decisión.</p><p>Tener un plan antes de asistir a eventos sociales puede ayudarte a mantener el control. Considera ir acompañado de un amigo de confianza, tener tu bebida a mano (incluso si es refresco o agua) o practicar cómo responder a las tácticas comunes de presión de grupo. Además, no tengas miedo de irte de una situación en la que te sientas incómodo o inseguro. Las decisiones responsables no siempre son las más populares, pero son las más inteligentes. Mantenerte firme en tus valores no solo te protege legalmente, sino que también ayuda a fortalecer tu confianza e integridad.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una forma de prepararse para un entorno social donde podría haber alcohol?",
+        "answers": [
+          {
+            "answer": "Evita comer antes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Lleva a un amigo de confianza o a alguien que te apoye",
+            "isCorrect": true
+          },
+          {
+            "answer": "Acepta todo para evitar conflictos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Guarda silencio pase lo que pase",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tener a alguien de confianza te ayuda a ser responsable y a evitar decisiones arriesgadas."
+      },
+      {
+        "question": "¿Qué debes hacer si alguien te presiona para que bebas?",
+        "answers": [
+          {
+            "answer": "Ceder para no llamar la atención",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aceptar solo una bebida",
+            "isCorrect": false
+          },
+          {
+            "answer": "Decir “no” e irte si es necesario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Retarlo a un juego de beber",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Decir “no” es tu derecho, y alejarte de la situación es una acción responsable."
+      },
+      {
+        "question": "¿Por qué es útil planificar con anticipación antes de ir a una fiesta?",
+        "answers": [
+          {
+            "answer": "Decidir qué bebidas probar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Averiguar qué reglas romper",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mantener el control y tomar decisiones seguras",
+            "isCorrect": true
+          },
+          {
+            "answer": "Impresionar a tus amigos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Planificar con anticipación puede ayudarte a manejar las presiones sociales de manera responsable."
+      },
+      {
+        "question": "¿Qué refleja sobre ti el tomar decisiones responsables en entornos sociales?",
+        "answers": [
+          {
+            "answer": "Confianza e integridad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Debilidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Popularidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Miedo a la diversión",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las decisiones responsables demuestran fortaleza de carácter y valores."
+      },
+      {
+        "question": "Si te sientes inseguro/a en un evento social, ¿qué debes hacer?",
+        "answers": [
+          {
+            "answer": "Esconderte en un rincón",
+            "isCorrect": false
+          },
+          {
+            "answer": "Enfrentarte a todos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Irte de la situación inmediatamente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Quedarte e intentar integrarte",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Tu seguridad siempre debe ser tu máxima prioridad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender el impacto de las redes sociales en el consumo de sustancias",
+    "description": "<p>Las redes sociales influyen poderosamente en cómo las personas, especialmente los adolescentes y los jóvenes adultos, perciben el consumo de alcohol y drogas. Plataformas como Instagram, TikTok y Snapchat suelen mostrar contenido que glorifica o normaliza el consumo de alcohol, las fiestas o las conductas de riesgo en menores de edad. Cuando las personas ven a sus pares o a personas influyentes bebiendo y divirtiéndose, pueden tener la falsa impresión de que estas conductas son seguras, comunes o sin consecuencias.</p><p>Sin embargo, la mayoría del contenido en redes sociales no muestra las consecuencias reales, como problemas legales, riesgos para la salud o repercusiones emocionales. Esta visión filtrada puede llevar a comparaciones poco saludables, presión social e incluso FOMO (miedo a perderse algo), lo que dificulta decir \"no\". Es importante recordar que lo que se ve en línea a menudo está exagerado o preparado. Ser crítico con el contenido y consciente de su influencia puede ayudar a resistir la presión y a tomar mejores decisiones en la vida real que se alineen con tus objetivos.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo suelen representar las redes sociales el consumo de sustancias?",
+        "answers": [
+          {
+            "answer": "Tan peligroso e ilegal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tan aburrido y poco interesante",
+            "isCorrect": false
+          },
+          {
+            "answer": "Tan divertido y sin consecuencias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Como algo que solo hacen los adultos",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchas publicaciones glorifican el consumo de alcohol o drogas, ignorando los riesgos que conlleva."
+      },
+      {
+        "question": "¿Cuál es uno de los peligros de ver contenido relacionado con el alcohol en las redes sociales?",
+        "answers": [
+          {
+            "answer": "Mejora en la toma de decisiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disminución del interés por socializar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor conocimiento de la ley",
+            "isCorrect": false
+          },
+          {
+            "answer": "Presión para participar en comportamientos de riesgo",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Ver a otros participando en comportamientos de riesgo puede influir en las personas para que hagan lo mismo."
+      },
+      {
+        "question": "¿Qué es el FOMO en relación con las redes sociales?",
+        "answers": [
+          {
+            "answer": "Una nueva aplicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Miedo a perderse algo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Una herramienta de redes sociales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Un término legal",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El FOMO puede llevar a las personas a tomar decisiones que de otro modo no tomarían, solo para sentirse incluidas."
+      },
+      {
+        "question": "¿Por qué deberías tener cuidado con las publicaciones relacionadas con el alcohol en las redes sociales?",
+        "answers": [
+          {
+            "answer": "Son ilegales.",
+            "isCorrect": false
+          },
+          {
+            "answer": "A menudo ocultan las consecuencias reales.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Siempre muestran la verdad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son solo para adultos.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La mayoría de las publicaciones no muestran las consecuencias negativas del consumo de sustancias."
+      },
+      {
+        "question": "¿Cómo puedes protegerte de la influencia de las redes sociales en el consumo de sustancias?",
+        "answers": [
+          {
+            "answer": "Ignorar todas las publicaciones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Dejar de usar internet.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pensar críticamente y ser fiel a tus valores.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Seguir todas las tendencias.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Ser consciente de la influencia y elegir tu propio camino te ayuda a tomar mejores decisiones."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel de la familia y el apoyo comunitario en la prevención de delitos relacionados con la posesión de alcohol por menores",
+    "description": "<p>La familia y la comunidad desempeñan un papel fundamental en la prevención del consumo de alcohol en menores y los delitos relacionados con la posesión de alcohol por menores (MIP, por sus siglas en inglés). Los adolescentes que se sienten apoyados por sus padres, tutores, maestros y líderes comunitarios tienen menos probabilidades de involucrarse en conductas de riesgo. Las conversaciones abiertas y honestas sobre las consecuencias del consumo de alcohol en menores pueden sentar las bases para tomar decisiones responsables. Cuando las familias establecen reglas claras, brindan supervisión y dan ejemplo de conductas saludables, ayudan a los jóvenes a desarrollar hábitos positivos y a resistir la presión de grupo.</p><p>Los programas comunitarios, como los centros juveniles, los grupos de mentoría, las actividades escolares y las campañas de concientización pública, también contribuyen a la prevención. Cuando los jóvenes participan en actividades significativas y sienten que pertenecen a un grupo, es menos probable que recurran al alcohol o a otras sustancias para buscar validación o una vía de escape. Se requiere un esfuerzo colectivo para crear entornos donde los jóvenes se sientan vistos, valorados y alentados a mantenerse en un camino saludable.</p>",
+    "questions": [
+      {
+        "question": "¿De qué manera pueden las familias ayudar a prevenir los delitos relacionados con la posesión de alcohol por menores?",
+        "answers": [
+          {
+            "answer": "Ignorar el tema por completo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Permitir el consumo moderado de alcohol en casa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Darles a los adolescentes total libertad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Establecer reglas claras y tener conversaciones abiertas",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La comunicación y los límites son esenciales para ayudar a los adolescentes a evitar conductas de riesgo."
+      },
+      {
+        "question": "¿Cómo ayudan los programas comunitarios a prevenir el consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Manteniendo a los jóvenes ocupados con entretenimiento",
+            "isCorrect": false
+          },
+          {
+            "answer": "Brindando participación y apoyo significativos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aplicando castigos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislando a los adolescentes de sus pares",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La participación en actividades comunitarias positivas les da a los jóvenes un sentido de propósito y pertenencia."
+      },
+      {
+        "question": "¿Qué efecto pueden tener las relaciones de apoyo en el comportamiento de los adolescentes?",
+        "answers": [
+          {
+            "answer": "Mayor presión de grupo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Incentivar a romper las reglas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayor capacidad para resistir decisiones arriesgadas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor deseo de rebelarse",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los entornos de apoyo empoderan a los adolescentes para tomar decisiones inteligentes y responsables."
+      },
+      {
+        "question": "¿Por qué es importante que los adultos den ejemplo de comportamientos saludables?",
+        "answers": [
+          {
+            "answer": "Ayuda a generar confianza y orientación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Demuestra que las reglas no se aplican",
+            "isCorrect": false
+          },
+          {
+            "answer": "Los adolescentes ignoran las acciones de los adultos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desincentiva la comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los adultos que dan ejemplo de comportamientos saludables sirven de modelo a los adolescentes."
+      },
+      {
+        "question": "¿Cuál es el beneficio general de la participación de la familia y la comunidad en la vida de un adolescente?",
+        "answers": [
+          {
+            "answer": "Mayor libertad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor presión académica",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor riesgo de infracciones a las normas de participación juvenil y mejor toma de decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Menor necesidad de comunicación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Un sólido sistema de apoyo fomenta un comportamiento más seguro y la toma de decisiones informadas."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Cómo las fuerzas del orden identifican las infracciones por posesión de alcohol por menores",
+    "description": "<p>Los agentes del orden están capacitados para identificar y abordar las infracciones por posesión de alcohol por menores mediante diversos métodos. Las tácticas comunes incluyen realizar controles de cumplimiento en eventos públicos, supervisar fiestas o reuniones y responder a quejas por ruido o actividades sospechosas. Los agentes también pueden patrullar zonas conocidas por el consumo de alcohol por menores, como parques, playas o campus universitarios. En muchos casos, se utilizan controles de identificación para verificar la edad y determinar si la posesión o el consumo de alcohol es ilegal.</p><p>Los agentes también están capacitados para detectar signos de intoxicación, como dificultad para hablar, olor a alcohol, inestabilidad o comportamiento inapropiado. En algunas jurisdicciones, las fuerzas del orden pueden colaborar con escuelas o grupos comunitarios para ofrecer programas de prevención y educar a los jóvenes sobre las consecuencias legales del consumo de alcohol por menores. Si bien el objetivo es hacer cumplir la ley, muchos agentes también buscan proteger a los jóvenes orientándolos hacia opciones y recursos más saludables.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una forma en que las fuerzas del orden detectan las infracciones por posesión de alcohol por menores?",
+        "answers": [
+          {
+            "answer": "Usar detectores de mentiras",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ignorar reuniones públicas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Realizar controles de cumplimiento y patrullas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Confiar únicamente en las denuncias",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los agentes suelen inspeccionar lugares y eventos públicos en busca de indicios de consumo de alcohol por menores de edad."
+      },
+      {
+        "question": "¿Cuál es una señal de comportamiento común que los agentes buscan al identificar a menores intoxicados?",
+        "answers": [
+          {
+            "answer": "Comportamiento silencioso",
+            "isCorrect": false
+          },
+          {
+            "answer": "Habla arrastrada o movimientos inestables",
+            "isCorrect": true
+          },
+          {
+            "answer": "Postura correcta",
+            "isCorrect": false
+          },
+          {
+            "answer": "Leer en silencio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos son indicadores claros de posible intoxicación."
+      },
+      {
+        "question": "¿Por qué los agentes solicitan identificaciones en casos sospechosos de consumo de alcohol por menores?",
+        "answers": [
+          {
+            "answer": "Confiscarlas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Imponer multas aleatorias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Verificar la edad y determinar la legalidad de la posesión",
+            "isCorrect": true
+          },
+          {
+            "answer": "Rastrear los hábitos personales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los controles de identificación ayudan a las fuerzas del orden a confirmar si una persona tiene la edad legal para beber."
+      },
+      {
+        "question": "¿Cuál es otro objetivo de las fuerzas del orden además de castigar a los menores infractores por consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Cumplir con las cuotas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Fomentar la rebeldía",
+            "isCorrect": false
+          },
+          {
+            "answer": "Infundir miedo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proteger a los jóvenes y ofrecer orientación",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Muchos agentes buscan educar y orientar a los jóvenes hacia comportamientos más seguros."
+      },
+      {
+        "question": "¿Dónde podrían los agentes concentrar sus patrullas para prevenir el consumo de alcohol en menores?",
+        "answers": [
+          {
+            "answer": "Edificios de oficinas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Centros para personas mayores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Zonas de fiesta o reuniones públicas conocidas",
+            "isCorrect": true
+          },
+          {
+            "answer": "Solo bibliotecas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos son lugares comunes para el consumo de alcohol en menores y las infracciones por consumo de alcohol en menores."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El impacto social y financiero del consumo de alcohol en menores de edad en las comunidades",
+    "description": "<p>El consumo de alcohol en menores de edad no solo afecta al individuo, sino a comunidades enteras. Socialmente, puede provocar un aumento de conductas de riesgo, lesiones, abandono escolar y tensiones en las relaciones familiares. Cuando los jóvenes consumen alcohol, a menudo se ejerce una presión adicional sobre los servicios de emergencia locales, hospitales, escuelas y fuerzas del orden. Estas instituciones pueden necesitar destinar más recursos para responder a accidentes, actos de violencia o vandalismo relacionados con el alcohol.</p><p>Financieramente, el consumo de alcohol en menores de edad genera mayores costos para la comunidad en forma de gastos sanitarios, cargas para el sistema judicial, daños a la propiedad y esfuerzos de prevención. Por ejemplo, el tratamiento de lesiones y delitos relacionados con el alcohol puede resultar muy costoso para los contribuyentes. Los gobiernos locales también pueden tener que invertir más en programas de concienciación pública y recursos educativos para reducir el consumo de alcohol en menores. Al prevenir el consumo de alcohol en menores, las comunidades no solo protegen a los jóvenes, sino que también promueven la seguridad, ahorran dinero y fortalecen la estructura social.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una consecuencia social del consumo de alcohol en menores de edad en las comunidades?",
+        "answers": [
+          {
+            "answer": "Menores tasas de abandono escolar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejor comunicación familiar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumento de conductas de riesgo y lesiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor empleo juvenil",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El consumo de alcohol en menores de edad suele conllevar acciones que ponen en peligro la salud y la seguridad."
+      },
+      {
+        "question": "¿Cómo afecta el consumo de alcohol en menores de edad a los servicios de emergencia locales?",
+        "answers": [
+          {
+            "answer": "Reduce su carga de trabajo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a capacitar a los profesionales",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene ningún efecto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Implica una mayor presión y demanda de recursos",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Responder a incidentes relacionados con el alcohol aumenta la carga de trabajo de los servicios de emergencia."
+      },
+      {
+        "question": "¿Cuál es el impacto financiero del consumo de alcohol en menores de edad en las comunidades?",
+        "answers": [
+          {
+            "answer": "Costos reducidos de concientización pública",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor necesidad de programas educativos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayores gastos para los sistemas de salud y legal",
+            "isCorrect": true
+          },
+          {
+            "answer": "Mayor financiamiento para eventos de entretenimiento",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los problemas relacionados con el alcohol aumentan el costo del tratamiento médico, la aplicación de la ley y los programas de prevención."
+      },
+      {
+        "question": "¿Por qué las comunidades podrían invertir en programas de prevención del consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Para fomentar el consumo responsable de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para reducir costos y promover la seguridad pública",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar castigar a los infractores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para aumentar la delincuencia juvenil",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La prevención ayuda a minimizar las consecuencias sociales y financieras negativas."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un resultado positivo de la prevención del consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Menor participación comunitaria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Estándares de seguridad más bajos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reducción de costos legales y médicos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumento de las ventas de alcohol",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Cuando disminuye el consumo de alcohol en menores de edad, las comunidades gastan menos en sus consecuencias."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Consumo de alcohol en menores y su relación con otros delitos",
+    "description": "<p>El consumo de alcohol en menores suele estar vinculado a otras formas de conducta delictiva, especialmente cuando el alcohol afecta el juicio y reduce las inhibiciones. Muchos delitos relacionados con el alcohol cometidos por menores incluyen vandalismo, agresión, robo, conducir bajo los efectos del alcohol y alteración del orden público. Incluso las infracciones menores, como la embriaguez pública o el incumplimiento del toque de queda, pueden tener graves consecuencias legales y generar antecedentes penales.</p><p>El consumo de alcohol también puede hacer que los jóvenes sean más vulnerables a ser víctimas de delitos o a participar en actividades peligrosas que de otro modo evitarían. La presión de grupo, el pensamiento alterado y el deseo de encajar pueden llevar a los jóvenes a infringir leyes que normalmente no considerarían. Reconocer cómo el alcohol puede desencadenar otras conductas delictivas subraya la importancia de la educación, el apoyo y las decisiones responsables. Prevenir el consumo de alcohol en menores es clave para reducir no solo las infracciones por posesión de alcohol siendo menor de edad, sino también una amplia gama de delitos relacionados.</p>",
+    "questions": [
+      {
+        "question": "¿Cómo puede el consumo de alcohol en menores conducir a otros delitos?",
+        "answers": [
+          {
+            "answer": "Deteriora el juicio y aumenta las conductas de riesgo.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Fortalece la concentración y la atención.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora la capacidad de tomar decisiones.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a desarrollar el liderazgo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol reduce las inhibiciones, lo que aumenta la probabilidad de tomar malas decisiones e infringir la ley."
+      },
+      {
+        "question": "¿Cuál de los siguientes delitos se asocia comúnmente con el consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Fraude fiscal",
+            "isCorrect": false
+          },
+          {
+            "answer": "Vandalismo",
+            "isCorrect": true
+          },
+          {
+            "answer": "Malversación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Falsificación",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Actos como el vandalismo, las agresiones y los disturbios públicos suelen estar relacionados con el consumo de alcohol."
+      },
+      {
+        "question": "¿Qué riesgos corren los menores de edad que consumen alcohol, además de cometer delitos?",
+        "answers": [
+          {
+            "answer": "Estar más alerta en la escuela",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ser víctima de un delito",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ganarse la confianza de las fuerzas del orden",
+            "isCorrect": false
+          },
+          {
+            "answer": "Obtener recompensas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los jóvenes bajo los efectos del alcohol o las drogas tienen más probabilidades de ser víctimas de abuso o sufrir daños."
+      },
+      {
+        "question": "¿Por qué el alcohol podría llevar a los jóvenes a cometer delitos que normalmente no considerarían?",
+        "answers": [
+          {
+            "answer": "El alcohol les ayuda a pensar con más claridad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aumenta la inhibición y la percepción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta su juicio y su sentido de las consecuencias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Los hace más responsables",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol puede influir en decisiones que van en contra de los valores habituales de una persona."
+      },
+      {
+        "question": "¿Qué beneficio tiene reducir el consumo de alcohol en menores de edad en relación con la delincuencia?",
+        "answers": [
+          {
+            "answer": "Mayor presión de grupo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mayores tasas de arresto",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor participación comunitaria",
+            "isCorrect": false
+          },
+          {
+            "answer": "Menor actividad delictiva juvenil",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La prevención del consumo de alcohol en menores de edad reduce los delitos relacionados con el alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "El papel del alcohol en la conducción bajo los efectos del alcohol y los accidentes mortales",
+    "description": "<p>El alcohol afecta significativamente la capacidad de una persona para conducir de forma segura, independientemente de su edad. En el caso de los menores de edad, que a menudo carecen de experiencia al volante, incluso pequeñas cantidades de alcohol pueden reducir drásticamente el tiempo de reacción, la coordinación y la capacidad de tomar decisiones. En muchos estados, los conductores menores de edad con cualquier cantidad detectable de alcohol en sangre pueden ser considerados legalmente incapacitados para conducir debido a las leyes de tolerancia cero. Esto significa que pueden enfrentar cargos penales incluso si su nivel de alcoholemia (alcoholemia) es inferior al límite legal para adultos.</p><p>Las estadísticas muestran consistentemente una fuerte relación entre el alcohol y los accidentes de tráfico mortales, especialmente entre los jóvenes. Los accidentes relacionados con el alcohol son una de las principales causas de muerte entre los adolescentes en Estados Unidos. Estos incidentes a menudo no solo perjudican al conductor ebrio, sino que también pueden lesionar o matar a pasajeros, peatones u otros conductores. Comprender los riesgos mortales de conducir bajo los efectos del alcohol es crucial para prevenir desenlaces trágicos y evitables, y para promover la toma de decisiones responsables.</p>",
+    "questions": [
+      {
+        "question": "¿Qué efecto tiene el alcohol en la capacidad de un menor para conducir?",
+        "answers": [
+          {
+            "answer": "Mejora el tiempo de reacción",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora el juicio",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reduce la coordinación y ralentiza el tiempo de reacción",
+            "isCorrect": true
+          },
+          {
+            "answer": "No tiene efecto",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El alcohol afecta las capacidades físicas y mentales esenciales para una conducción segura."
+      },
+      {
+        "question": "¿Qué tipo de leyes tienen muchos estados con respecto al consumo de alcohol y la conducción en menores de edad?",
+        "answers": [
+          {
+            "answer": "Leyes de tolerancia flexible",
+            "isCorrect": false
+          },
+          {
+            "answer": "Leyes de tolerancia cero",
+            "isCorrect": true
+          },
+          {
+            "answer": "Políticas de indulgencia para menores",
+            "isCorrect": false
+          },
+          {
+            "answer": "No existen leyes que se apliquen a los menores",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las leyes de tolerancia cero significan que cualquier cantidad detectable de alcohol en el organismo de un menor puede conllevar cargos."
+      },
+      {
+        "question": "¿Qué grupo corre mayor riesgo en accidentes relacionados con el alcohol?",
+        "answers": [
+          {
+            "answer": "Personas mayores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Adolescentes",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conductores de camiones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ciclistas",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estadísticamente, los adolescentes tienen mayor probabilidad de verse involucrados en accidentes mortales cuando el alcohol es un factor."
+      },
+      {
+        "question": "¿Por qué son tan peligrosos los accidentes de tráfico relacionados con el alcohol?",
+        "answers": [
+          {
+            "answer": "Suelen ocurrir en aparcamientos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Rara vez involucran a otras personas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "A menudo provocan lesiones graves o la muerte.",
+            "isCorrect": true
+          },
+          {
+            "answer": "En su mayoría son inofensivos.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los accidentes relacionados con el alcohol frecuentemente resultan en la pérdida de vidas o lesiones graves."
+      },
+      {
+        "question": "¿Cuál es una manera de ayudar a prevenir la conducción bajo los efectos del alcohol entre los menores?",
+        "answers": [
+          {
+            "answer": "Fomentar más fiestas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retrasar la obtención del permiso de conducir.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Educar sobre las consecuencias y las decisiones responsables.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Permitir que los menores beban en casa.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La concienciación y la educación preventiva reducen las conductas de riesgo como conducir bajo los efectos del alcohol."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Sentencias Alternativas y Programas de Desvío para Menores",
+    "description": "<p>Cuando se acusa a menores de edad de delitos relacionados con el alcohol, como la posesión de alcohol por menores (MIP, por sus siglas en inglés), muchos estados y comunidades ofrecen opciones de sentencias alternativas conocidas como programas de desvío. Estos programas están diseñados para ayudar a los jóvenes a aprender de sus errores sin que les queden antecedentes penales que puedan afectar su futuro. El desvío suele incluir clases educativas obligatorias, servicio comunitario, asesoramiento o tratamiento por abuso de sustancias. Al completar el programa con éxito, los cargos pueden ser retirados o eliminados del registro.</p><p>Estos programas se centran en la rehabilitación en lugar del castigo, ayudando a los menores a comprender los peligros del consumo indebido de alcohol y promoviendo decisiones más saludables para el futuro. También buscan reducir la reincidencia abordando las razones subyacentes del comportamiento, como la presión de grupo o las dificultades emocionales. La participación en un programa de desvío demuestra la voluntad de asumir la responsabilidad y aprender de la experiencia, brindando a los menores una segunda oportunidad sin consecuencias legales a largo plazo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el propósito principal de un programa de desvío para menores?",
+        "answers": [
+          {
+            "answer": "Para aumentar el castigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para generar antecedentes penales para menores",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para promover la rehabilitación y prevenir la reincidencia",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para retrasar los procedimientos judiciales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de desvío ayudan a los menores a aprender de sus errores y evitar futuras infracciones."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones se incluye comúnmente en un programa de desvío?",
+        "answers": [
+          {
+            "answer": "Cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Trabajo de reparto de alcohol",
+            "isCorrect": false
+          },
+          {
+            "answer": "Clases de educación y servicio comunitario",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar la infracción",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos programas utilizan métodos constructivos para fomentar el crecimiento personal."
+      },
+      {
+        "question": "¿Qué beneficio ofrece completar con éxito un programa de desvío?",
+        "answers": [
+          {
+            "answer": "Una multa mayor",
+            "isCorrect": false
+          },
+          {
+            "answer": "Eliminación de antecedentes o retirada de cargos",
+            "isCorrect": true
+          },
+          {
+            "answer": "Antecedentes penales permanentes",
+            "isCorrect": false
+          },
+          {
+            "answer": "Suspensión automática de la licencia",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Muchos programas permiten borrar los antecedentes si el menor cumple con todos los requisitos."
+      },
+      {
+        "question": "¿En qué se diferencian los programas de desvío de las sentencias tradicionales?",
+        "answers": [
+          {
+            "answer": "Implican penas más severas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se centran en la rehabilitación en lugar del castigo.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Requieren capacitación policial.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Son solo para adultos.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "El desvío busca ayudar a los menores a aprender y evitar futuros delitos."
+      },
+      {
+        "question": "¿Qué suele demostrar la participación en un programa de desvío?",
+        "answers": [
+          {
+            "answer": "Desafío a la ley.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Deseo de evadir la responsabilidad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Disposición a asumir la responsabilidad y crecer.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Preferencia por procesos judiciales más largos.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Inscribirse y completar un programa demuestra madurez y responsabilidad."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Importancia de la rehabilitación y la consejería para el abuso de sustancias",
+    "description": "<p>La rehabilitación y la consejería son herramientas esenciales para abordar el abuso de sustancias, especialmente entre menores de edad. Estos sistemas de apoyo van más allá del simple castigo por el consumo de alcohol en menores; se centran en sanar las causas profundas del consumo de sustancias y prevenir el abuso futuro. Los programas de rehabilitación suelen incluir terapia individual o grupal, talleres educativos y planes de bienestar para ayudar a los jóvenes a desarrollar habilidades de afrontamiento y resiliencia.</p><p>La consejería brinda a los menores un espacio seguro para hablar abiertamente sobre sus dificultades, ya sean la presión de grupo, problemas familiares, preocupaciones de salud mental o estrés. Un consejero profesional puede ayudar a identificar los desencadenantes y enseñar maneras más saludables de manejar las emociones. A diferencia del castigo, que puede generar vergüenza o resistencia, la rehabilitación y la consejería empoderan a los jóvenes para realizar cambios duraderos en su comportamiento, mentalidad y decisiones. La recuperación a largo plazo comienza con la comprensión, no con el juicio.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el enfoque principal de los programas de rehabilitación para el abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Sanar las causas profundas y prevenir el abuso futuro",
+            "isCorrect": true
+          },
+          {
+            "answer": "Rendimiento académico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Castigo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aptitud física",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La rehabilitación busca comprender y abordar los problemas subyacentes al abuso de sustancias."
+      },
+      {
+        "question": "¿Por qué es beneficiosa la terapia para los menores que luchan contra el consumo de alcohol?",
+        "answers": [
+          {
+            "answer": "Enseña mejores habilidades para conducir",
+            "isCorrect": false
+          },
+          {
+            "answer": "Proporciona un espacio seguro para hablar y aprender estrategias de afrontamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Aumenta las sanciones legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reemplaza todas las demás formas de disciplina",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La terapia apoya la recuperación emocional y proporciona a los menores hábitos más saludables."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones se incluye típicamente en un plan de rehabilitación?",
+        "answers": [
+          {
+            "answer": "Inserción laboral",
+            "isCorrect": false
+          },
+          {
+            "answer": "Talleres de terapia y educación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Conciertos comunitarios",
+            "isCorrect": false
+          },
+          {
+            "answer": "Campañas en redes sociales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los programas de rehabilitación suelen combinar el apoyo a la salud mental con la educación práctica."
+      },
+      {
+        "question": "¿En qué se diferencia la rehabilitación del castigo?",
+        "answers": [
+          {
+            "answer": "La rehabilitación se centra en la vergüenza.",
+            "isCorrect": false
+          },
+          {
+            "answer": "El castigo siempre incluye terapia.",
+            "isCorrect": false
+          },
+          {
+            "answer": "La rehabilitación promueve el crecimiento y la comprensión.",
+            "isCorrect": true
+          },
+          {
+            "answer": "El castigo mejora la toma de decisiones.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La rehabilitación busca fomentar la autoconciencia y prevenir daños futuros."
+      },
+      {
+        "question": "¿Cuál es un objetivo a largo plazo de la terapia en casos de abuso de sustancias?",
+        "answers": [
+          {
+            "answer": "Fomentar el ocultamiento de conductas.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Avergonzar a la persona.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Apoyar un cambio de comportamiento duradero y el bienestar emocional.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar afrontar las emociones.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La terapia busca brindar a las personas herramientas para un estilo de vida más saludable."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Enfoques de Justicia Restaurativa para Delitos de Consumo de Alcohol en Menores",
+    "description": "<p>La justicia restaurativa es un enfoque comunitario que se centra en reparar el daño en lugar de simplemente castigar al infractor. Cuando se aplica a delitos de consumo de alcohol en menores, fomenta la responsabilidad, la empatía y el diálogo. En lugar de las sanciones tradicionales como multas o encarcelamiento, los menores pueden participar en reuniones con las víctimas, miembros de la comunidad o facilitadores capacitados para comprender el impacto más amplio de sus acciones.</p><p>Los programas de justicia restaurativa a menudo incluyen escribir cartas de disculpa, realizar servicio comunitario, asistir a círculos de pares o crear planes de acción para el cambio. Estos procesos ayudan a los jóvenes a reflexionar sobre sus decisiones y las consecuencias, no solo para ellos mismos, sino también para los demás. Al involucrar a todos los afectados, la justicia restaurativa promueve la sanación, reduce la reincidencia y fomenta la responsabilidad. También ayuda a los jóvenes a reconstruir la confianza dentro de sus familias y comunidades, convirtiendo un error en una oportunidad de crecimiento.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo principal de la justicia restaurativa?",
+        "answers": [
+          {
+            "answer": "Imponer castigos más severos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitar procesos legales",
+            "isCorrect": false
+          },
+          {
+            "answer": "Reparar el daño y promover la responsabilidad",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar la ofensa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La justicia restaurativa busca reconstruir la confianza y la comprensión a través de la responsabilidad."
+      },
+      {
+        "question": "¿Qué se le podría pedir a un menor en un programa de justicia restaurativa?",
+        "answers": [
+          {
+            "answer": "Pasar tiempo en la cárcel",
+            "isCorrect": false
+          },
+          {
+            "answer": "Crear un plan de acción comunitaria",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitar hablar sobre su ofensa",
+            "isCorrect": false
+          },
+          {
+            "answer": "Pagar el doble de la multa habitual",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Estos programas fomentan la reflexión y los cambios de comportamiento proactivos."
+      },
+      {
+        "question": "¿Cómo ayuda la justicia restaurativa a reducir la reincidencia?",
+        "answers": [
+          {
+            "answer": "Asustando a los menores con castigos severos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Desarrollando empatía y comprensión de las consecuencias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Evitando la educación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Eludiendo las consecuencias legales",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Comprender el impacto de sus acciones ayuda a los menores a tomar mejores decisiones."
+      },
+      {
+        "question": "¿Cuál de las siguientes opciones suele formar parte de un proceso de justicia restaurativa?",
+        "answers": [
+          {
+            "answer": "Evitar el contacto con la comunidad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escribir cartas de disculpa o participar en debates entre pares",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar los sentimientos de las personas afectadas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Minimizar la gravedad de la ofensa",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Las actividades reflexivas son fundamentales en el modelo de justicia restaurativa."
+      },
+      {
+        "question": "¿Por qué la justicia restaurativa es una alternativa útil en casos de consumo de alcohol en menores de edad?",
+        "answers": [
+          {
+            "answer": "Evita todas las consecuencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Retrasa la rendición de cuentas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ayuda a los menores a comprender el impacto de sus actos y a reparar el daño",
+            "isCorrect": true
+          },
+          {
+            "answer": "Genera antecedentes penales permanentes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Este enfoque fomenta la responsabilidad personal y el aprendizaje a largo plazo."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Grupos de Apoyo y Recursos Comunitarios para Jóvenes Infractores",
+    "description": "<p>Los jóvenes que han cometido delitos relacionados con el alcohol, como la posesión de alcohol por menores (MIP, por sus siglas en inglés), suelen beneficiarse del acceso a grupos de apoyo y recursos comunitarios locales. Estos recursos desempeñan un papel fundamental al guiar a los jóvenes infractores hacia mejores decisiones, ofreciéndoles entornos libres de prejuicios, mentoría y apoyo estructurado. Programas como Alcohólicos Anónimos (AA), Teen Intervene y grupos locales de mentoría juvenil ayudan a los menores a hablar abiertamente sobre sus experiencias, a asumir la responsabilidad de sus actos y a aprender estrategias para afrontar sus problemas.</p><p>Los centros comunitarios, los orientadores escolares y las organizaciones sin fines de lucro suelen ofrecer talleres, sesiones grupales y acceso a profesionales capacitados en la prevención del abuso de sustancias. Estos recursos proporcionan una red de seguridad crucial para los jóvenes en riesgo, conectándolos con otros que comparten experiencias similares y comprenden los desafíos a los que se enfrentan. En lugar de aislar a los menores, los sistemas de apoyo fomentan un sentido de pertenencia y esperanza, elementos clave para reducir la reincidencia y promover un cambio positivo a largo plazo.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es el objetivo principal de los grupos de apoyo para jóvenes infractores?",
+        "answers": [
+          {
+            "answer": "Imponer castigos severos",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislarlos de sus compañeros",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecer comprensión, apoyo y orientación",
+            "isCorrect": true
+          },
+          {
+            "answer": "Imponer silencio",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los grupos de apoyo están diseñados para ayudar a los menores a reflexionar, aprender y crecer en un entorno positivo."
+      },
+      {
+        "question": "¿Cuál de los siguientes es un ejemplo de grupo de apoyo para jóvenes?",
+        "answers": [
+          {
+            "answer": "Tribunal de sentencias",
+            "isCorrect": false
+          },
+          {
+            "answer": "Alcohólicos Anónimos (AA)",
+            "isCorrect": true
+          },
+          {
+            "answer": "Detención escolar",
+            "isCorrect": false
+          },
+          {
+            "answer": "Escuela de manejo",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "AA y programas similares ofrecen apoyo entre pares para quienes luchan contra problemas relacionados con el alcohol."
+      },
+      {
+        "question": "¿Qué papel desempeñan los recursos comunitarios en la ayuda a los jóvenes infractores?",
+        "answers": [
+          {
+            "answer": "Imponen servicio comunitario",
+            "isCorrect": false
+          },
+          {
+            "answer": "Ofrecen herramientas para la recuperación y la toma de mejores decisiones",
+            "isCorrect": true
+          },
+          {
+            "answer": "Limitan el acceso a la educación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evitan interactuar con los delincuentes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Los recursos ayudan a los jóvenes mediante asesoramiento, educación y mentoría."
+      },
+      {
+        "question": "¿Por qué es útil para los menores conectarse con otros en grupos de apoyo?",
+        "answers": [
+          {
+            "answer": "Para competir en la sobriedad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para fomentar la presión de grupo",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para sentirse menos solos y compartir experiencias",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para evitar asistir a la escuela",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Saber que otros enfrentan dificultades similares puede hacer que la recuperación sea más llevadera y comprensible."
+      },
+      {
+        "question": "¿Cuál es un beneficio de usar los recursos comunitarios locales?",
+        "answers": [
+          {
+            "answer": "Representación legal inmediata",
+            "isCorrect": false
+          },
+          {
+            "answer": "Acceso a drogas recreativas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Evadir responsabilidades",
+            "isCorrect": false
+          },
+          {
+            "answer": "Conexión con redes de apoyo y mentores",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "Los recursos comunitarios fomentan el éxito a largo plazo mediante relaciones positivas y orientación."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Comprender la adicción y las vías de recuperación",
+    "description": "<p>La adicción es una condición compleja que afecta el cerebro, el comportamiento y los procesos de toma de decisiones. En menores de edad, el consumo de alcohol o drogas puede interferir con un desarrollo saludable y aumentar el riesgo de dependencia a largo plazo. La adicción no se trata simplemente de falta de fuerza de voluntad; a menudo implica factores emocionales, psicológicos o ambientales subyacentes. Reconocer la adicción como una condición de salud es fundamental para abordarla eficazmente.</p><p>Las vías de recuperación son únicas para cada persona, pero suelen incluir una combinación de terapia, grupos de apoyo, tratamiento médico y cambios en el estilo de vida. La intervención temprana es especialmente importante para los jóvenes, ya que puede prevenir la formación de patrones más profundos y dañinos. La educación sobre la naturaleza de la adicción, junto con el apoyo emocional y la atención constante, puede conducir a una transformación profunda y duradera. La recuperación no se trata solo de dejar una sustancia, sino de sanar a la persona en su totalidad.</p>",
+    "questions": [
+      {
+        "question": "¿Cuál es una característica clave de la adicción?",
+        "answers": [
+          {
+            "answer": "Es solo un problema físico",
+            "isCorrect": false
+          },
+          {
+            "answer": "Se puede controlar solo con fuerza de voluntad",
+            "isCorrect": false
+          },
+          {
+            "answer": "Afecta la función cerebral y el comportamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Se puede ignorar fácilmente",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción altera la forma en que el cerebro procesa las decisiones y los impulsos."
+      },
+      {
+        "question": "¿Por qué es importante abordar la adicción a una edad temprana?",
+        "answers": [
+          {
+            "answer": "Para que los menores reciban penas más severas",
+            "isCorrect": false
+          },
+          {
+            "answer": "Para evitar que se vuelva permanente",
+            "isCorrect": true
+          },
+          {
+            "answer": "Para mantener a los jóvenes alejados de la escuela",
+            "isCorrect": false
+          },
+          {
+            "answer": "No tiene impacto en los jóvenes",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La intervención temprana reduce el riesgo de problemas de salud y de comportamiento a largo plazo."
+      },
+      {
+        "question": "¿Qué suele implicar la recuperación de la adicción?",
+        "answers": [
+          {
+            "answer": "Una combinación de terapia, apoyo y cambio de comportamiento",
+            "isCorrect": true
+          },
+          {
+            "answer": "Ignorar las emociones",
+            "isCorrect": false
+          },
+          {
+            "answer": "Solo medicación",
+            "isCorrect": false
+          },
+          {
+            "answer": "Una breve condena de cárcel",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "Una recuperación eficaz aborda los factores emocionales, mentales y físicos."
+      },
+      {
+        "question": "¿Cuál es una idea errónea común sobre la adicción?",
+        "answers": [
+          {
+            "answer": "Que es una enfermedad.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que necesita atención médica.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Que es una falta moral o de fuerza de voluntad.",
+            "isCorrect": true
+          },
+          {
+            "answer": "Que requiere múltiples métodos de apoyo.",
+            "isCorrect": false
+          }
+        ],
+        "explanation": "La adicción no es una debilidad personal; es una condición tratable."
+      },
+      {
+        "question": "¿Cuál es una consecuencia de la recuperación a largo plazo?",
+        "answers": [
+          {
+            "answer": "Vergüenza de por vida.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Aislamiento total.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Regreso a los viejos hábitos.",
+            "isCorrect": false
+          },
+          {
+            "answer": "Mejora de la salud y el autocontrol.",
+            "isCorrect": true
+          }
+        ],
+        "explanation": "La recuperación restablece el bienestar y fomenta hábitos positivos para el futuro."
+      }
+    ]
+  },
+  {
+    "quiz_name": "Conclusión",
+    "description": "<p>Al completar este curso sobre posesión de alcohol por menores de edad, esperamos que se lleven algo más que información: esperamos que adquieran conciencia, fortaleza y las herramientas para tomar decisiones más inteligentes y seguras en el futuro. Comprender los riesgos y las consecuencias del consumo de alcohol en menores es solo el comienzo. Lo que realmente importa es cómo utilizan ese conocimiento para guiar sus acciones, proteger su futuro y ser fieles a sus valores.</p><p>En este curso, hemos abordado temas clave como los efectos del alcohol en el cerebro en desarrollo, la influencia de la presión de grupo, la importancia del conocimiento legal y cómo tomar decisiones que se alineen con sus objetivos. Estas lecciones no son solo reglas, sino una guía para afrontar situaciones de la vida real con confianza e integridad.</p><p>Cada situación que enfrentan es una oportunidad para defenderse, tomar una decisión saludable y construir un futuro del que puedan sentirse orgullosos. Recuerden, evitar conductas de riesgo no es debilidad, sino sabiduría. Y cada decisión inteligente que toman fortalece su carácter.</p><p>Gracias por participar en esta experiencia de aprendizaje. Creemos en tu capacidad para avanzar con mayor perspicacia, claridad y resiliencia. Mantén la concentración, confía en tu intuición y recuerda siempre que tienes el poder de tomar decisiones que te lleven a un futuro mejor.</p>",
+    "questions": []
+  }
+]
