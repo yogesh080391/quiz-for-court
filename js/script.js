@@ -448,7 +448,7 @@ jQuery(document).ready(function(){
                             var quiz_number = jQuery(`#quiz_number`).val();
                             var quiz = `<div class="quiz active_quiz" style="display:none;" id="quiz-${$id}">
                                 <div class="quiz-intro">
-                                <h3>Module ${quiz_number}: ${response.data.name.replace(/\\/g, '')}</h3>${response.data.description.replace(/\\/g, '')}
+                                <h3>${ajax.language_data.module} ${quiz_number}: ${response.data.name.replace(/\\/g, '')}</h3>${response.data.description.replace(/\\/g, '')}
                                 </div>
                             </div>`;
 

@@ -1,0 +1,793 @@
+<?php
+
+if ( ! defined( 'ABSPATH' ) ) exit;
+
+if (!is_user_logged_in() ) {
+
+    $my_account_url = wc_get_page_permalink('myaccount');
+
+    echo '<h5>Please <a href="'.$my_account_url.'" style="text-decoration:none;color:inherit;">login</a> for Quiz</h5>';
+
+    return;
+
+}
+
+
+
+if($order_id && $order_id>0){
+
+
+
+    $order = wc_get_order($order_id);
+
+    $order_user_id = $order->get_customer_id();
+
+
+
+    if(get_current_user_id() != $order_user_id){
+
+        echo "Not allow access";
+
+        return;
+
+    } 
+
+    $is_demo_user = get_user_meta(get_current_user_id(),'_is_demo_user',true);
+
+    $product_id = "";
+
+    $product_title = "";
+
+
+
+    foreach ($order->get_items() as $item ) {
+
+        $product = $item->get_product();
+
+        $product_title = $product->get_title();
+
+        $product_id = $item->get_product_id();
+
+        $product_variation_id = $item->get_variation_id();
+
+    }
+
+    if($product_variation_id>0){
+
+        $variation = wc_get_product($product_variation_id);
+
+        $attributes = $variation->get_variation_attributes();
+
+    }
+
+    $qz_disclaimer_heading = '<h3>Disclaimer</h3>';
+
+
+
+    $confirm_reattempt = get_post_meta($order_id,'confirm_reattempt',true);
+
+    $qz_reattempt_heading = '<h3>Note:</h3>';
+
+    $qz_reattempt = '<p>By choosing to Reattempt the course, you confirm and acknowledge the following:</p>
+
+    <ul>
+
+        <li>All your course progress, quiz attempts, and completion data will be permanently deleted. This action cannot be undone.</li>
+
+        <li>You will be required to Reattempt the course from the beginning, including all modules, lessons, and quizzes.</li>
+
+        <li>You must again dedicate the full recommended study time (e.g., 4 hours) as outlined in the course guidelines to be eligible for certification.</li>
+
+    </ul>
+
+    <p>By clicking the Confirm button below, you ensure that you understand and accept the above terms, and voluntarily choose to Reattempt your course journey.</p>
+
+    <form id="reattempt-form" method="post">
+
+        <input type="hidden" name="order" value="'.$order_id.'">
+
+        <input type="submit" name="confirm_reattempt" value="Confirm" class="confirm_reattempt_btn">
+
+    </form>';
+
+
+
+    $qz_disclaimer = '<p>By proceeding, you confirm and acknowledge the following:</p>
+
+
+
+    <ul>
+
+    <li>You have successfully completed the course in its entirety, dedicating the recommended time of  ' . 
+
+    ( isset( $attributes ) && isset( $attributes['attribute_pa_hours'] ) ? $attributes['attribute_pa_hours'] : '' ) . 
+
+    ' as advised to thoroughly engage with the course materials.</li>
+
+    <li>The certification provided upon course completion operates on the honor system. It is a reflection of your sincerity, integrity, and active participation in the learning process.</li>
+
+    <li>You take full responsibility for ensuring that you have engaged comprehensively with the course content, exercises, and materials. This dedication is essential for optimizing your learning experience and maintaining compliance with any associated requirements.</li>
+
+    <li>By checking the box below, you affirm that you have met the above criteria and are eligible to receive the certification.</li>
+
+    </ul>';
+
+
+
+    $sql = $wpdb->prepare(
+
+        "SELECT COUNT(*) as count FROM $tableQuiz WHERE product_id = %d  and variation_id = %d",
+
+        $product_id,
+
+        $product_variation_id,
+
+    );
+
+    $quiz = $wpdb->get_row($sql);
+
+
+
+    $sql = $wpdb->prepare(
+
+        "SELECT * FROM $tableQuizResult WHERE order_id = %d",
+
+        $order_id
+
+    );
+
+    $quizResult = $wpdb->get_row($sql);
+
+
+
+    if($quizResult){
+
+        $current_quiz = $quizResult->current_quiz;
+
+        $id = $quizResult->id;
+
+    }
+
+    else{
+
+        $data = array(
+
+            "order_id" => $order_id,"current_question"=>0,'result'=>'','quiz_start'=> date('Y-m-d H:i:s'),'quiz_end'=> date('Y-m-d H:i:s')
+
+        );
+
+
+
+        $wpdb->insert($tableQuizResult,$data);
+
+        $id = $wpdb->insert_id;
+
+        $current_quiz = 0;
+
+    }
+
+
+
+    if(isset($quizResult) && $quizResult->current_step==2){
+
+
+
+        $certicficate = get_post_meta($order_id,'certificate_url',true);
+
+
+
+        echo '<div  class="row" >';
+
+            echo '<div id="div1" class="col-lg-12 div1">';
+
+                echo '<div class="download_certificate_section">';
+
+                    echo '<img src="'.$certicficate.'" id="certicficate_image">';
+
+                    echo '<div class="button_outter">';
+
+                        echo '<a href="'.$certicficate.'" download class="download-certicficate">Download Certicficate</a>';
+
+                        echo '<a href="'.wc_get_page_permalink('myaccount').'" class="download-certicficate">My Account</a>';
+
+                        echo '<a href="#" class="download-certicficate" id="print_certicficate" >Print Certicficate</a>
+
+                    </div>';
+
+                echo '</div>';
+
+            echo '</div>';
+
+        echo '</div>';
+
+    }
+
+    else{
+
+        $sql = $wpdb->prepare(
+
+            "SELECT * FROM $tableQuizOptions WHERE product_id = %d",
+
+            $product_id
+
+        );
+
+        $quizOptions = $wpdb->get_row($sql);
+
+
+
+        if(isset($_POST['quiz_number'])){
+
+            $current_quiz =   $_POST['quiz_number'];                            
+
+        }
+
+        $quiz_total =  $quiz->count;
+
+
+
+        $sql = $wpdb->prepare(
+
+            "SELECT * FROM $tableQuiz WHERE product_id = %d and variation_id = %d  LIMIT 0, %d",
+
+            $product_id,
+
+            $product_variation_id,
+
+            $current_quiz
+
+        );
+
+        $quizzes = $wpdb->get_results($sql);
+
+?>
+
+	<div class="quiz_content">
+
+        <div class="row">
+
+        	<div id="div1" class="col-lg-12">
+
+        		<div>
+
+                    <div style="text-align: left;"><h1 class="course_title"><?php echo $product_title;?></h1></div>
+
+        			<div class="panel panel-default">
+
+        				<div  class="panel-body question-des">
+
+                            <div id="content">
+
+                                <div class="quiz" id="quiz-1" style="display:none;">
+
+                                    <h3>Introduction</h3>
+
+                                    <?php echo str_replace("\'","'",stripslashes($quizOptions->introduction)); ?>
+
+                                </div>
+
+                                <?php
+
+                                //New Update Strat
+
+                                if($current_quiz && $current_quiz>0)
+
+                                { 
+
+                                    $study_materials = get_post_meta($product_id,'study_materials',true);  
+
+                                    $study_materials_attach_id = get_post_meta($product_id,'study_materials_attach_id',true);
+
+                                    $study_materials_attach = (!empty($study_materials_attach_id)) ? wp_get_attachment_url($study_materials_attach_id) : "";
+
+                                    $pdfLink = '';
+
+                                    if (!empty($study_materials_attach)) {
+
+                                        $pdfLink = '<a href="'.$study_materials_attach.'" target="_blank" class="view-pdf">View PDF</a>';
+
+                                    }
+
+                                ?>
+
+                                    <div class="quiz" id="quiz-2" style="display:none;">
+
+                                        <h3>Course Material Overview</h3>
+
+                                        <p>Please review the following course materials alongside your lessons to deepen your understanding. These resources are integral to your learning experience and will support your completion of the course.</p>
+
+                                        <?php if($study_materials && is_array($study_materials)){
+
+
+
+                                            echo '<div class="disclaim-info-wrapper">';
+
+                                                echo '<div class="disclaim-info-head">
+
+                                                    <h3>Download Study Material</h3>
+
+                                                    '.$pdfLink.'
+
+                                                </div>';
+
+
+
+                                                foreach($study_materials as $study_material){
+
+                                                ?>
+
+                                                <div class="disclaim-info">
+
+                                                    <p><?php echo $study_material['material_title']; ?></p>
+
+                                                    <a href="<?php echo $study_material['material_url']; ?>" target="_blank" >Click Here</a>
+
+                                                </div>
+
+                                                <?php 
+
+                                                }
+
+                                            echo '</div>';
+
+                                        } ?>
+
+                                    </div>
+
+                                <?php
+
+                                }
+
+                                $i = 2;
+
+
+
+                                $result = json_decode($quizResult->result);
+
+                                $quiz_number = 1;
+
+                                $question_total = "";
+
+                                $question_number = 1;
+
+                                $quiz_id = "";
+
+                                $step = "introduction";
+
+                                if(sizeof($quizzes)>0) $quiz_number = 0;
+
+
+
+                                foreach ($quizzes as $key => $quizz) 
+
+                                { 
+
+                                    $i++;
+
+                                    $quiz_number++;
+
+                                    $quiz_id = $quizz->id;
+
+                                    $step = "quiz";
+
+                                    $question_number = 1;
+
+
+
+                                    $quizz->description = str_replace("\'","'",stripslashes($quizz->description));
+
+                                    $quizz->description = str_replace('\"','"',$quizz->description);
+
+                                ?>
+
+                                    <div class="quiz" style="display:none;" id="quiz-<?php echo $i; ?>"><h3><?php echo $quizz->name; ?></h3>
+
+                                        <?php echo $quizz->description; ?></div>
+
+                                <?php
+
+                                    if($quiz_number == $quizResult->current_quiz){
+
+                                        $sql2 = "select * from $tableQuestions where quiz_id = $quizz->id limit 0,".$quizResult->current_question;
+
+                                    }
+
+                                    else{
+
+                                        $sql2 = "select * from $tableQuestions where quiz_id =".$quizz->id;
+
+                                    }
+
+                                    $questions = $wpdb->get_results($sql2);
+
+                                    $question_row = $wpdb->get_row("select count(*) as total from $tableQuestions where quiz_id =".$quizz->id);
+
+                                    $question_total = $question_row->total;
+
+
+
+                                    foreach ($questions as $key2 => $question) {
+
+                                        $i++;
+
+                                        $step = "question";
+
+                                        $question_number++;
+
+                                        $answers = json_decode(stripslashes($question->answers));
+
+                                        $checkedAnswer = $result[$key][$key2];
+
+
+
+                                        $disabled = empty($checkedAnswer) ? "" : "disabled='disabled'";
+
+                                    ?>
+
+                                        <div class="quiz" style="display:none;" id="quiz-<?php echo $i; ?>">
+
+                                            <div id="question"><p>Q. <?php echo $question->question?></p></div>
+
+                                            <ol class="answers" >
+
+                                                <?php 
+
+                                                $correctAnswer = "";
+
+                                                $answersIndex = ["A","B","C","D","E","F"];
+
+
+
+                                                foreach ($answers as $key3 => $answer) 
+
+                                                {
+
+                                                    if($answer->isCorrect == 1){ 
+
+                                                        $correctAnswer = $answersIndex[$key3].". ".$answer->answer;
+
+                                                        $correctAnswerVal = $key3;
+
+                                                    }
+
+                                                ?>
+
+                                                    <label>
+
+                                                        <div class='custom-chekbox radio'>
+
+                                                            <input type='radio' name='answers<?php echo $question->id; ?>' class='answers' value='<?php echo $key3; ?>' <?php echo $disabled; ?> <?php if($key3==$checkedAnswer && !empty($checkedAnswer)) echo 'checked';?> data-correct="<?php echo $answer->isCorrect; ?>">
+
+                                                            <span></span>
+
+                                                        </div>
+
+                                                        <?php echo $answersIndex[$key3].". ".wp_unslash($answer->answer); ?>
+
+                                                    </label>
+
+                                                <?php 
+
+                                                } 
+
+                                                ?>
+
+                                            </ol>
+
+                                            <div class="explanation" >
+
+                                                <div class="explanation_inner" <?php if(empty($checkedAnswer) || $checkedAnswer==$correctAnswerVal){ echo 'style="display:none"';}?>>
+
+                                                    <h5><span>Correct Answer: </span><?php echo stripslashes($correctAnswer); ?></h5>
+
+                                                    <?php if(!empty($question->explanation)){
+
+
+
+                                                        $question->explanation = stripslashes($question->explanation);
+
+
+
+                                                    ?> 
+
+                                                        <h5><span>Response To Correct Answer: </span><?php echo $question->explanation; ?></h5>
+
+                                                <?php } ?>
+
+                                                </div>   
+
+                                            </div>
+
+                                        </div>
+
+                                    <?php   
+
+                                    }
+
+                                }
+
+                                if(isset($quizResult) && $quizResult->current_step==1){
+
+
+
+                                    $quizz->description = str_replace("\'","'",stripslashes($quizz->description));
+
+                                    $i++;
+
+                                    $step = "conclusion";
+
+
+
+                                    echo '<div class="quiz" style="display:none;" id="quiz-'.$i.'">';
+
+
+
+                                        echo '<h3>Conclusion</h3>'.str_replace("\'","'",stripslashes($quizOptions->conclusion));
+
+
+
+                                        ?>
+
+                                        <div id="qz_disclaimer_btns" class="link-group">
+
+                                            <div id="disclaimer_link"><span>Check Disclaimer</span></div>
+
+                                            
+
+                                            <div class="disclaim-column">
+
+												<div class="disclaimer-content-outer">
+
+													<span id="close_disclaimer">+</span>
+
+													<div class="disclaimer-content">
+
+														<?php echo $qz_disclaimer_heading; ?>
+
+														<?php echo $qz_disclaimer;?>
+
+													</div>
+
+												</div>		
+
+                                            </div>
+
+                                            <?php if($confirm_reattempt !=1){?> 
+
+                                                <div id="reattempt_link"><span>Reattempt</span></div> 
+
+                                                <div class="reattempt-column">
+
+													<div class="reattempt-content-outer">
+
+														<span id="close_reattempt">+</span>
+
+														<div class="reattempt-content">
+
+															<?php echo $qz_reattempt_heading; ?>
+
+															<?php echo $qz_reattempt; ?>
+
+														</div>
+
+													</div>
+
+                                                </div>
+
+                                            <?php } ?>
+
+                                        </div>
+
+                                    <?php
+
+                                    echo '</div>';
+
+                                    ?>
+
+                                    <form method="post" id="next_quiz" action="<?php echo site_url('?rest_route=/certificate/get'); ?>" class="holder_name_form">
+
+                                        <input type="hidden" id="quiz_total" value="<?php echo $quiz_total; ?>">
+
+                                        <input type="hidden" id="question_total" value="<?php echo $question_total; ?>">
+
+                                        <input type="hidden" id="quiz_number" value="<?php echo $quiz_number; ?>">
+
+                                        <input type="hidden" id="question_number" value="<?php echo $question_number; ?>">
+
+                                        <input type="hidden" id="product_id" value="<?php echo $product_id; ?>">
+
+                                        <input type="hidden" id="varition_id" value="<?php echo $product_variation_id; ?>">
+
+                                        <input type="hidden" id="quiz_id" value="<?php echo $quiz_id;?>">
+
+                                        <input type="hidden" id="id" value="<?php echo $id;?>">
+
+                                        <input type="hidden" id="step" value="<?php echo $step; ?>">
+
+                                        <input type="hidden" name="order" value="<?php echo $order_id; ?>">
+
+                                        <input type="hidden" name="is_demo_user" value="<?php echo $is_demo_user; ?>">
+
+                                        <label id="certificate-holder-label" style="padding-bottom:10px;font-weight:500;display:none;">Please Enter Certificate Holder Name</label>
+
+                                        <input type="text" name="certificate_holder" value="<?php if($is_demo_user){ echo "Demo User"; }?>" <?php if($is_demo_user){ echo "readonly"; } ?> placeholder="Certificate Holder" required >
+
+                                        <!---New Update Start--->
+
+
+
+                                        <div class="form-control disclaimer-check" style="display:none;">
+
+                                            <input type="checkbox" id="disclaimer-check" name="disclaimer-check">
+
+                                            <label for="disclaimer-check">I confirm that I have dedicated the recommended <?php echo (isset($attributes['attribute_pa_hours'])) ? $attributes['attribute_pa_hours'] : ""; ?> , fully engaged with the course materials, and successfully completed the course.</label>
+
+                                        </div>
+
+                                        <!---New Update End--->
+
+                                        <button id="conclusion"  disabled>Submit</button>
+
+                                    </form>
+
+                                    <form method="post" id="after_quiz">
+
+                                        <input type="hidden" name="order" value="<?php echo $order_id; ?>">
+
+                                    </form>
+
+                                    <?php
+
+                                }
+
+                                else
+
+                                {
+
+                                ?>
+
+                                    <button id="back" style="display: none;"><img src="<?php echo QFC_PLUGIN_URL .'/images/left.png'; ?>" class="img-fluid">Previous </button>
+
+                                    <form method="post" id="next_quiz" action="<?php echo site_url('?rest_route=/certificate/get'); ?>" class="holder_name_form" style="display:none;">
+
+                                        <input type="hidden" id="quiz_total" value="<?php echo $quiz_total; ?>">
+
+                                        <input type="hidden" id="question_total" value="<?php echo $question_total; ?>">
+
+                                        <input type="hidden" id="quiz_number" value="<?php echo $quiz_number; ?>">
+
+                                        <input type="hidden" id="question_number" value="<?php echo $question_number; ?>">
+
+                                        <input type="hidden" id="product_id" value="<?php echo $product_id; ?>">
+
+                                        <input type="hidden" id="varition_id" value="<?php echo $product_variation_id; ?>">
+
+                                        <input type="hidden" id="quiz_id" value="<?php echo $quiz_id;?>">
+
+                                        <input type="hidden" id="id" value="<?php echo $id;?>">
+
+                                        <input type="hidden" id="step" value="<?php echo $step; ?>">
+
+                                        <input type="hidden" name="order" value="<?php echo $order_id; ?>">
+
+                                        <input type="hidden" name="is_demo_user" value="<?php echo $is_demo_user; ?>">
+
+                                        <label id="certificate-holder-label" style="padding-bottom:10px;font-weight:500;display:none;">Please Enter Certificate Holder Name</label>
+
+                                        <input type="text" name="certificate_holder" value="<?php if($is_demo_user){ echo "Demo User"; }?>" <?php if($is_demo_user){ echo "readonly"; } ?> placeholder="Certificate Holder" required style="display: none;">
+
+                                        <!---New Update Start--->
+
+                                        <div class="form-control disclaimer-check" style="display:none;">
+
+                                            <input type="checkbox" id="disclaimer-check" name="disclaimer-check">
+
+                                            <label for="disclaimer-check">I confirm that I have dedicated the recommended <?php echo (isset($attributes['attribute_pa_hours'])) ? $attributes['attribute_pa_hours'] : ""; ?> , fully engaged with the course materials, and successfully completed the course.</label>
+
+                                        </div>
+
+                                        <!---New Update End--->
+
+                                        <button id="conclusion" style="display: none;" disabled>Submit</button>
+
+
+
+                                    </form>
+
+                                    <form method="post" id="after_quiz">
+
+                                        <input type="hidden" name="order" value="<?php echo $order_id; ?>">
+
+                                    </form>
+
+                                    <button id="next" style="display: none;">Next<img src="<?php echo QFC_PLUGIN_URL .'/images/right.png'; ?>" class="img-fluid"></button>
+
+                                <?php } ?>
+
+                            </div>
+
+        				</div>
+
+        			</div>
+
+        		</div>
+
+        	</div>
+
+        </div>
+
+        <div id="conclusion_content" style="display: none;">
+
+            <?php echo str_replace("\'","'",stripslashes($quizOptions->conclusion));?>
+
+        </div>
+
+        <!---New Update Start--->
+
+        <div id="qz_disclaimer" style="display: none;">
+
+            <div id="qz_disclaimer_btns" class="link-group">
+
+                <div id="disclaimer_link"><span>Check Disclaimer</span></div>
+
+                
+
+                <div class="disclaim-column">
+
+                    <div class="disclaimer-content">
+
+                        <span id="close_disclaimer">+</span>
+
+                        <?php echo $qz_disclaimer_heading; ?>
+
+                        <?php echo $qz_disclaimer;?>
+
+                    </div>
+
+                </div>
+
+                <?php if($confirm_reattempt !=1){?>    
+
+                    <div id="reattempt_link"><span>Reattempt</span></div>                   
+
+                    <div class="reattempt-column">
+
+                        <div class="reattempt-content">
+
+                            <span id="close_reattempt">+</span>
+
+                            <?php echo $qz_reattempt_heading; ?>
+
+                            <?php echo $qz_reattempt; ?>
+
+                        </div>
+
+                    </div>
+
+                <?php } ?>
+
+            </div>
+
+        </div> 
+
+	</div>
+
+        <!---New Update End--->
+
+<?php  
+
+    }   
+
+} 
+
+else{
+
+    $order_page_url = wc_get_endpoint_url( 'orders', '', wc_get_page_permalink( 'myaccount' ) );
+
+    wp_safe_redirect($order_page_url);
+
+    exit;
+
+}
+
+?>
